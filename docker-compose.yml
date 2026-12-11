@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: allergen-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db   # keeps the data when the container stops
+
+volumes:
+  mongo_data:

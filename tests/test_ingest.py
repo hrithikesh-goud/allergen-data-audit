@@ -1,0 +1,141 @@
+"""Tests for Stage 1 (all three datasets). They use mongomock (a fake in-memory MongoDB)
+and fake APIs, so they run without Docker or internet."""
+from datetime import datetime, timezone
+
+import mongomock
+import pytest
+import requests
+
+from src import ingest_off, ingest_usda
+from src.allergens import UK_EU_ALLERGENS, UK_EU_ONLY, US_ALLERGENS
+from src.db import DatabaseUnavailableError, get_db
+from src.http_utils import ApiError, get_json
+from src.queries import query1_milk_not_tagged
+
+NOW = datetime.now(timezone.utc)
+
+
+@pytest.fixture
+def collection():
+    return mongomock.MongoClient()["test_db"]["raw"]
+
+
+class FakeResponse:
+    def __init__(self, payload):
+        self.payload, self.status_code = payload, 200
+
+    def raise_for_status(self):
+        pass
+
+    def json(self):
+        return self.payload
+
+
+class FakeOffSession:
+    """Pretends to be Open Food Facts: {country: [page1, page2, ...]}."""
+
+    def __init__(self, pages_by_country):
+        self.pages = pages_by_country
+
+    def get(self, url, params, headers, timeout):
+        pages = self.pages.get(params["countries_tags_en"], [])
+        page = params["page"]
+        return FakeResponse({"products": pages[page - 1] if page <= len(pages) else []})
+
+
+class FakeUsdaSession:
+    """Pretends to be USDA: {query: [page1, ...]} (USDA pages start at 1 here)."""
+
+    def __init__(self, pages_by_query):
+        self.pages = pages_by_query
+
+    def get(self, url, params, headers, timeout):
+        pages = self.pages.get(params["query"], [])
+        page = params["pageNumber"]
+        return FakeResponse({"foods": pages[page - 1] if page <= len(pages) else []})
+
+
+class BrokenSession:
+    def get(self, *args, **kwargs):
+        raise requests.Timeout("simulated timeout")
+
+
+# ---------- Shared ----------
+
+def test_api_failure_raises_clear_error(monkeypatch):
+    monkeypatch.setattr("src.http_utils.time.sleep", lambda s: None)  # don't wait in tests
+    with pytest.raises(ApiError):
+        get_json("https://example.org", {}, session=BrokenSession(), retries=2)
+
+
+def test_database_down_gives_clear_error():
+    with pytest.raises(DatabaseUnavailableError):
+        get_db("mongodb://localhost:1", "x")  # nothing listens on port 1
+
+
+def test_allergen_lists():
+    assert len(US_ALLERGENS) == 9
+    assert len(UK_EU_ALLERGENS) == 14
+    assert UK_EU_ONLY == ["celery", "lupin", "molluscs", "mustard", "sulphites"]
+
+
+# ---------- Datasets 1 and 3: Open Food Facts ----------
+
+def test_same_barcode_twice_is_stored_once(collection):
+    product = {"code": "0001", "product_name": "Milk chocolate"}
+    ingest_off.save_products(collection, [product], "us", NOW)
+    ingest_off.save_products(collection, [product], "us", NOW)
+    assert collection.count_documents({}) == 1
+
+
+def test_products_without_barcode_are_skipped(collection):
+    counts = ingest_off.save_products(collection, [{"product_name": "No code"}, {"code": "  "}], "us", NOW)
+    assert counts["skipped_no_barcode"] == 2
+    assert collection.count_documents({}) == 0
+
+
+def test_off_stops_at_max_products(collection):
+    pages = {"united-states": [[{"code": f"{i:04d}"} for i in range(100)],
+                               [{"code": f"{i:04d}"} for i in range(100, 200)]]}
+    totals = ingest_off.ingest(collection, "us", 150, session=FakeOffSession(pages), pause=0)
+    assert totals["saved"] == 150 and collection.count_documents({}) == 150
+
+
+def test_uk_ie_moves_to_ireland_when_uk_runs_out(collection):
+    pages = {"united-kingdom": [[{"code": "uk1"}, {"code": "uk2"}]], "ireland": [[{"code": "ie1"}]]}
+    totals = ingest_off.ingest(collection, "uk_ie", 10, session=FakeOffSession(pages), pause=0)
+    assert totals["saved"] == 3
+    assert collection.find_one({"_id": "ie1"})["region"] == "uk_ie"
+
+
+# ---------- Dataset 2: USDA ----------
+
+def test_usda_food_found_by_two_queries_is_stored_once(collection, monkeypatch):
+    monkeypatch.setattr(ingest_usda, "USDA_QUERIES", ["snack", "cookie"])
+    food = {"fdcId": 123, "description": "Choc chip cookie", "gtinUpc": "012345678905"}
+    pages = {"snack": [[food]], "cookie": [[food, {"fdcId": 456}]]}
+    totals = ingest_usda.ingest(collection, 10, session=FakeUsdaSession(pages), pause=0)
+    assert totals["distinct_in_collection"] == 2
+
+
+def test_usda_skips_foods_without_fdc_id(collection):
+    counts = ingest_usda.save_foods(collection, [{"description": "no id"}], "snack", NOW)
+    assert counts["skipped_invalid"] == 1 and collection.count_documents({}) == 0
+
+
+def test_usda_stops_at_max_products(collection, monkeypatch):
+    monkeypatch.setattr(ingest_usda, "USDA_QUERIES", ["snack"])
+    pages = {"snack": [[{"fdcId": i} for i in range(200)], [{"fdcId": i} for i in range(200, 400)]]}
+    totals = ingest_usda.ingest(collection, 200, session=FakeUsdaSession(pages), pause=0)
+    assert totals["distinct_in_collection"] == 200
+
+
+# ---------- Query 1 ----------
+
+def test_query1_finds_untagged_milk(collection):
+    ingest_off.save_products(collection, [
+        {"code": "1", "ingredients_text": "Sugar, MILK powder", "allergens_tags": []},      # missed tag
+        {"code": "2", "ingredients_text": "Sugar, milk", "allergens_tags": ["en:milk"]},   # tagged correctly
+        {"code": "3", "ingredients_text": "Sugar, cocoa", "allergens_tags": []},          # no milk at all
+    ], "us", NOW)
+    assert [doc["_id"] for doc in query1_milk_not_tagged(collection)] == ["1"]
