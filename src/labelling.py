@@ -11,6 +11,7 @@ import argparse
 import csv
 import logging
 import random
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -21,11 +22,25 @@ log = logging.getLogger(__name__)
 SEED = 42  # fixed seed: anyone re-running the sample gets exactly the same products
 
 
-def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int = SEED) -> dict:
+def has_ingredient_photo(db, prediction_id: str, session=None, pause: float = 1.5) -> bool:
+    """Ask Open Food Facts whether this product has a photo of its ingredient list.
+    Many US products were imported from USDA by Open Food Facts itself and have typed text but no photo.
+    Typed text cannot be the answer key (it is what we are testing), so those products cannot be labelled."""
+    from src.app_logic import product_images
+    pred = db["allergen_predictions"].find_one({"_id": prediction_id}, {"barcode_raw": 1, "barcode": 1})
+    images = product_images(pred.get("barcode_raw") or pred["barcode"], session=session)
+    time.sleep(pause)  # stay under the Open Food Facts rate limit
+    return bool(images.get("image_ingredients_url"))
+
+
+def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int = SEED,
+                  require_photo: bool = False, photo_check=None) -> dict:
     """Pick a random, reproducible set of products to label in each region.
 
     The first `overlap` products in each region are labelled by EVERY labeller (to measure agreement
     with Cohen's kappa). The rest are shared out in turn, so the work is split fairly.
+    With require_photo, products are taken in the same random order but only kept if Open Food Facts
+    has an ingredients photo for them; how many were checked and skipped is reported.
     """
     if db["labels"].count_documents({}):
         raise RuntimeError("Labels already exist. Changing the sample now would orphan them. "
@@ -36,7 +51,21 @@ def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int 
     for region in ("us", "uk_ie"):
         ids = sorted(d["_id"] for d in db["allergen_predictions"].find({"region": region}, {"_id": 1}))
         rng = random.Random(f"{seed}-{region}")
-        chosen = rng.sample(ids, min(per_region, len(ids)))
+        order = rng.sample(ids, len(ids))                      # the whole list, shuffled reproducibly
+        if require_photo:
+            check = photo_check or (lambda pid: has_ingredient_photo(db, pid))
+            chosen, checked = [], 0
+            for pid in order:
+                if len(chosen) >= per_region:
+                    break
+                checked += 1
+                if check(pid):
+                    chosen.append(pid)
+                if checked % 25 == 0:
+                    log.info("%s: checked %s products, %s have an ingredients photo", region, checked, len(chosen))
+            counts[f"{region}_checked"] = checked
+        else:
+            chosen = order[:per_region]
         docs = []
         for i, pid in enumerate(chosen):
             shared = i < overlap
@@ -127,6 +156,8 @@ def main():
     p.add_argument("--per-region", type=int, default=150)
     p.add_argument("--overlap", type=int, default=25)
     p.add_argument("--labellers", nargs="+", default=["Hrithikesh"])
+    p.add_argument("--require-photo", action="store_true",
+                   help="only sample products that have an ingredients photo on Open Food Facts")
     p.add_argument("--assign-by-dataset", action="store_true",
                    help="share the sample out by dataset owner (US / USDA-matched / UK)")
     p.add_argument("--export", metavar="CSV")
@@ -135,7 +166,8 @@ def main():
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     db = get_db()
     if a.sample:
-        print("Sample created:", create_sample(db, a.per_region, a.overlap, a.labellers))
+        print("Sample created:", create_sample(db, a.per_region, a.overlap, a.labellers,
+                                                  require_photo=a.require_photo))
     if a.assign_by_dataset:
         print("Products to label per person:", assign_by_dataset(db))
     if a.export:

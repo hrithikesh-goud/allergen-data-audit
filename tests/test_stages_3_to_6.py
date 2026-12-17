@@ -293,3 +293,13 @@ def test_assign_by_dataset_owner(db):
     shared_uk = db["label_sample"].find_one({"region": "uk_ie", "overlap": True})
     assert shared_us["assigned_to"] == ["Hrithikesh", "Durga"] and shared_uk["assigned_to"] == ["Shain", "Hrithikesh"]
     assert counts["Shain"] == 4 and counts["Durga"] == 2 and counts["Hrithikesh"] == 6
+
+
+def test_sample_can_require_an_ingredient_photo(db):
+    seed_predictions(db, 10)
+    with_photo = {"us:101", "us:104", "us:107", "us:109"}
+    counts = labelling.create_sample(db, per_region=3, overlap=1, labellers=["A"], require_photo=True,
+                                     photo_check=lambda pid: pid in with_photo)
+    chosen = {d["_id"] for d in db["label_sample"].find({"region": "us"})}
+    assert len(chosen) == 3 and chosen <= with_photo
+    assert counts["us"] == 3 and counts["us_checked"] >= 3
