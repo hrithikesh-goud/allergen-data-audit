@@ -34,7 +34,7 @@ log = logging.getLogger(__name__)
 OFF_SEARCHALICIOUS_URL = "https://search.openfoodfacts.org/search"
 OFF_LEGACY_SEARCH_URL = "https://world.openfoodfacts.org/cgi/search.pl"
 OFF_PRODUCT_URL = "https://world.openfoodfacts.org/api/v2/product/{code}"
-OFF_SECONDS_BETWEEN_LOOKUPS = 0.7   # product reads are limited to 100 a minute
+OFF_SECONDS_BETWEEN_LOOKUPS = 1.5   # product reads are rate-limited per computer; ~40 a minute stays well under it
 
 
 def fetch_page(country: str, page: int, session=None) -> list:
@@ -129,16 +129,28 @@ def off_code(gtin) -> str:
     return digits
 
 
-def fetch_product(code: str, session=None, retries: int = 3):
+def fetch_product(code: str, session=None, retries: int = 3, max_rate_limit_waits: int = 10):
     """Look up one product. Returns the product dict, or None if Open Food Facts doesn't have it.
-    A 404 means 'not in the database' - normal, not an error - so it is not retried."""
+    A 404 means 'not in the database' - normal, not an error - so it is not retried.
+    A 429 means 'too many requests': we wait (60 s, or what the server asks) and try again,
+    without counting it as a failure, because the server is fine - we were just too fast."""
     session = session or requests.Session()
-    for attempt in range(1, retries + 1):
+    attempt, waits = 1, 0
+    while attempt <= retries:
         try:
             r = session.get(OFF_PRODUCT_URL.format(code=code), params={"fields": ",".join(OFF_FIELDS)},
                             headers={"User-Agent": OFF_USER_AGENT}, timeout=60)
             if r.status_code == 404:
                 return None
+            if r.status_code == 429:
+                waits += 1
+                if waits > max_rate_limit_waits:
+                    raise ApiError("Open Food Facts keeps rate-limiting us. Stop other downloads and try again "
+                                   "in 15 minutes; the run will continue where it stopped.")
+                wait = int(r.headers.get("Retry-After", 60)) if str(r.headers.get("Retry-After", "")).isdigit() else 60
+                log.warning("Rate limited by Open Food Facts (429). Waiting %s s, then continuing...", wait)
+                time.sleep(wait)
+                continue
             r.raise_for_status()
             data = r.json()
             if data.get("status") != 1:
@@ -149,6 +161,7 @@ def fetch_product(code: str, session=None, retries: int = 3):
         except (requests.RequestException, ValueError) as err:
             log.warning("Lookup of %s failed (attempt %s/%s): %s", code, attempt, retries, err)
             time.sleep(5 * attempt)
+            attempt += 1
     raise ApiError(f"Product lookup for {code} kept failing; Open Food Facts may be down")
 
 
@@ -185,6 +198,8 @@ def main():
     parser.add_argument("--start-page", type=int, default=1, help="resume a stopped download from this page")
     parser.add_argument("--from-usda-barcodes", action="store_true",
                         help="US only: look up the barcodes already in raw_usda instead of searching")
+    parser.add_argument("--pause", type=float, default=OFF_SECONDS_BETWEEN_LOOKUPS,
+                        help="seconds between barcode lookups (raise it if you see 429 errors)")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -196,8 +211,8 @@ def main():
         barcodes = [d["raw"].get("gtinUpc") for d in db[COLLECTIONS["usda"]].find({}, {"raw.gtinUpc": 1})]
         if not barcodes:
             raise SystemExit("raw_usda is empty. Run first: python -m src.ingest_usda --max-products 3000")
-        log.info("Looking up %s USDA barcodes on Open Food Facts (about 0.7 s each)", len(barcodes))
-        totals = ingest_by_barcode(collection, barcodes, args.max_products)
+        log.info("Looking up %s USDA barcodes on Open Food Facts (one every %s s)", len(barcodes), args.pause)
+        totals = ingest_by_barcode(collection, barcodes, args.max_products, pause=args.pause)
     else:
         totals = ingest(collection, args.region, args.max_products, start_page=args.start_page)
     log.info("Done: %s", totals)

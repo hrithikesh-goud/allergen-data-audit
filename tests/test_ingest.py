@@ -172,6 +172,7 @@ def test_off_resume_counts_products_already_saved(collection):
 class FakeProductResponse:
     def __init__(self, status_code, payload=None):
         self.status_code, self.payload = status_code, payload or {}
+        self.headers = {}
 
     def raise_for_status(self):
         if self.status_code >= 400:
@@ -236,3 +237,39 @@ def test_searchalicious_hits_are_read(monkeypatch):
             raise requests.ConnectionError("down")
 
     assert ingest_off.fetch_page("united-kingdom", 1, session=OnlySearchalicious()) == [{"code": "5000"}]
+
+
+def test_rate_limit_429_waits_and_continues(monkeypatch):
+    """429 = we were too fast: wait and carry on, don't count it as a failure."""
+    import src.ingest_off as io
+    waits = []
+    monkeypatch.setattr(io.time, "sleep", lambda s: waits.append(s))
+
+    class LimitedOnce:
+        def __init__(self):
+            self.n = 0
+
+        def get(self, url, params, headers, timeout):
+            self.n += 1
+            if self.n <= 4:   # more 429s than `retries`, still succeeds
+                r = FakeProductResponse(429)
+                r.headers = {"Retry-After": "30"}
+                return r
+            return FakeProductResponse(200, {"status": 1, "code": "1", "product": {"code": "1"}})
+
+    assert io.fetch_product("1", session=LimitedOnce(), retries=3)["code"] == "1"
+    assert waits == [30, 30, 30, 30]
+
+
+def test_endless_429_stops_with_clear_message(monkeypatch):
+    import src.ingest_off as io
+    monkeypatch.setattr(io.time, "sleep", lambda s: None)
+
+    class AlwaysLimited:
+        def get(self, url, params, headers, timeout):
+            r = FakeProductResponse(429)
+            r.headers = {}
+            return r
+
+    with pytest.raises(ApiError, match="15 minutes"):
+        io.fetch_product("1", session=AlwaysLimited(), max_rate_limit_waits=3)
