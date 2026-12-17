@@ -49,6 +49,30 @@ def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int 
     return counts
 
 
+def assign_by_dataset(db, us_owner: str = "Hrithikesh", usda_owner: str = "Durga",
+                      uk_owner: str = "Shain") -> dict:
+    """Share the labelling out by who owns which dataset:
+      - US products that also exist in USDA (matched by barcode) -> the USDA owner
+      - all other US products                                     -> the Open Food Facts US owner
+      - UK/Ireland products                                       -> the UK owner
+    Shared (overlap) products get two people, so agreement (Cohen's kappa) can be measured:
+      US shared -> US owner + USDA owner;  UK shared -> UK owner + US owner.
+    Only the assignment changes; labels already saved are kept."""
+    matched = {m["_id"] for m in db["matched_products"].find({}, {"_id": 1})}
+    counts = {}
+    for item in db["label_sample"].find({}):
+        if item["region"] == "uk_ie":
+            people = [uk_owner, us_owner] if item["overlap"] else [uk_owner]
+        elif item["overlap"]:
+            people = [us_owner, usda_owner]
+        else:
+            people = [usda_owner] if item["barcode"] in matched else [us_owner]
+        db["label_sample"].update_one({"_id": item["_id"]}, {"$set": {"assigned_to": people}})
+        for person in people:
+            counts[person] = counts.get(person, 0) + 1
+    return counts
+
+
 def save_label(db, labeller: str, prediction_id: str, allergens: list, may_contain: list,
                unreadable: bool = False, note: str = "") -> dict:
     """Save one person's answer for one product. Saving again overwrites (fixing a mistake is allowed)."""
@@ -103,6 +127,8 @@ def main():
     p.add_argument("--per-region", type=int, default=150)
     p.add_argument("--overlap", type=int, default=25)
     p.add_argument("--labellers", nargs="+", default=["Hrithikesh"])
+    p.add_argument("--assign-by-dataset", action="store_true",
+                   help="share the sample out by dataset owner (US / USDA-matched / UK)")
     p.add_argument("--export", metavar="CSV")
     p.add_argument("--import", dest="import_", metavar="CSV")
     a = p.parse_args()
@@ -110,6 +136,8 @@ def main():
     db = get_db()
     if a.sample:
         print("Sample created:", create_sample(db, a.per_region, a.overlap, a.labellers))
+    if a.assign_by_dataset:
+        print("Products to label per person:", assign_by_dataset(db))
     if a.export:
         print(f"{export_labels(db, a.export)} labels written to {a.export}")
     if a.import_:

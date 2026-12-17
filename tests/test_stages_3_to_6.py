@@ -277,3 +277,19 @@ def test_sample_export_and_load_round_trip(db, tmp_path):
     sample_data.load_sample(fresh, tmp_path)
     sample_data.load_sample(fresh, tmp_path)   # loading twice does not duplicate
     assert fresh["raw_off_us"].count_documents({}) == 3
+
+
+def test_assign_by_dataset_owner(db):
+    seed_predictions(db, 6)
+    ex = extract.GlinerExtractor(FakeModel(), "uk_ie")
+    for i in range(4):
+        db["allergen_predictions"].insert_one(extract.build_prediction(product(str(900 + i), region="uk_ie"), "uk_ie", ex))
+    labelling.create_sample(db, per_region=6, overlap=1, labellers=["Hrithikesh"])
+    us_items = list(db["label_sample"].find({"region": "us", "overlap": False}))
+    db["matched_products"].insert_one({"_id": us_items[0]["barcode"]})       # one US product is in USDA
+    counts = labelling.assign_by_dataset(db)
+    assert db["label_sample"].find_one({"_id": us_items[0]["_id"]})["assigned_to"] == ["Durga"]
+    shared_us = db["label_sample"].find_one({"region": "us", "overlap": True})
+    shared_uk = db["label_sample"].find_one({"region": "uk_ie", "overlap": True})
+    assert shared_us["assigned_to"] == ["Hrithikesh", "Durga"] and shared_uk["assigned_to"] == ["Shain", "Hrithikesh"]
+    assert counts["Shain"] == 4 and counts["Durga"] == 2 and counts["Hrithikesh"] == 6
