@@ -167,3 +167,72 @@ def test_off_resume_counts_products_already_saved(collection):
     session = FakeOffSession({"united-states": [[{"code": "1"}, {"code": "2"}, {"code": "3"}]]})
     ingest_off.ingest(collection, "us", 3, session=session, pause=0)
     assert collection.count_documents({}) == 3   # 1 already there + 2 new, never over the target
+
+
+class FakeProductResponse:
+    def __init__(self, status_code, payload=None):
+        self.status_code, self.payload = status_code, payload or {}
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.HTTPError(str(self.status_code))
+
+    def json(self):
+        return self.payload
+
+
+class FakeProductSession:
+    """Pretends to be the Open Food Facts single-product API: only knows some barcodes."""
+
+    def __init__(self, known):
+        self.known, self.calls = known, []
+
+    def get(self, url, params, headers, timeout):
+        code = url.rsplit("/", 1)[1]
+        self.calls.append(code)
+        if code in self.known:
+            return FakeProductResponse(200, {"status": 1, "code": code, "product": {"code": code, "product_name": "X"}})
+        return FakeProductResponse(404, {"status": 0})
+
+
+def test_off_code_trims_gtin14_to_13_digits():
+    assert ingest_off.off_code("00012345678905") == "0012345678905"
+    assert ingest_off.off_code("737628064502") == "737628064502"
+    assert ingest_off.off_code(None) == ""
+
+
+def test_ingest_by_barcode_saves_found_skips_missing_and_stops_at_target(collection):
+    session = FakeProductSession({"111111111111", "333333333333", "444444444444"})
+    barcodes = ["111111111111", "222222222222", "111111111111", "333333333333", "444444444444", None]
+    totals = ingest_off.ingest_by_barcode(collection, barcodes, 2, session=session, pause=0)
+    assert collection.count_documents({}) == 2                  # stopped at the target
+    assert totals["found"] == 2 and totals["not_in_off"] == 1   # 404 = not in OFF, not an error
+    assert session.calls.count("111111111111") == 1             # duplicate barcode looked up once
+    assert "444444444444" not in session.calls
+
+
+def test_ingest_by_barcode_does_not_refetch_stored_products(collection):
+    collection.insert_one({"_id": "111111111111"})
+    session = FakeProductSession({"111111111111"})
+    totals = ingest_off.ingest_by_barcode(collection, ["111111111111"], 10, session=session, pause=0)
+    assert totals["already_stored"] == 1 and session.calls == []
+
+
+def test_all_search_services_down_gives_clear_error(monkeypatch):
+    import src.http_utils as h
+    monkeypatch.setattr(h.time, "sleep", lambda s: None)
+    with pytest.raises(ApiError, match="from-usda-barcodes"):
+        ingest_off.fetch_page("united-states", 1, session=BrokenSession())
+
+
+def test_searchalicious_hits_are_read(monkeypatch):
+    import src.http_utils as h
+    monkeypatch.setattr(h.time, "sleep", lambda s: None)
+
+    class OnlySearchalicious:
+        def get(self, url, params, headers, timeout):
+            if "search.openfoodfacts.org" in url:
+                return FakeResponse({"hits": [{"code": "5000"}]})
+            raise requests.ConnectionError("down")
+
+    assert ingest_off.fetch_page("united-kingdom", 1, session=OnlySearchalicious()) == [{"code": "5000"}]

@@ -211,3 +211,9 @@ We report micro overall plus every allergen separately, because rare allergens h
 **⭐ What if the AI doesn't beat the tags?**
 That's still a finding: it would mean crowdsourced tags are more reliable than expected. The plan says we did not
 assume the AI would win.
+
+**⭐⭐⭐ The Open Food Facts search API failed during acquisition. How did you handle it?**
+We diagnosed it with a single test request: search failed but single-product lookup returned HTTP 200. So the code
+tries three search services in turn, and for US products we switched to looking up each USDA barcode on Open Food
+Facts. A 404 means "not in Open Food Facts" and is counted, not retried. A side effect is that every US product has a
+USDA match, which strengthens the cross-source comparison. We report this as a change from the plan.

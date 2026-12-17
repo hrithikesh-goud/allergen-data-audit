@@ -8,6 +8,8 @@ import logging
 import time
 from datetime import datetime, timezone
 
+import requests
+
 from src.config import (
     COLLECTIONS,
     OFF_FIELDS,
@@ -23,33 +25,41 @@ from src.http_utils import ApiError, get_json
 log = logging.getLogger(__name__)
 
 
-# Open Food Facts has two search endpoints. The v2 API is the modern one, but it is sometimes
-# overloaded (timeouts / HTTP 503). The older "cgi/search.pl" endpoint returns the same products
-# in the same JSON shape, so we use it as a fallback instead of stopping the whole download.
+# Open Food Facts search can be overloaded (timeouts / HTTP 5xx), so we try three search services in turn:
+#   1. the v2 search API (the documented one)
+#   2. Search-a-licious, their newer Elasticsearch-based search service
+#   3. the legacy cgi/search.pl endpoint
+# If all three fail, the run stops with a clear error. Single-product lookups (by barcode) use a
+# different, lighter part of the API - see ingest_by_barcode() below.
+OFF_SEARCHALICIOUS_URL = "https://search.openfoodfacts.org/search"
 OFF_LEGACY_SEARCH_URL = "https://world.openfoodfacts.org/cgi/search.pl"
+OFF_PRODUCT_URL = "https://world.openfoodfacts.org/api/v2/product/{code}"
+OFF_SECONDS_BETWEEN_LOOKUPS = 0.7   # product reads are limited to 100 a minute
 
 
 def fetch_page(country: str, page: int, session=None) -> list:
-    """Download one page of products sold in one country (v2 API, then the legacy endpoint)."""
+    """Download one page of products sold in one country, trying each search service in turn."""
     headers = {"User-Agent": OFF_USER_AGENT}
-    params = {
-        "countries_tags_en": country,
-        "fields": ",".join(OFF_FIELDS),
-        "page": page,
-        "page_size": OFF_PAGE_SIZE,
-        "sort_by": "unique_scans_n",  # most-scanned products first: real, popular items
-    }
-    try:
-        data = get_json(OFF_SEARCH_URL, params, headers=headers, session=session)
-    except ApiError:
-        log.warning("v2 search failed for page %s; trying the legacy search endpoint", page)
-        legacy = {
-            "action": "process", "json": 1,
-            "tagtype_0": "countries", "tag_contains_0": "contains", "tag_0": country,
-            "fields": params["fields"], "page": page, "page_size": OFF_PAGE_SIZE, "sort_by": "unique_scans_n",
-        }
-        data = get_json(OFF_LEGACY_SEARCH_URL, legacy, headers=headers, session=session)
-    return data.get("products", [])
+    fields = ",".join(OFF_FIELDS)
+    attempts = [
+        ("v2 search", OFF_SEARCH_URL, {"countries_tags_en": country, "fields": fields, "page": page,
+                                       "page_size": OFF_PAGE_SIZE, "sort_by": "unique_scans_n"}),
+        ("Search-a-licious", OFF_SEARCHALICIOUS_URL, {"q": f'countries_tags:"en:{country}"', "fields": fields,
+                                                      "page": page, "page_size": OFF_PAGE_SIZE}),
+        ("legacy search", OFF_LEGACY_SEARCH_URL, {"action": "process", "json": 1, "tagtype_0": "countries",
+                                                  "tag_contains_0": "contains", "tag_0": country, "fields": fields,
+                                                  "page": page, "page_size": OFF_PAGE_SIZE}),
+    ]
+    for name, url, params in attempts:
+        try:
+            data = get_json(url, params, headers=headers, session=session, retries=2)
+        except ApiError:
+            log.warning("%s failed for %s page %s; trying the next search service", name, country, page)
+            continue
+        # v2 and legacy return {"products": [...]}; Search-a-licious returns {"hits": [...]}
+        return data.get("products") or data.get("hits") or []
+    raise ApiError(f"All Open Food Facts search services failed for {country} page {page}. "
+                   "For US products use: python -m src.ingest_off --region us --from-usda-barcodes")
 
 
 def is_valid_raw(product: dict) -> bool:
@@ -106,16 +116,90 @@ def ingest(collection, region: str, max_products: int, session=None, pause: floa
     return totals
 
 
+# ---------------------------------------------------------------------------
+# Acquisition by barcode (used when search is down, and it guarantees US <-> USDA matches)
+# ---------------------------------------------------------------------------
+
+def off_code(gtin) -> str:
+    """USDA stores GTIN/UPC codes of 12-14 digits; Open Food Facts uses 13-digit EAN for most US products.
+    Keep digits only and trim extra leading zeros down to 13 digits (12-digit UPCs work as they are)."""
+    digits = "".join(ch for ch in str(gtin or "") if ch.isdigit())
+    while len(digits) > 13 and digits.startswith("0"):
+        digits = digits[1:]
+    return digits
+
+
+def fetch_product(code: str, session=None, retries: int = 3):
+    """Look up one product. Returns the product dict, or None if Open Food Facts doesn't have it.
+    A 404 means 'not in the database' - normal, not an error - so it is not retried."""
+    session = session or requests.Session()
+    for attempt in range(1, retries + 1):
+        try:
+            r = session.get(OFF_PRODUCT_URL.format(code=code), params={"fields": ",".join(OFF_FIELDS)},
+                            headers={"User-Agent": OFF_USER_AGENT}, timeout=60)
+            if r.status_code == 404:
+                return None
+            r.raise_for_status()
+            data = r.json()
+            if data.get("status") != 1:
+                return None
+            product = data.get("product") or {}
+            product.setdefault("code", data.get("code", code))
+            return product
+        except (requests.RequestException, ValueError) as err:
+            log.warning("Lookup of %s failed (attempt %s/%s): %s", code, attempt, retries, err)
+            time.sleep(5 * attempt)
+    raise ApiError(f"Product lookup for {code} kept failing; Open Food Facts may be down")
+
+
+def ingest_by_barcode(collection, barcodes: list, max_products: int, region: str = "us", session=None,
+                      pause: float = OFF_SECONDS_BETWEEN_LOOKUPS) -> dict:
+    """Look up each barcode on Open Food Facts until the collection holds max_products."""
+    acquired_at = datetime.now(timezone.utc)
+    totals = {"looked_up": 0, "found": 0, "not_in_off": 0, "already_stored": 0}
+    stored = {d["_id"] for d in collection.find({}, {"_id": 1})}
+    for code in dict.fromkeys(off_code(b) for b in barcodes if off_code(b)):  # keeps order, no repeats
+        if collection.count_documents({}) >= max_products:
+            break
+        if code in stored or code.zfill(13) in stored:
+            totals["already_stored"] += 1
+            continue
+        product = fetch_product(code, session=session)
+        totals["looked_up"] += 1
+        if product:
+            save_products(collection, [product], region, acquired_at)
+            totals["found"] += 1
+        else:
+            totals["not_in_off"] += 1
+        if totals["looked_up"] % 50 == 0:
+            log.info("Looked up %s barcodes: %s found; collection now %s/%s", totals["looked_up"],
+                     totals["found"], collection.count_documents({}), max_products)
+        time.sleep(pause)
+    return totals
+
+
 def main():
     parser = argparse.ArgumentParser(description="Download Open Food Facts products into MongoDB")
     parser.add_argument("--region", choices=list(OFF_REGIONS), required=True)
     parser.add_argument("--max-products", type=int, default=100)
     parser.add_argument("--start-page", type=int, default=1, help="resume a stopped download from this page")
+    parser.add_argument("--from-usda-barcodes", action="store_true",
+                        help="US only: look up the barcodes already in raw_usda instead of searching")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    collection = get_db()[COLLECTIONS[args.region]]
-    totals = ingest(collection, args.region, args.max_products, start_page=args.start_page)
+    db = get_db()
+    collection = db[COLLECTIONS[args.region]]
+    if args.from_usda_barcodes:
+        if args.region != "us":
+            raise SystemExit("--from-usda-barcodes only makes sense for --region us (USDA is US data)")
+        barcodes = [d["raw"].get("gtinUpc") for d in db[COLLECTIONS["usda"]].find({}, {"raw.gtinUpc": 1})]
+        if not barcodes:
+            raise SystemExit("raw_usda is empty. Run first: python -m src.ingest_usda --max-products 3000")
+        log.info("Looking up %s USDA barcodes on Open Food Facts (about 0.7 s each)", len(barcodes))
+        totals = ingest_by_barcode(collection, barcodes, args.max_products)
+    else:
+        totals = ingest(collection, args.region, args.max_products, start_page=args.start_page)
     log.info("Done: %s", totals)
     log.info("%s now holds %s products", collection.name, collection.count_documents({}))
 

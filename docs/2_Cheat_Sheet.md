@@ -143,3 +143,10 @@ db.clean_usda.countDocuments()
 ### MongoDB collections (final)
 `raw_off_us`, `raw_usda`, `raw_off_uk` -> `clean_off_us`, `clean_usda`, `clean_off_uk` -> `matched_products` ->
 `allergen_predictions` -> `label_sample`, `labels`; counts in `cleaning_reports`.
+
+### When Open Food Facts search is down (17 Dec 2026)
+| Command | What it does |
+|---|---|
+| `python -m src.ingest_off --region us --max-products 3000 --from-usda-barcodes` | Look up USDA barcodes one by one on OFF (single-product API) |
+| `python -m src.ingest_off --region uk_ie --max-products 3000` | Tries v2 search -> Search-a-licious -> legacy search |
+| `python -m src.ingest_off --region uk_ie --max-products 3000 --start-page 12` | Resume a stopped download |

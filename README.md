@@ -65,6 +65,19 @@ python -m src.ingest_usda --max-products 2000
 Running any script again does not create duplicates: each product's barcode (Open Food Facts) or FDC ID (USDA)
 is its `_id`, and products are saved with an upsert.
 
+### If Open Food Facts search is down
+
+The script tries three search services in turn (v2 search, Search-a-licious, legacy search). If all of them fail,
+US products can be collected **by barcode** instead, using the barcodes already downloaded from USDA. This uses the
+single-product API (a different, lighter part of Open Food Facts) and means every US product also has a USDA match:
+
+```powershell
+python -m src.ingest_usda --max-products 3000
+python -m src.ingest_off --region us --max-products 3000 --from-usda-barcodes   # ~0.7 s per barcode
+```
+Barcodes Open Food Facts does not have are skipped and counted (`not_in_off`). If the collection is still short,
+download more USDA products (e.g. `--max-products 6000`) and run the barcode step again; it skips products it already has.
+
 ## Clean the data (Stage 2)
 
 ```powershell
