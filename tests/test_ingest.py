@@ -273,3 +273,27 @@ def test_endless_429_stops_with_clear_message(monkeypatch):
 
     with pytest.raises(ApiError, match="15 minutes"):
         io.fetch_product("1", session=AlwaysLimited(), max_rate_limit_waits=3)
+
+
+def test_search_page_is_retried_after_a_wait(monkeypatch):
+    import src.ingest_off as io
+    sleeps, calls = [], {"n": 0}
+    monkeypatch.setattr(io.time, "sleep", lambda s: sleeps.append(s))
+
+    def flaky(country, page, session=None):
+        calls["n"] += 1
+        if calls["n"] < 3:
+            raise ApiError("all down")
+        return [{"code": "1"}]
+
+    monkeypatch.setattr(io, "fetch_page", flaky)
+    assert io.fetch_page_patiently("united-kingdom", 7) == [{"code": "1"}]
+    assert sleeps == [120, 120]
+
+
+def test_search_page_gives_resume_hint_when_it_keeps_failing(monkeypatch):
+    import src.ingest_off as io
+    monkeypatch.setattr(io.time, "sleep", lambda s: None)
+    monkeypatch.setattr(io, "fetch_page", lambda *a, **k: (_ for _ in ()).throw(ApiError("down")))
+    with pytest.raises(ApiError, match="--start-page 7"):
+        io.fetch_page_patiently("united-kingdom", 7, rounds=2)

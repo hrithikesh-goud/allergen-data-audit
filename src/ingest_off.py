@@ -62,6 +62,22 @@ def fetch_page(country: str, page: int, session=None) -> list:
                    "For US products use: python -m src.ingest_off --region us --from-usda-barcodes")
 
 
+def fetch_page_patiently(country: str, page: int, session=None, rounds: int = 5, wait: int = 120) -> list:
+    """Open Food Facts search fails on and off. Instead of stopping the whole download when every
+    search service fails for one page, wait 2 minutes and try that page again (up to 5 rounds).
+    Only if it keeps failing for ~10 minutes do we stop, with a message saying how to resume."""
+    for round_no in range(1, rounds + 1):
+        try:
+            return fetch_page(country, page, session=session)
+        except ApiError:
+            if round_no == rounds:
+                raise ApiError(f"Open Food Facts search kept failing for {country} page {page}. "
+                               f"Wait 15 minutes, then resume with: --start-page {page}")
+            log.warning("All search services failed for %s page %s (round %s/%s). Waiting %s s...",
+                        country, page, round_no, rounds, wait)
+            time.sleep(wait)
+
+
 def is_valid_raw(product: dict) -> bool:
     """A raw product is worth keeping only if it has a barcode."""
     code = product.get("code")
@@ -98,7 +114,7 @@ def ingest(collection, region: str, max_products: int, session=None, pause: floa
     for i, country in enumerate(OFF_REGIONS[region]):
         page = start_page if i == 0 else 1
         while collection.count_documents({}) < max_products:  # counts earlier runs too, so resuming works
-            products = fetch_page(country, page, session=session)
+            products = fetch_page_patiently(country, page, session=session)
             if not products:
                 log.info("%s: no more products after page %s", country, page - 1)
                 break
