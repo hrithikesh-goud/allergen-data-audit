@@ -267,3 +267,13 @@ def test_full_evaluation_end_to_end(db):
 def test_evaluation_without_predictions_gives_clear_error(db):
     with pytest.raises(RuntimeError, match="extract"):
         evaluate.evaluate(db)
+
+
+def test_sample_export_and_load_round_trip(db, tmp_path):
+    from src import sample_data
+    db["raw_off_us"].insert_many([{"_id": str(i), "raw": {"ingredients_text": "milk"}} for i in range(5)])
+    assert sample_data.export_sample(db, 3, tmp_path)["raw_off_us"] == 3
+    fresh = mongomock.MongoClient()["fresh"]
+    sample_data.load_sample(fresh, tmp_path)
+    sample_data.load_sample(fresh, tmp_path)   # loading twice does not duplicate
+    assert fresh["raw_off_us"].count_documents({}) == 3

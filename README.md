@@ -129,6 +129,15 @@ in `src/allergens.py`.
 - Cohen's kappa needs at least two people labelling the shared products. If only one person labels, the report says so.
 - Coconut is not counted as a tree nut (FDA guidance, January 2025).
 
+## Running from the included sample (no API key, no internet for the data)
+
+```powershell
+python -m src.sample_data --load              # 100 records per dataset from data/sample/
+python -m src.run_pipeline --extract          # clean -> match -> extract -> evaluate
+streamlit run app.py
+```
+To refresh the sample from your full database: `python -m src.sample_data --export 100`.
+
 ## Working as a team: one shared database
 
 With local Docker, each member's data stays on their own laptop. For team work we use one free **MongoDB Atlas** (M0)
