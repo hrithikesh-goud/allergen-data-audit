@@ -297,3 +297,42 @@ def test_search_page_gives_resume_hint_when_it_keeps_failing(monkeypatch):
     monkeypatch.setattr(io, "fetch_page", lambda *a, **k: (_ for _ in ()).throw(ApiError("down")))
     with pytest.raises(ApiError, match="--start-page 7"):
         io.fetch_page_patiently("united-kingdom", 7, rounds=2)
+
+
+def test_ingest_by_category_dedupes_skips_failures_and_stops(collection, monkeypatch):
+    import src.ingest_off as io
+    monkeypatch.setattr(io.time, "sleep", lambda s: None)
+    monkeypatch.setattr(io, "OFF_CATEGORIES", ["snacks", "broken", "dairies"])
+
+    def fake(country, page, session=None, rounds=2, wait=60, category=None):
+        if category == "broken":
+            raise ApiError("down")
+        if page > 1:
+            return []
+        return {"snacks": [{"code": "1"}, {"code": "2"}], "dairies": [{"code": "2"}, {"code": "3"}]}[category]
+
+    monkeypatch.setattr(io, "fetch_page_patiently", fake)
+    totals = io.ingest_by_category(collection, "uk_ie", 10, pause=0)
+    assert collection.count_documents({}) == 3           # product "2" in two categories stored once
+    assert totals["categories_skipped"] == 2             # "broken" skipped for both countries, run continued
+
+
+def test_category_filter_reaches_every_search_service():
+    seen = []
+
+    class Recorder:
+        def get(self, url, params, headers, timeout):
+            seen.append((url, dict(params)))
+            raise requests.ConnectionError("down")
+
+    import src.http_utils as h
+    original = h.time.sleep
+    h.time.sleep = lambda s: None
+    try:
+        with pytest.raises(ApiError):
+            ingest_off.fetch_page("united-kingdom", 1, session=Recorder(), category="snacks")
+    finally:
+        h.time.sleep = original
+    assert any(p.get("categories_tags_en") == "snacks" for _, p in seen)
+    assert any('categories_tags:"en:snacks"' in p.get("q", "") for _, p in seen)
+    assert any(p.get("tag_1") == "snacks" for _, p in seen)

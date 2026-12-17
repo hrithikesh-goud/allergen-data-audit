@@ -37,18 +37,25 @@ OFF_PRODUCT_URL = "https://world.openfoodfacts.org/api/v2/product/{code}"
 OFF_SECONDS_BETWEEN_LOOKUPS = 1.5   # product reads are rate-limited per computer; ~40 a minute stays well under it
 
 
-def fetch_page(country: str, page: int, session=None) -> list:
-    """Download one page of products sold in one country, trying each search service in turn."""
+def fetch_page(country: str, page: int, session=None, category: str | None = None) -> list:
+    """Download one page of products sold in one country (optionally one category),
+    trying each search service in turn."""
     headers = {"User-Agent": OFF_USER_AGENT}
     fields = ",".join(OFF_FIELDS)
+    v2 = {"countries_tags_en": country, "fields": fields, "page": page, "page_size": OFF_PAGE_SIZE,
+          "sort_by": "unique_scans_n"}
+    q = f'countries_tags:"en:{country}"'
+    legacy = {"action": "process", "json": 1, "tagtype_0": "countries", "tag_contains_0": "contains",
+              "tag_0": country, "fields": fields, "page": page, "page_size": OFF_PAGE_SIZE}
+    if category:
+        v2["categories_tags_en"] = category
+        q += f' AND categories_tags:"en:{category}"'
+        legacy.update({"tagtype_1": "categories", "tag_contains_1": "contains", "tag_1": category})
     attempts = [
-        ("v2 search", OFF_SEARCH_URL, {"countries_tags_en": country, "fields": fields, "page": page,
-                                       "page_size": OFF_PAGE_SIZE, "sort_by": "unique_scans_n"}),
-        ("Search-a-licious", OFF_SEARCHALICIOUS_URL, {"q": f'countries_tags:"en:{country}"', "fields": fields,
-                                                      "page": page, "page_size": OFF_PAGE_SIZE}),
-        ("legacy search", OFF_LEGACY_SEARCH_URL, {"action": "process", "json": 1, "tagtype_0": "countries",
-                                                  "tag_contains_0": "contains", "tag_0": country, "fields": fields,
-                                                  "page": page, "page_size": OFF_PAGE_SIZE}),
+        ("v2 search", OFF_SEARCH_URL, v2),
+        ("Search-a-licious", OFF_SEARCHALICIOUS_URL, {"q": q, "fields": fields, "page": page,
+                                                      "page_size": OFF_PAGE_SIZE}),
+        ("legacy search", OFF_LEGACY_SEARCH_URL, legacy),
     ]
     for name, url, params in attempts:
         try:
@@ -62,13 +69,15 @@ def fetch_page(country: str, page: int, session=None) -> list:
                    "For US products use: python -m src.ingest_off --region us --from-usda-barcodes")
 
 
-def fetch_page_patiently(country: str, page: int, session=None, rounds: int = 5, wait: int = 120) -> list:
+def fetch_page_patiently(country: str, page: int, session=None, rounds: int = 5, wait: int = 120,
+                         category: str | None = None) -> list:
     """Open Food Facts search fails on and off. Instead of stopping the whole download when every
     search service fails for one page, wait 2 minutes and try that page again (up to 5 rounds).
     Only if it keeps failing for ~10 minutes do we stop, with a message saying how to resume."""
     for round_no in range(1, rounds + 1):
         try:
-            return fetch_page(country, page, session=session)
+            return fetch_page(country, page, session=session, category=category) if category \
+                else fetch_page(country, page, session=session)
         except ApiError:
             if round_no == rounds:
                 raise ApiError(f"Open Food Facts search kept failing for {country} page {page}. "
@@ -129,6 +138,49 @@ def ingest(collection, region: str, max_products: int, session=None, pause: floa
             time.sleep(pause)  # respect the 10 requests/minute search limit
         if collection.count_documents({}) >= max_products:
             break
+    return totals
+
+
+# ---------------------------------------------------------------------------
+# Acquisition by category (when deep search pages keep failing)
+# ---------------------------------------------------------------------------
+# Search gets slower the deeper you page (page 11 = skip the first 1,000 results), and that is where
+# Open Food Facts kept timing out. Splitting the same country into common food categories keeps every
+# request on the first few pages. A product in two categories is simply upserted once.
+OFF_CATEGORIES = [
+    "snacks", "biscuits-and-cakes", "chocolates", "confectioneries", "breakfast-cereals", "breads",
+    "dairies", "cheeses", "yogurts", "desserts", "frozen-foods", "meals", "sauces", "condiments",
+    "spreads", "plant-based-foods", "meats", "seafood", "beverages", "soups", "pastas", "crisps",
+]
+
+
+def ingest_by_category(collection, region: str, max_products: int, session=None,
+                       pause: float = OFF_SECONDS_BETWEEN_PAGES, pages_per_category: int = 4) -> dict:
+    acquired_at = datetime.now(timezone.utc)
+    totals = {"requests": 0, "received": 0, "new": 0, "categories_skipped": 0}
+    for country in OFF_REGIONS[region]:
+        for category in OFF_CATEGORIES:
+            for page in range(1, pages_per_category + 1):
+                if collection.count_documents({}) >= max_products:
+                    return totals
+                before = collection.count_documents({})
+                try:
+                    products = fetch_page_patiently(country, page, session=session, rounds=2, wait=60,
+                                                    category=category)
+                except ApiError:
+                    log.warning("Skipping %s / %s from page %s: search kept failing", country, category, page)
+                    totals["categories_skipped"] += 1
+                    break
+                totals["requests"] += 1
+                if not products:
+                    break
+                save_products(collection, products[: max_products - before], region, acquired_at)
+                new = collection.count_documents({}) - before
+                totals["received"] += len(products)
+                totals["new"] += new
+                log.info("%s / %s page %s: %s new (collection now %s/%s)", country, category, page, new,
+                         collection.count_documents({}), max_products)
+                time.sleep(pause)
     return totals
 
 
@@ -214,6 +266,8 @@ def main():
     parser.add_argument("--start-page", type=int, default=1, help="resume a stopped download from this page")
     parser.add_argument("--from-usda-barcodes", action="store_true",
                         help="US only: look up the barcodes already in raw_usda instead of searching")
+    parser.add_argument("--by-category", action="store_true",
+                        help="split the search into food categories (use when deep pages keep failing)")
     parser.add_argument("--pause", type=float, default=OFF_SECONDS_BETWEEN_LOOKUPS,
                         help="seconds between barcode lookups (raise it if you see 429 errors)")
     args = parser.parse_args()
@@ -229,6 +283,8 @@ def main():
             raise SystemExit("raw_usda is empty. Run first: python -m src.ingest_usda --max-products 3000")
         log.info("Looking up %s USDA barcodes on Open Food Facts (one every %s s)", len(barcodes), args.pause)
         totals = ingest_by_barcode(collection, barcodes, args.max_products, pause=args.pause)
+    elif args.by_category:
+        totals = ingest_by_category(collection, args.region, args.max_products)
     else:
         totals = ingest(collection, args.region, args.max_products, start_page=args.start_page)
     log.info("Done: %s", totals)
