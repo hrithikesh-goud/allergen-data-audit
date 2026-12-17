@@ -139,3 +139,31 @@ def test_query1_finds_untagged_milk(collection):
         {"code": "3", "ingredients_text": "Sugar, cocoa", "allergens_tags": []},          # no milk at all
     ], "us", NOW)
     assert [doc["_id"] for doc in query1_milk_not_tagged(collection)] == ["1"]
+
+
+def test_off_falls_back_to_legacy_search_when_v2_fails(collection, monkeypatch):
+    """If the v2 search API is down, the legacy endpoint is used instead of stopping."""
+    import src.http_utils as h
+    monkeypatch.setattr(h.time, "sleep", lambda s: None)
+
+    class V2DownSession:
+        def __init__(self):
+            self.legacy_calls = 0
+
+        def get(self, url, params, headers, timeout):
+            if "search.pl" not in url:
+                raise requests.ConnectionError("v2 overloaded")
+            self.legacy_calls += 1
+            page = [{"code": "1", "product_name": "A"}, {"code": "2", "product_name": "B"}]
+            return FakeResponse({"products": page if params["page"] == 1 else []})
+
+    session = V2DownSession()
+    ingest_off.ingest(collection, "us", 10, session=session, pause=0)
+    assert collection.count_documents({}) == 2 and session.legacy_calls >= 1
+
+
+def test_off_resume_counts_products_already_saved(collection):
+    collection.insert_one({"_id": "old"})
+    session = FakeOffSession({"united-states": [[{"code": "1"}, {"code": "2"}, {"code": "3"}]]})
+    ingest_off.ingest(collection, "us", 3, session=session, pause=0)
+    assert collection.count_documents({}) == 3   # 1 already there + 2 new, never over the target
