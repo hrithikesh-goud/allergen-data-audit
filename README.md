@@ -19,12 +19,12 @@ manufacturer-supplied ingredient text for US products with the same barcode.
 
 | Stage | Status |
 |---|---|
-| 1. MongoDB setup + ingestion of all 3 datasets + Query 1 | Built, tests pass; full downloads to run |
-| 2. Validation and cleaning (`clean_off_us`, `clean_usda`, `clean_off_uk`) | Built, tests pass |
-| 3. Barcode matching (OFF US with USDA) | To do |
-| 4. GLiNER allergen extractor (`allergen_predictions`) | To do |
-| 5. Streamlit app | To do |
-| 6. Evaluation on hand-labelled products | To do |
+| 1. MongoDB setup + ingestion of all 3 datasets + Query 1 | Built, tested |
+| 2. Validation and cleaning (`clean_off_us`, `clean_usda`, `clean_off_uk`) | Built, tested |
+| 3. Barcode matching OFF US with USDA (`matched_products`) | Built, tested |
+| 4. Allergen extractors: GLiNER + keyword baseline + tags (`allergen_predictions`), Query 2 | Built, tested |
+| 5. Streamlit app: product check, overview charts, labelling page | Built, tested |
+| 6. Hand labels (`labels`) and evaluation (`reports/`) | Built, tested; labelling is done by people |
 
 ## Prerequisites
 
@@ -41,7 +41,7 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env        # then add your email and USDA key
 docker compose up -d          # starts MongoDB on localhost:27017
-pytest                        # 21 tests should pass
+pytest                        # 50 tests should pass (no Docker or internet needed)
 ```
 
 On macOS/Linux use `source .venv/bin/activate` and `cp` instead of `copy`.
@@ -76,6 +76,59 @@ python -m src.run_pipeline             # or: clean every dataset that has been d
 
 Each run prints how many records each step removed. The counts are also saved in the `cleaning_reports` collection.
 
+## Stages 3 to 6: matching, AI, app, evaluation
+
+```powershell
+# Stage 3: match US products with USDA by barcode
+python -m src.ingest_usda --targeted 300      # look up 300 OFF US barcodes in USDA (~20 min, 1,000 req/hour limit)
+python -m src.clean --dataset usda
+python -m src.match                           # -> matched_products, prints the match rate
+
+# Stage 4: run the three methods on every cleaned product (first run downloads GLiNER, ~600 MB)
+python -m src.extract --dataset us --limit 50 # quick check first
+python -m src.extract --dataset us            # ~2,000 products, roughly 10-20 min on a laptop CPU
+python -m src.extract --dataset uk_ie
+python -m src.queries --region us --query 2 --category en:snacks
+
+# Stage 5: the app (opens http://localhost:8501)
+streamlit run app.py
+
+# Stage 6: hand labels, then evaluation
+python -m src.labelling --sample --per-region 150 --overlap 25 --labellers Hrithikesh Durga Shain
+#   ...label in the app (Labelling page), looking at the PHOTO, not the typed text...
+python -m src.labelling --export data/labels/labels.csv   # keep the labels in the code archive
+python -m src.evaluate                                     # -> reports/results.md, results.json, figures/
+```
+
+Or run everything after the downloads in one go: `python -m src.run_pipeline --extract`.
+
+### What each stage produces
+
+| Collection / file | One document = | Made by |
+|---|---|---|
+| `matched_products` | one barcode found in both OFF US and USDA, with both ingredient texts and their word overlap | `src/match.py` |
+| `allergen_predictions` | one product in one region (`_id` = `us:<barcode>` or `uk_ie:<barcode>`): tags, keyword result, GLiNER result with scores and highlighted spans, mismatch flag, model name | `src/extract.py` |
+| `label_sample` | one product chosen for labelling (fixed random seed 42), who must label it, whether it is a shared (kappa) product | `src/labelling.py` |
+| `labels` | one person's answer for one product: allergens, "may contain" (scored separately), unreadable flag | the app |
+| `reports/results.md` | the evaluation tables: recall (with 95% bootstrap CI), precision, F1 per method and allergen, threshold sweep, kappa, USDA cross-check | `src/evaluate.py` |
+
+### The AI component in one paragraph
+
+GLiNER (`urchade/gliner_small-v2.1`, Apache-2.0) is a zero-shot named-entity recognition model: we give it the
+names of the entity types we want ("milk or dairy ingredient", "tree nut", "sulphite preservative"...) and it finds
+matching spans without any training. Long ingredient lists are split at commas into chunks the model can read. Two
+"decoy" labels ("plant-based milk alternative", "flavouring") give look-alikes such as *coconut milk* somewhere else
+to go. Every span with confidence ≥ 0.3 is stored; an allergen counts as found at ≥ 0.5, and evaluation also tries
+0.3 to 0.9. Labels in the US and UK/EU lists have different names, so both are translated through one shared vocabulary
+in `src/allergens.py`.
+
+### Honest limits of the evaluation
+
+- Ground truth comes from label photos, which can be old, blurry or missing (those are marked unreadable and left out).
+- Rare allergens (lupin, molluscs) may have no positive examples in 150 products; their recall is then shown as "–".
+- Cohen's kappa needs at least two people labelling the shared products. If only one person labels, the report says so.
+- Coconut is not counted as a tree nut (FDA guidance, January 2025).
+
 ## Working as a team: one shared database
 
 With local Docker, each member's data stays on their own laptop. For team work we use one free **MongoDB Atlas** (M0)
@@ -97,8 +150,14 @@ src/http_utils.py    shared API helper with retries and a clear error
 src/allergens.py     US (9) and UK/EU (14) allergen lists
 src/ingest_off.py    datasets 1 and 3: Open Food Facts -> raw_off_us / raw_off_uk
 src/ingest_usda.py   dataset 2: USDA FoodData Central -> raw_usda
-src/queries.py       Query 1 (Query 2 comes after the extractor)
+src/queries.py       Query 1 (raw data) and Query 2 (category mismatches, plus an aggregation)
 src/clean.py         Stage 2: validation and cleaning, with counts per step
+src/match.py         Stage 3: barcode matching OFF US <-> USDA
+src/extract.py       Stage 4: GLiNER extractor, keyword baseline, mismatch flag
+src/app_logic.py     Stage 5: input validation and lookups used by the app
+app.py               Stage 5: Streamlit app (streamlit run app.py)
+src/labelling.py     Stage 6: reproducible sample, saving/exporting hand labels
+src/evaluate.py      Stage 6: recall/precision/F1, bootstrap CI, kappa, charts
 src/run_pipeline.py  runs all stages in order (the three parts become one project here)
 tests/               pytest tests (fake MongoDB and fake APIs; no Docker or internet needed)
 ```
@@ -109,6 +168,7 @@ tests/               pytest tests (fake MongoDB and fake APIs; no Docker or inte
 |---|---|---|---|
 | 1 and 3 | Open Food Facts, https://world.openfoodfacts.org | Open Database Licence (ODbL), with attribution | record on first run |
 | 2 | USDA FoodData Central, https://fdc.nal.usda.gov | US government public data | record on first run |
+| Model | GLiNER `urchade/gliner_small-v2.1`, https://huggingface.co/urchade/gliner_small-v2.1 | Apache-2.0 | record on first run |
 
 Open Food Facts allows 10 search requests a minute, so the script waits 7 seconds between pages and sends a custom
 User-Agent. USDA allows 1,000 requests an hour per key; the script waits 4 seconds between pages of 200.

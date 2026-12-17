@@ -1,5 +1,16 @@
+# Data acquisition and storage
 requests==2.34.2
 pymongo==4.20.3
 python-dotenv==1.2.3
+# Processing, evaluation and charts
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+# AI model (installs PyTorch, about 200 MB on Windows/CPU)
+gliner==0.2.30
+# Web app
+streamlit==1.68.0
+# Testing
 pytest==9.1.1
 mongomock==4.3.0

@@ -1,0 +1,120 @@
+"""Stage 6a - The hand-labelled test set (ground truth).
+
+  python -m src.labelling --sample --per-region 150 --overlap 25 --labellers Hrithikesh Durga Shain
+  python -m src.labelling --export data/labels/labels.csv     (save labels to a file for the code archive)
+  python -m src.labelling --import data/labels/labels.csv     (load them into a fresh database)
+
+Labels are made in the Streamlit app (Labelling page) by looking at the PHOTO of the ingredient
+list, not the typed text - the typed text is what we are testing, so it cannot be the answer key.
+"""
+import argparse
+import csv
+import logging
+import random
+from datetime import datetime, timezone
+from pathlib import Path
+
+from src.allergens import RULE_SETS
+from src.db import get_db
+
+log = logging.getLogger(__name__)
+SEED = 42  # fixed seed: anyone re-running the sample gets exactly the same products
+
+
+def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int = SEED) -> dict:
+    """Pick a random, reproducible set of products to label in each region.
+
+    The first `overlap` products in each region are labelled by EVERY labeller (to measure agreement
+    with Cohen's kappa). The rest are shared out in turn, so the work is split fairly.
+    """
+    if db["labels"].count_documents({}):
+        raise RuntimeError("Labels already exist. Changing the sample now would orphan them. "
+                           "Delete the 'labels' collection first if you really want a new sample.")
+    out = db["label_sample"]
+    out.delete_many({})
+    counts = {}
+    for region in ("us", "uk_ie"):
+        ids = sorted(d["_id"] for d in db["allergen_predictions"].find({"region": region}, {"_id": 1}))
+        rng = random.Random(f"{seed}-{region}")
+        chosen = rng.sample(ids, min(per_region, len(ids)))
+        docs = []
+        for i, pid in enumerate(chosen):
+            shared = i < overlap
+            docs.append({"_id": pid, "region": region, "barcode": pid.split(":", 1)[1], "order": i,
+                         "overlap": shared,
+                         "assigned_to": list(labellers) if shared else [labellers[(i - overlap) % len(labellers)]]})
+        if docs:
+            out.insert_many(docs)
+        counts[region] = len(docs)
+    return counts
+
+
+def save_label(db, labeller: str, prediction_id: str, allergens: list, may_contain: list,
+               unreadable: bool = False, note: str = "") -> dict:
+    """Save one person's answer for one product. Saving again overwrites (fixing a mistake is allowed)."""
+    labeller = (labeller or "").strip()
+    if not labeller:
+        raise ValueError("Choose your name before labelling.")
+    region = prediction_id.split(":", 1)[0]
+    valid = set(RULE_SETS[region])
+    bad = (set(allergens) | set(may_contain)) - valid
+    if bad:
+        raise ValueError(f"Not allergens under the {region} rules: {sorted(bad)}")
+    doc = {"_id": f"{labeller}|{prediction_id}", "labeller": labeller, "prediction_id": prediction_id,
+           "region": region, "allergens": sorted(allergens), "may_contain": sorted(may_contain),
+           "unreadable": bool(unreadable), "note": note, "labelled_at": datetime.now(timezone.utc)}
+    db["labels"].replace_one({"_id": doc["_id"]}, doc, upsert=True)
+    return doc
+
+
+def queue_for(db, labeller: str, region: str, everything: bool = False) -> list:
+    """The products this person still has to label, in sample order."""
+    query = {"region": region} if everything else {"region": region, "assigned_to": labeller}
+    done = {d["prediction_id"] for d in db["labels"].find({"labeller": labeller}, {"prediction_id": 1})}
+    return [d for d in db["label_sample"].find(query).sort("order", 1) if d["_id"] not in done]
+
+
+def export_labels(db, path: str) -> int:
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    rows = list(db["labels"].find({}).sort("_id", 1))
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["labeller", "prediction_id", "allergens", "may_contain", "unreadable", "note"])
+        for r in rows:
+            w.writerow([r["labeller"], r["prediction_id"], ";".join(r["allergens"]), ";".join(r["may_contain"]),
+                        int(r["unreadable"]), r.get("note", "")])
+    return len(rows)
+
+
+def import_labels(db, path: str) -> int:
+    n = 0
+    with open(path, encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            split = lambda s: [x for x in (s or "").split(";") if x]  # noqa: E731
+            save_label(db, row["labeller"], row["prediction_id"], split(row["allergens"]),
+                       split(row["may_contain"]), row["unreadable"] == "1", row.get("note", ""))
+            n += 1
+    return n
+
+
+def main():
+    p = argparse.ArgumentParser(description="Hand-labelled test set")
+    p.add_argument("--sample", action="store_true")
+    p.add_argument("--per-region", type=int, default=150)
+    p.add_argument("--overlap", type=int, default=25)
+    p.add_argument("--labellers", nargs="+", default=["Hrithikesh"])
+    p.add_argument("--export", metavar="CSV")
+    p.add_argument("--import", dest="import_", metavar="CSV")
+    a = p.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    db = get_db()
+    if a.sample:
+        print("Sample created:", create_sample(db, a.per_region, a.overlap, a.labellers))
+    if a.export:
+        print(f"{export_labels(db, a.export)} labels written to {a.export}")
+    if a.import_:
+        print(f"{import_labels(db, a.import_)} labels loaded from {a.import_}")
+
+
+if __name__ == "__main__":
+    main()

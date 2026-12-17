@@ -84,16 +84,49 @@ def ingest(collection, max_products: int, session=None, pause: float = USDA_SECO
     return totals
 
 
+def ingest_targeted(collection, barcodes: list, session=None, pause: float = 3.7) -> dict:
+    """Look up specific Open Food Facts barcodes in USDA, one search per barcode.
+
+    Why: a general word search ("snack", "cereal") rarely returns the same products that
+    Open Food Facts holds, so few barcodes match. Searching by barcode finds the same product directly.
+    3.7 seconds between calls keeps us under USDA's limit of 1,000 requests an hour.
+    """
+    acquired_at = datetime.now(timezone.utc)
+    totals = {"searched": 0, "found": 0, "saved": 0}
+    for barcode in barcodes:
+        foods = fetch_page(barcode, 1, session=session)
+        totals["searched"] += 1
+        # Keep only the exact product: the search can also return foods that merely mention the number
+        same = [f for f in foods if str(f.get("gtinUpc") or "").lstrip("0") == barcode.lstrip("0")]
+        if same:
+            totals["found"] += 1
+            totals["saved"] += save_foods(collection, same, f"barcode:{barcode}", acquired_at)["saved"]
+        if totals["searched"] % 25 == 0:
+            log.info("Targeted lookup: %s searched, %s found in USDA", totals["searched"], totals["found"])
+        time.sleep(pause)
+    return totals
+
+
 def main():
     parser = argparse.ArgumentParser(description="Download USDA branded foods into MongoDB")
     parser.add_argument("--max-products", type=int, default=100)
+    parser.add_argument("--targeted", type=int, metavar="N",
+                        help="instead, look up N cleaned Open Food Facts US barcodes in USDA (for matching)")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     if USDA_API_KEY == "DEMO_KEY":
         log.warning("Using DEMO_KEY (about 30 requests an hour). Put your own key in .env for the full run.")
-    collection = get_db()[COLLECTIONS["usda"]]
-    totals = ingest(collection, args.max_products)
+    db = get_db()
+    collection = db[COLLECTIONS["usda"]]
+    if args.targeted:
+        # Search with the barcode as printed (with leading zeros), which is how USDA stores gtinUpc
+        barcodes = [d["barcode_raw"] for d in db["clean_off_us"].find({}, {"barcode_raw": 1}).limit(args.targeted)]
+        if not barcodes:
+            raise SystemExit("clean_off_us is empty. Run: python -m src.clean --dataset us")
+        totals = ingest_targeted(collection, barcodes)
+    else:
+        totals = ingest(collection, args.max_products)
     log.info("Done: %s", totals)
 
 

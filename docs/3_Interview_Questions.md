@@ -111,3 +111,103 @@ under the US list.
 **⭐ Why MongoDB Atlas for the team but Docker for the marker?**
 Atlas puts everyone's data in one place while we build. Docker lets anyone reproduce everything locally from the code
 alone.
+
+---
+
+# Stages 3 to 6 (17 Dec 2026)
+
+## Matching
+**⭐⭐⭐ How do you match products across Open Food Facts and USDA?**
+By barcode. Both cleaners normalise it (digits only, leading zeros removed) and use it as `_id`, so a match is the
+same `_id` in both collections. A Python set makes each check instant.
+
+**⭐⭐ Your first USDA download barely overlapped with OFF. What did you do?**
+A word search returns random products. We added a targeted lookup: search USDA for each OFF barcode and keep only exact
+barcode matches, pausing 3.7 s per call to stay under 1,000 requests an hour.
+
+**⭐ What is Jaccard similarity and why use it?**
+Shared words ÷ all words. It shows how close the volunteer text is to the manufacturer text, cheaply and transparently.
+
+## The AI component
+**⭐⭐⭐ What is GLiNER and why did you choose it?**
+A zero-shot named-entity recognition model: we describe the entity types in plain English and it finds them without
+training. We have no labelled training data, it is Apache-2.0 licensed, and the small version runs on a laptop CPU.
+
+**⭐⭐⭐ Why do you need a baseline?**
+A score alone means nothing. If a keyword list gets 90% recall, a model with 85% is worse, however clever. We compare
+against the existing tags and a keyword list on the same labelled products.
+
+**⭐⭐⭐ How does your mismatch flag work?**
+Allergens GLiNER finds in the text, minus the allergens in the tags. If anything is left, `mismatch` is true and the
+app shows a warning.
+
+**⭐⭐ What are the decoy labels?**
+Extra types like "plant-based milk alternative". They give look-alikes such as coconut milk a better label than
+"dairy", reducing false alarms. Decoy results are never counted as allergens.
+
+**⭐⭐ Why split the ingredient text into chunks?**
+GLiNER reads about 384 tokens at once. We split at commas so no ingredient is cut in half.
+
+**⭐⭐ Why store spans above 0.3 if the threshold is 0.5?**
+Running the model is the slow part. Storing weaker spans lets us test other thresholds in evaluation without re-running.
+
+**⭐⭐ Why is the prediction `_id` "us:barcode" and not just the barcode?**
+The same product can be sold in the US and the UK and is judged under different allergen rules, so it needs one
+prediction per region.
+
+**⭐ What are GLiNER's limitations here?**
+It was not trained on food labels, can confuse similar words, inherits typing/OCR errors in the text, and works best in
+English.
+
+## MongoDB
+**⭐⭐⭐ Explain Query 2.**
+`find({"region": "us", "categories": "en:snacks", "mismatch": True})` sorted by confidence. `categories` is an array,
+and MongoDB matches a value inside it directly.
+
+**⭐⭐ Explain your aggregation pipeline.**
+`$match` mismatched products, `$unwind` categories into one row each, `$group` and count, `$sort` descending, `$limit` 10.
+It's the MongoDB version of SQL `GROUP BY ... ORDER BY ... LIMIT`.
+
+**⭐⭐ How does the app return results in under two seconds?**
+It reads stored predictions (the model isn't run live) and there is an index on `barcode`, so MongoDB jumps straight
+to the document.
+
+## App
+**⭐⭐⭐ What happens if a user types letters or nothing?**
+`validate_barcode` rejects it before any database query and shows a message. Tests cover empty, letters, too short and
+too long.
+
+**⭐⭐ Why is the logic in `app_logic.py` and not in `app.py`?**
+So it can be tested with pytest without a browser. `app.py` only does layout.
+
+**⭐⭐ Why does the labelling page hide the typed text and AI answer?**
+The typed text is what we're testing, and seeing the AI's answer would bias the labeller. The answer key must come from
+the photo.
+
+## Evaluation
+**⭐⭐⭐ Precision vs recall, and which matters more here?**
+Precision: of what we flagged, how much was right. Recall: of what was really there, how much we found. Recall matters
+more, because a missed allergen can cause a reaction; a false alarm only causes caution.
+
+**⭐⭐⭐ Where does your ground truth come from?**
+Hand labels made from the label photos on Open Food Facts, not the typed text. "May contain" is labelled separately and
+left out of the main score; unreadable photos are excluded.
+
+**⭐⭐⭐ What is Cohen's kappa?**
+Agreement between two labellers beyond what chance would give: (observed − expected) / (1 − expected). 1 is perfect,
+0 is chance. We compute it on the shared products for each allergen yes/no decision.
+
+**⭐⭐ Why a bootstrap confidence interval?**
+With 150 products per region, one recall number looks more certain than it is. Resampling the products 1,000 times
+shows the range the true recall probably sits in.
+
+**⭐⭐ What does the threshold sweep show?**
+How recall and precision trade off as GLiNER's confidence threshold changes, so we can choose a safety-first setting.
+
+**⭐⭐ Micro vs macro average?**
+Micro adds up all counts across allergens, so common allergens weigh more. Macro averages per-allergen scores equally.
+We report micro overall plus every allergen separately, because rare allergens have very few examples.
+
+**⭐ What if the AI doesn't beat the tags?**
+That's still a finding: it would mean crowdsourced tags are more reliable than expected. The plan says we did not
+assume the AI would win.

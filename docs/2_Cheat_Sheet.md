@@ -101,3 +101,45 @@ db.cleaning_reports.find()
 db.clean_off_uk.find({"listed_allergens": "celery"}).limit(3)
 db.clean_usda.countDocuments()
 ```
+
+---
+
+## Stages 3 to 6 (17 Dec 2026)
+
+| Command | What it does |
+|---|---|
+| `python -m src.ingest_usda --targeted 300` | Look up 300 OFF US barcodes in USDA (~20 min) |
+| `python -m src.match` | Join OFF US and USDA on barcode -> `matched_products` |
+| `python -m src.extract --dataset us --limit 50` | Quick extractor test on 50 products |
+| `python -m src.extract --dataset us` / `uk_ie` | Run tags + keyword + GLiNER on all products |
+| `python -m src.queries --region us --query 2 --category en:snacks` | Query 2 + top categories |
+| `streamlit run app.py` | Open the app at http://localhost:8501 |
+| `python -m src.labelling --sample --per-region 150 --overlap 25 --labellers Hrithikesh Durga Shain` | Choose products to label |
+| `python -m src.labelling --export data/labels/labels.csv` | Save labels to CSV |
+| `python -m src.evaluate` | Write `reports/results.md`, `.json`, charts |
+| `python -m src.run_pipeline --extract` | Clean -> match -> extract -> evaluate in one go |
+
+### Key code patterns
+| Pattern | Example | Why |
+|---|---|---|
+| Whole-word regex | `\b(?:almond|cashew)(?:e?s)?\b` | "nuts" must not match "peanuts" |
+| GLiNER call | `model.predict_entities(text, labels, threshold=0.3)` | Zero-shot NER, returns text/label/score |
+| Set difference | `found_ai - tagged` | What the tags miss |
+| Upsert | `replace_one({"_id": id}, doc, upsert=True)` | Re-running never duplicates |
+| Array match | `{"categories": "en:snacks"}` | Matches inside an array |
+| Aggregation | `$match -> $unwind -> $group -> $sort -> $limit` | SQL-style GROUP BY |
+| Index | `create_index("barcode")` | Fast lookup (< 2 s) |
+| Fixed seed | `random.Random("42-us")` | Same sample every time |
+
+### Formulas
+| Measure | Formula | Plain words |
+|---|---|---|
+| Precision | TP / (TP + FP) | Of what we flagged, how much was right |
+| Recall | TP / (TP + FN) | Of what was there, how much we found |
+| F1 | 2PR / (P + R) | Balance of both |
+| Jaccard | \|A ∩ B\| / \|A ∪ B\| | Word overlap of two texts |
+| Kappa | (observed − chance) / (1 − chance) | Agreement beyond luck |
+
+### MongoDB collections (final)
+`raw_off_us`, `raw_usda`, `raw_off_uk` -> `clean_off_us`, `clean_usda`, `clean_off_uk` -> `matched_products` ->
+`allergen_predictions` -> `label_sample`, `labels`; counts in `cleaning_reports`.
