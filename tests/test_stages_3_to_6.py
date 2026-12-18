@@ -303,3 +303,48 @@ def test_sample_can_require_an_ingredient_photo(db):
     chosen = {d["_id"] for d in db["label_sample"].find({"region": "us"})}
     assert len(chosen) == 3 and chosen <= with_photo
     assert counts["us"] == 3 and counts["us_checked"] >= 3
+
+
+class _Resp:
+    def __init__(self, status, payload=None):
+        self.status_code, self.payload = status, payload or {}
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            import requests
+            raise requests.HTTPError(str(self.status_code))
+
+    def json(self):
+        return self.payload
+
+
+def test_photo_check_waits_on_429_caches_and_never_guesses(db, monkeypatch):
+    seed_predictions(db, 2)
+    monkeypatch.setattr(labelling.time, "sleep", lambda s: None)
+
+    class Session:
+        def __init__(self):
+            self.calls = 0
+
+        def get(self, url, params, headers, timeout):
+            self.calls += 1
+            if self.calls == 1:
+                return _Resp(429)                       # rate limited: must retry, not answer "no photo"
+            return _Resp(200, {"product": {"image_ingredients_url": "http://img"}})
+
+    s = Session()
+    assert labelling.has_ingredient_photo(db, "us:100", session=s) is True
+    assert s.calls == 2
+    assert labelling.has_ingredient_photo(db, "us:100", session=s) is True   # cached, no new request
+    assert s.calls == 2
+
+
+def test_photo_check_404_means_no_photo(db, monkeypatch):
+    seed_predictions(db, 1)
+    monkeypatch.setattr(labelling.time, "sleep", lambda s: None)
+
+    class S:
+        def get(self, *a, **k):
+            return _Resp(404)
+
+    assert labelling.has_ingredient_photo(db, "us:100", session=S()) is False

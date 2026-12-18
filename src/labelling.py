@@ -22,15 +22,50 @@ log = logging.getLogger(__name__)
 SEED = 42  # fixed seed: anyone re-running the sample gets exactly the same products
 
 
-def has_ingredient_photo(db, prediction_id: str, session=None, pause: float = 1.5) -> bool:
+PHOTO_URL = "https://world.openfoodfacts.org/api/v2/product/{code}"
+
+
+def has_ingredient_photo(db, prediction_id: str, session=None, pause: float = 2.0, max_waits: int = 10) -> bool:
     """Ask Open Food Facts whether this product has a photo of its ingredient list.
     Many US products were imported from USDA by Open Food Facts itself and have typed text but no photo.
-    Typed text cannot be the answer key (it is what we are testing), so those products cannot be labelled."""
-    from src.app_logic import product_images
+    Typed text cannot be the answer key (it is what we are testing), so those products cannot be labelled.
+
+    Answers are saved in the 'photo_checks' collection, so a stopped run carries on where it left off.
+    A 429 (too many requests) or a network error is NOT treated as "no photo": we wait and ask again,
+    otherwise products would be wrongly skipped."""
+    import requests
+    from src.config import OFF_USER_AGENT
+
+    cached = db["photo_checks"].find_one({"_id": prediction_id})
+    if cached is not None:
+        return cached["has_photo"]
     pred = db["allergen_predictions"].find_one({"_id": prediction_id}, {"barcode_raw": 1, "barcode": 1})
-    images = product_images(pred.get("barcode_raw") or pred["barcode"], session=session)
+    code = pred.get("barcode_raw") or pred["barcode"]
+    session = session or requests.Session()
+    waits = 0
+    while True:
+        try:
+            r = session.get(PHOTO_URL.format(code=code), params={"fields": "image_ingredients_url"},
+                            headers={"User-Agent": OFF_USER_AGENT}, timeout=60)
+            if r.status_code == 404:
+                has_photo = False
+                break
+            if r.status_code == 429 or r.status_code >= 500:
+                raise requests.HTTPError(f"HTTP {r.status_code}")
+            r.raise_for_status()
+            has_photo = bool((r.json().get("product") or {}).get("image_ingredients_url"))
+            break
+        except (requests.RequestException, ValueError) as err:
+            waits += 1
+            if waits > max_waits:
+                raise RuntimeError("Open Food Facts is not answering. Wait 15 minutes and run the same command "
+                                   "again; products already checked are remembered.") from err
+            log.warning("Photo check for %s failed (%s). Waiting 60 s, then trying again...", code, err)
+            time.sleep(60)
+    db["photo_checks"].replace_one({"_id": prediction_id}, {"_id": prediction_id, "has_photo": has_photo},
+                                   upsert=True)
     time.sleep(pause)  # stay under the Open Food Facts rate limit
-    return bool(images.get("image_ingredients_url"))
+    return has_photo
 
 
 def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int = SEED,
@@ -61,7 +96,7 @@ def create_sample(db, per_region: int, overlap: int, labellers: list, seed: int 
                 checked += 1
                 if check(pid):
                     chosen.append(pid)
-                if checked % 25 == 0:
+                if checked % 10 == 0:
                     log.info("%s: checked %s products, %s have an ingredients photo", region, checked, len(chosen))
             counts[f"{region}_checked"] = checked
         else:
