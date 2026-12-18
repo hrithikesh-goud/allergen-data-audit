@@ -186,11 +186,20 @@ tests/               pytest tests (fake MongoDB and fake APIs; no Docker or inte
 
 ## Data sources and licences
 
-| Dataset | Source | Licence | Access date |
-|---|---|---|---|
-| 1 and 3 | Open Food Facts, https://world.openfoodfacts.org | Open Database Licence (ODbL), with attribution | record on first run |
-| 2 | USDA FoodData Central, https://fdc.nal.usda.gov | US government public data | record on first run |
-| Model | GLiNER `urchade/gliner_small-v2.1`, https://huggingface.co/urchade/gliner_small-v2.1 | Apache-2.0 | record on first run |
+| Dataset (owner) | Source and how it was collected | Licence | Accessed | Raw | Clean |
+|---|---|---|---|---|---|
+| 1. Open Food Facts US (Hrithikesh) | https://world.openfoodfacts.org, v2 single-product API, looked up by USDA barcodes (search API was failing; 100 from search) | Open Database Licence (ODbL); photos CC BY-SA | 17 Dec 2026 | 2,260 | 2,113 |
+| 2. USDA FoodData Central Branded Foods (Durga) | https://fdc.nal.usda.gov, search API (query "snack") | US government public data (CC0) | 17 Dec 2026 | 6,000 | 5,998 |
+| 3. Open Food Facts UK/Ireland (Shain) | https://world.openfoodfacts.org, search API split by 22 food categories | ODbL; photos CC BY-SA | 17 Dec 2026 | 3,000 | 2,943 |
+| AI model | GLiNER `urchade/gliner_small-v2.1`, https://huggingface.co/urchade/gliner_small-v2.1 | Apache-2.0 | 17 Dec 2026 | | |
+| Reference labels | Google Gemini `gemini-3.5-flash-lite` reading the ingredient photos (`src/ai_prelabel.py`) | Google API terms | 18 Dec 2026 | 200 | |
+
+**One record is** one food product (barcode, name, brand, ingredient text, allergen tags, categories, countries).
+**Cleaning removed** products with no barcode, no ingredient text, or a duplicate barcode (counts in `cleaning_reports`).
+**Matching:** 1,174 US products found in both Open Food Facts and USDA (mean ingredient word overlap 0.94).
+**Labelling sample:** 100 products per region with an ingredients photo (US: 236 checked, 42% had a photo; UK/IE:
+102 checked, 98% had one). Labels in `data/labels/labels.csv` were produced by Gemini from the photos; the labeller
+column shows which came from the AI ("Gemini (auto)") and which from a person.
 
 Open Food Facts allows 10 search requests a minute, so the script waits 7 seconds between pages and sends a custom
 User-Agent. USDA allows 1,000 requests an hour per key; the script waits 4 seconds between pages of 200.

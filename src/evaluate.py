@@ -3,7 +3,7 @@
 Run:  python -m src.evaluate          -> reports/results.md, reports/results.json, reports/figures/*.png
 
 Part A (no labels needed): on ALL products, how often does each method find an allergen the tags do not list?
-Part B (hand labels):      recall and precision of each method against the label photos, per allergen.
+Part B (reference labels): recall and precision of each method against the label photos, per allergen.
 Part C:                    agreement between labellers (Cohen's kappa) on the shared products.
 Part D:                    US products matched with USDA: does the manufacturer text agree with the OFF tags?
 
@@ -261,7 +261,7 @@ def write_markdown(results: dict) -> str:
                  f"| {v['products_with_any_tag']:.1%} |")
     L += ["", "These rates are what each method *claims*; Part B shows how far to trust them.", ""]
     for region, res in results.get("labelled", {}).items():
-        L += [f"## B. Hand-labelled products, {region} ({res['labelled_products']} products)", "",
+        L += [f"## B. Labelled products, {region} ({res['labelled_products']} products with a readable photo)", "",
               "| Method | Recall (95% CI) | Precision | F1 |", "|---|---|---|---|"]
         for m in METHODS:
             mi = res["methods"][m]["micro"]
