@@ -127,7 +127,7 @@ elif page == "Overview":
         fig = px.bar(rows, x="allergen", y="products", color="region", barmode="group",
                      title="Allergens found in the text but missing from the tags (GLiNER)")
         st.plotly_chart(fig, width="stretch")
-    st.caption("These are what the AI claims. How far to trust them is measured on the hand-labelled products "
+    st.caption("These are what the AI claims. How far to trust them is measured on the photo-labelled reference products "
                "(python -m src.evaluate).")
 
 # ---------------------------------------------------------------------------
