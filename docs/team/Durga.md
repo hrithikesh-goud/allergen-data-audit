@@ -74,7 +74,7 @@ What it does for you:
 
 ### Task 8: Finish
 - Push your branch and open a pull request. Hrithikesh reviews it.
-- Add your row to `AI_USAGE_LOG.md`.
+- Fill in your row in the AI usage declaration document.
 
 ## Done when
 - [ ] API key in `.env` (not on GitHub)

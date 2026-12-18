@@ -33,4 +33,4 @@
 2. **Work on your own branch** (`git checkout -b <your-name>/<task>`), then open a pull request. Someone else reviews it before it's merged into `main`.
 3. **Run `pytest` before every push.** All tests must pass.
 4. **Record numbers as you go:** the access date, records received, saved and skipped. The report needs them.
-5. **Add a row to `AI_USAGE_LOG.md`** every time you use AI. The lecturer requires the AI usage form.
+5. **AI use is declared in the separate AI usage declaration document** submitted with the report.

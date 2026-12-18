@@ -68,7 +68,7 @@ It prefers the **English** ingredient text when a product has several languages,
 
 ### Task 7: Finish
 - Push your branch and open a pull request. Hrithikesh reviews it.
-- Add your row to `AI_USAGE_LOG.md`.
+- Fill in your row in the AI usage declaration document.
 
 ## Done when
 - [ ] Name and student number sent to Hrithikesh
