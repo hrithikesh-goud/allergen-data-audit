@@ -1,0 +1,918 @@
+{
+  "population": {
+    "us": {
+      "products": 2113,
+      "gliner_mismatch_rate": 0.198,
+      "keyword_mismatch_rate": 0.083,
+      "products_with_any_tag": 0.67,
+      "missing_from_tags_by_allergen": {
+        "milk": 225,
+        "wheat": 89,
+        "tree nuts": 83,
+        "fish": 17,
+        "shellfish": 10,
+        "sesame": 9,
+        "peanuts": 6,
+        "egg": 2,
+        "soy": 2
+      }
+    },
+    "uk_ie": {
+      "products": 2943,
+      "gliner_mismatch_rate": 0.28,
+      "keyword_mismatch_rate": 0.213,
+      "products_with_any_tag": 0.814,
+      "missing_from_tags_by_allergen": {
+        "milk": 310,
+        "sulphites": 228,
+        "nuts": 184,
+        "cereals containing gluten": 93,
+        "mustard": 35,
+        "peanuts": 25,
+        "sesame": 18,
+        "celery": 13,
+        "molluscs": 11,
+        "soybeans": 8,
+        "fish": 5,
+        "lupin": 3,
+        "crustaceans": 2,
+        "eggs": 2
+      },
+      "products_missing_a_uk_only_allergen": 276
+    }
+  },
+  "labelled": {
+    "us": {
+      "labelled_products": 91,
+      "methods": {
+        "tags": {
+          "per_allergen": {
+            "egg": {
+              "tp": 6,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.857,
+              "support": 6
+            },
+            "fish": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.667,
+              "support": 1
+            },
+            "milk": {
+              "tp": 30,
+              "fp": 1,
+              "fn": 2,
+              "precision": 0.968,
+              "recall": 0.938,
+              "f1": 0.952,
+              "support": 32
+            },
+            "peanuts": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "sesame": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 1,
+              "precision": 0.667,
+              "recall": 0.667,
+              "f1": 0.667,
+              "support": 3
+            },
+            "shellfish": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "soy": {
+              "tp": 26,
+              "fp": 2,
+              "fn": 3,
+              "precision": 0.929,
+              "recall": 0.897,
+              "f1": 0.912,
+              "support": 29
+            },
+            "tree nuts": {
+              "tp": 9,
+              "fp": 2,
+              "fn": 2,
+              "precision": 0.818,
+              "recall": 0.818,
+              "f1": 0.818,
+              "support": 11
+            },
+            "wheat": {
+              "tp": 25,
+              "fp": 3,
+              "fn": 2,
+              "precision": 0.893,
+              "recall": 0.926,
+              "f1": 0.909,
+              "support": 27
+            }
+          },
+          "micro": {
+            "tp": 99,
+            "fp": 14,
+            "fn": 10,
+            "precision": 0.876,
+            "recall": 0.908,
+            "f1": 0.892
+          },
+          "recall_95ci": [
+            0.833,
+            0.972
+          ]
+        },
+        "keyword": {
+          "per_allergen": {
+            "egg": {
+              "tp": 6,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.857,
+              "recall": 1.0,
+              "f1": 0.923,
+              "support": 6
+            },
+            "fish": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "milk": {
+              "tp": 28,
+              "fp": 7,
+              "fn": 4,
+              "precision": 0.8,
+              "recall": 0.875,
+              "f1": 0.836,
+              "support": 32
+            },
+            "peanuts": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "sesame": {
+              "tp": 1,
+              "fp": 2,
+              "fn": 2,
+              "precision": 0.333,
+              "recall": 0.333,
+              "f1": 0.333,
+              "support": 3
+            },
+            "shellfish": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "soy": {
+              "tp": 21,
+              "fp": 4,
+              "fn": 8,
+              "precision": 0.84,
+              "recall": 0.724,
+              "f1": 0.778,
+              "support": 29
+            },
+            "tree nuts": {
+              "tp": 5,
+              "fp": 2,
+              "fn": 6,
+              "precision": 0.714,
+              "recall": 0.455,
+              "f1": 0.556,
+              "support": 11
+            },
+            "wheat": {
+              "tp": 24,
+              "fp": 2,
+              "fn": 3,
+              "precision": 0.923,
+              "recall": 0.889,
+              "f1": 0.906,
+              "support": 27
+            }
+          },
+          "micro": {
+            "tp": 86,
+            "fp": 20,
+            "fn": 23,
+            "precision": 0.811,
+            "recall": 0.789,
+            "f1": 0.8
+          },
+          "recall_95ci": [
+            0.682,
+            0.891
+          ]
+        },
+        "gliner": {
+          "per_allergen": {
+            "egg": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 4,
+              "precision": 1.0,
+              "recall": 0.333,
+              "f1": 0.5,
+              "support": 6
+            },
+            "fish": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "milk": {
+              "tp": 18,
+              "fp": 13,
+              "fn": 14,
+              "precision": 0.581,
+              "recall": 0.562,
+              "f1": 0.571,
+              "support": 32
+            },
+            "peanuts": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "sesame": {
+              "tp": 1,
+              "fp": 2,
+              "fn": 2,
+              "precision": 0.333,
+              "recall": 0.333,
+              "f1": 0.333,
+              "support": 3
+            },
+            "shellfish": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "soy": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 28,
+              "precision": 1.0,
+              "recall": 0.034,
+              "f1": 0.067,
+              "support": 29
+            },
+            "tree nuts": {
+              "tp": 6,
+              "fp": 1,
+              "fn": 5,
+              "precision": 0.857,
+              "recall": 0.545,
+              "f1": 0.667,
+              "support": 11
+            },
+            "wheat": {
+              "tp": 24,
+              "fp": 3,
+              "fn": 3,
+              "precision": 0.889,
+              "recall": 0.889,
+              "f1": 0.889,
+              "support": 27
+            }
+          },
+          "micro": {
+            "tp": 53,
+            "fp": 21,
+            "fn": 56,
+            "precision": 0.716,
+            "recall": 0.486,
+            "f1": 0.579
+          },
+          "recall_95ci": [
+            0.406,
+            0.575
+          ]
+        }
+      },
+      "threshold_sweep": {
+        "0.3": {
+          "tp": 80,
+          "fp": 54,
+          "fn": 29,
+          "precision": 0.597,
+          "recall": 0.734,
+          "f1": 0.658
+        },
+        "0.4": {
+          "tp": 66,
+          "fp": 31,
+          "fn": 43,
+          "precision": 0.68,
+          "recall": 0.606,
+          "f1": 0.641
+        },
+        "0.5": {
+          "tp": 53,
+          "fp": 21,
+          "fn": 56,
+          "precision": 0.716,
+          "recall": 0.486,
+          "f1": 0.579
+        },
+        "0.6": {
+          "tp": 44,
+          "fp": 6,
+          "fn": 65,
+          "precision": 0.88,
+          "recall": 0.404,
+          "f1": 0.553
+        },
+        "0.7": {
+          "tp": 28,
+          "fp": 2,
+          "fn": 81,
+          "precision": 0.933,
+          "recall": 0.257,
+          "f1": 0.403
+        },
+        "0.8": {
+          "tp": 16,
+          "fp": 1,
+          "fn": 93,
+          "precision": 0.941,
+          "recall": 0.147,
+          "f1": 0.254
+        },
+        "0.9": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 104,
+          "precision": 1.0,
+          "recall": 0.046,
+          "f1": 0.088
+        }
+      },
+      "tags_miss_rate": {
+        "products_with_a_true_allergen": 65,
+        "products_where_tags_miss_one": 7
+      }
+    },
+    "uk_ie": {
+      "labelled_products": 95,
+      "methods": {
+        "tags": {
+          "per_allergen": {
+            "celery": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "cereals containing gluten": {
+              "tp": 46,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.958,
+              "f1": 0.979,
+              "support": 48
+            },
+            "crustaceans": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "eggs": {
+              "tp": 7,
+              "fp": 1,
+              "fn": 1,
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875,
+              "support": 8
+            },
+            "fish": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "lupin": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "milk": {
+              "tp": 42,
+              "fp": 2,
+              "fn": 1,
+              "precision": 0.955,
+              "recall": 0.977,
+              "f1": 0.966,
+              "support": 43
+            },
+            "molluscs": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "mustard": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "nuts": {
+              "tp": 9,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 9
+            },
+            "peanuts": {
+              "tp": 4,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.8,
+              "recall": 1.0,
+              "f1": 0.889,
+              "support": 4
+            },
+            "sesame": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            "soybeans": {
+              "tp": 27,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.931,
+              "f1": 0.964,
+              "support": 29
+            },
+            "sulphites": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 2,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.667,
+              "support": 4
+            }
+          },
+          "micro": {
+            "tp": 140,
+            "fp": 4,
+            "fn": 8,
+            "precision": 0.972,
+            "recall": 0.946,
+            "f1": 0.959
+          },
+          "recall_95ci": [
+            0.901,
+            0.98
+          ]
+        },
+        "keyword": {
+          "per_allergen": {
+            "celery": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "cereals containing gluten": {
+              "tp": 40,
+              "fp": 2,
+              "fn": 8,
+              "precision": 0.952,
+              "recall": 0.833,
+              "f1": 0.889,
+              "support": 48
+            },
+            "crustaceans": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "eggs": {
+              "tp": 7,
+              "fp": 1,
+              "fn": 1,
+              "precision": 0.875,
+              "recall": 0.875,
+              "f1": 0.875,
+              "support": 8
+            },
+            "fish": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "lupin": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "milk": {
+              "tp": 39,
+              "fp": 7,
+              "fn": 4,
+              "precision": 0.848,
+              "recall": 0.907,
+              "f1": 0.876,
+              "support": 43
+            },
+            "molluscs": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "mustard": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.667,
+              "support": 1
+            },
+            "nuts": {
+              "tp": 8,
+              "fp": 3,
+              "fn": 1,
+              "precision": 0.727,
+              "recall": 0.889,
+              "f1": 0.8,
+              "support": 9
+            },
+            "peanuts": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 2,
+              "precision": 0.667,
+              "recall": 0.5,
+              "f1": 0.571,
+              "support": 4
+            },
+            "sesame": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.667,
+              "support": 2
+            },
+            "soybeans": {
+              "tp": 23,
+              "fp": 0,
+              "fn": 6,
+              "precision": 1.0,
+              "recall": 0.793,
+              "f1": 0.885,
+              "support": 29
+            },
+            "sulphites": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            }
+          },
+          "micro": {
+            "tp": 126,
+            "fp": 18,
+            "fn": 22,
+            "precision": 0.875,
+            "recall": 0.851,
+            "f1": 0.863
+          },
+          "recall_95ci": [
+            0.771,
+            0.923
+          ]
+        },
+        "gliner": {
+          "per_allergen": {
+            "celery": {
+              "tp": 0,
+              "fp": 2,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "cereals containing gluten": {
+              "tp": 25,
+              "fp": 1,
+              "fn": 23,
+              "precision": 0.962,
+              "recall": 0.521,
+              "f1": 0.676,
+              "support": 48
+            },
+            "crustaceans": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "eggs": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 8,
+              "precision": null,
+              "recall": 0.0,
+              "f1": null,
+              "support": 8
+            },
+            "fish": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "lupin": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "precision": null,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "milk": {
+              "tp": 20,
+              "fp": 7,
+              "fn": 23,
+              "precision": 0.741,
+              "recall": 0.465,
+              "f1": 0.571,
+              "support": 43
+            },
+            "molluscs": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0,
+              "precision": 0.0,
+              "recall": null,
+              "f1": null,
+              "support": 0
+            },
+            "mustard": {
+              "tp": 1,
+              "fp": 3,
+              "fn": 0,
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4,
+              "support": 1
+            },
+            "nuts": {
+              "tp": 6,
+              "fp": 9,
+              "fn": 3,
+              "precision": 0.4,
+              "recall": 0.667,
+              "f1": 0.5,
+              "support": 9
+            },
+            "peanuts": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 4,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": null,
+              "support": 4
+            },
+            "sesame": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.667,
+              "support": 2
+            },
+            "soybeans": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 29,
+              "precision": null,
+              "recall": 0.0,
+              "f1": null,
+              "support": 29
+            },
+            "sulphites": {
+              "tp": 3,
+              "fp": 9,
+              "fn": 1,
+              "precision": 0.25,
+              "recall": 0.75,
+              "f1": 0.375,
+              "support": 4
+            }
+          },
+          "micro": {
+            "tp": 56,
+            "fp": 33,
+            "fn": 92,
+            "precision": 0.629,
+            "recall": 0.378,
+            "f1": 0.473
+          },
+          "recall_95ci": [
+            0.31,
+            0.455
+          ]
+        }
+      },
+      "threshold_sweep": {
+        "0.3": {
+          "tp": 101,
+          "fp": 72,
+          "fn": 47,
+          "precision": 0.584,
+          "recall": 0.682,
+          "f1": 0.629
+        },
+        "0.4": {
+          "tp": 80,
+          "fp": 49,
+          "fn": 68,
+          "precision": 0.62,
+          "recall": 0.541,
+          "f1": 0.578
+        },
+        "0.5": {
+          "tp": 56,
+          "fp": 33,
+          "fn": 92,
+          "precision": 0.629,
+          "recall": 0.378,
+          "f1": 0.473
+        },
+        "0.6": {
+          "tp": 38,
+          "fp": 20,
+          "fn": 110,
+          "precision": 0.655,
+          "recall": 0.257,
+          "f1": 0.369
+        },
+        "0.7": {
+          "tp": 20,
+          "fp": 10,
+          "fn": 128,
+          "precision": 0.667,
+          "recall": 0.135,
+          "f1": 0.225
+        },
+        "0.8": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 140,
+          "precision": 0.8,
+          "recall": 0.054,
+          "f1": 0.101
+        },
+        "0.9": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 145,
+          "precision": 1.0,
+          "recall": 0.02,
+          "f1": 0.04
+        }
+      },
+      "tags_miss_rate": {
+        "products_with_a_true_allergen": 81,
+        "products_where_tags_miss_one": 7
+      }
+    }
+  },
+  "agreement": {
+    "Gemini (auto) vs Hrithikesh": {
+      "shared_products": 2,
+      "kappa": 0.684
+    }
+  },
+  "usda": {
+    "matched_products": 1174,
+    "gliner_off_text_vs_usda_text_disagree": 81,
+    "usda_text_allergen_missing_from_off_tags": 232
+  },
+  "label_count": 202,
+  "label_sources": {
+    "human_labelled_products": 2,
+    "ai_only_products": 198
+  },
+  "ai_assisted": {
+    "labels": 2,
+    "changed_by_human": 1
+  },
+  "model": "urchade/gliner_small-v2.1"
+}

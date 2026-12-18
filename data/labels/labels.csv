@@ -1,0 +1,203 @@
+labeller,prediction_id,allergens,may_contain,unreadable,note
+Gemini (auto),uk_ie:1117011,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:1730173,eggs;milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:18166,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:29310456,cereals containing gluten,nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:29405992,cereals containing gluten,milk,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3023290025338,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3046921021882,cereals containing gluten;milk;soybeans,nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3153126826003,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3178530408027,cereals containing gluten;eggs;milk;nuts;soybeans,nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3329770043633,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3360100090101,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:3608580088486,milk;nuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:38317,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4000417012005,milk;nuts;soybeans,cereals containing gluten;eggs;nuts;peanuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4000417026002,cereals containing gluten;eggs;milk;nuts;soybeans,cereals containing gluten;eggs;nuts;peanuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4000539671104,cereals containing gluten;milk;soybeans,nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:40099361,soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4056489017479,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4056489020189,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4056489162322,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4056489710844,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4056489846024,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4088600041445,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:4088600202433,cereals containing gluten,milk;nuts;peanuts;sesame;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:423946,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:434164,,milk;nuts;peanuts;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000108675495,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000137159614,cereals containing gluten,eggs;milk;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000157075154,eggs;mustard,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000159523752,cereals containing gluten;milk;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000159530736,cereals containing gluten;milk;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000159550345,milk;peanuts;soybeans,cereals containing gluten;eggs;nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000159553834,milk;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000159557344,cereals containing gluten;milk;soybeans,cereals containing gluten;nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000168188713,cereals containing gluten;milk;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000169567418,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000295141599,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000328028392,soybeans,celery;cereals containing gluten;milk;mustard,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5000462979826,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010044002446,cereals containing gluten;sesame;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010044007588,cereals containing gluten;sesame;soybeans,milk,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010044010144,cereals containing gluten;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010092840717,cereals containing gluten;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010238297115,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010251850403,cereals containing gluten,cereals containing gluten;eggs;milk;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010525126517,soybeans,cereals containing gluten;milk;nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5010975030020,cereals containing gluten;eggs;milk;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5011476102131,cereals containing gluten,milk;nuts;peanuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:50127030,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5013665108801,peanuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5015168000019,cereals containing gluten,milk,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5015326450069,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:50168545,cereals containing gluten,milk;sesame,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5019989101801,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5023762000137,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5036589201601,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5036589255598,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5050083459825,cereals containing gluten;peanuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5050974503736,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5052449483161,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5053990179060,cereals containing gluten;milk;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5054070313572,cereals containing gluten;milk,sesame,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5056051802419,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5056315501089,cereals containing gluten;eggs;milk;soybeans,nuts;peanuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5057545579008,cereals containing gluten;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5057545928769,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5059319013473,cereals containing gluten,cereals containing gluten;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5059319033501,cereals containing gluten,cereals containing gluten,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5059697775628,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060001830001,cereals containing gluten;eggs;sulphites,milk;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060088701690,nuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060139434362,cereals containing gluten,milk,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060201621829,cereals containing gluten;peanuts,milk;nuts;sesame;soybeans,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060317350040,milk;sulphites,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060337221085,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060360507309,cereals containing gluten;milk;nuts,nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060482840407,nuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060482843705,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060719920049,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5060719920162,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5201054017517,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5411188130055,soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5449000214799,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:54491472,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:5745000657223,,nuts;peanuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:635677,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:6416453085251,cereals containing gluten;milk;soybeans,cereals containing gluten;eggs,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:72417143700,cereals containing gluten;sulphites,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:7613035833272,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:7622201766375,cereals containing gluten;soybeans,milk,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:7622210344205,eggs;milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:7622210602053,cereals containing gluten;milk;soybeans,eggs;nuts;sesame,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:80001218,cereals containing gluten;milk;nuts;soybeans,mustard;nuts;peanuts;sesame,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:8000500290415,cereals containing gluten;milk;nuts;soybeans,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:8410076600790,cereals containing gluten,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:8713108000835,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:8719200237902,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:8719200269743,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:8719200269934,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),uk_ie:9310072034607,cereals containing gluten;milk;soybeans;sulphites,eggs;nuts;peanuts;sesame,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:123456789012,wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:13000004640,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:13562000043,milk;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:13764027282,wheat,,0,auto from gemini-3.5-flash
+Gemini (auto),us:14100075233,milk;soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:1526,wheat,egg;soy;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:16229901141,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:180999001001,,egg;milk,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:20004217,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:20084035,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:21000658831,milk;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:21000658930,milk;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:21130404131,milk,,0,auto from gemini-3.5-flash
+Gemini (auto),us:24300043093,egg;milk;soy;wheat,peanuts;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:24463061095,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:25675051003,soy;wheat,peanuts,0,auto from gemini-3.5-flash
+Gemini (auto),us:28400040112,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:28400314015,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:30000010204,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:3033491451683,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:3228850006035,wheat,egg;milk;sesame;soy;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:3245550078674,milk;soy,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:3330720280015,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:33776011000,milk;soy,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:33776011710,soy,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:34000577132,soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:34856008187,tree nuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:3564700633656,egg,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:37466016450,,milk;peanuts;soy;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:37600694049,milk;soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:38000198410,wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:4000539142628,milk;soy;tree nuts;wheat,peanuts;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:4061459332896,tree nuts,peanuts;sesame;soy;tree nuts;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:41570056189,tree nuts,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:41789001215,milk;soy;wheat,sesame;shellfish,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:41789002120,milk;soy;wheat,sesame;shellfish,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:42105220,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:44000045579,soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:48000002488,fish;soy,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:48001354500,egg;soy,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5000183501108,milk,soy;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5010044002316,soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5021185201223,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5035660138782,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5057545928783,wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:52159000011,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5601312109020,,milk;peanuts;soy;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5900749610339,wheat,milk;peanuts;sesame;soy;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:5901588018195,soy,egg;milk;peanuts;tree nuts;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:602652419294,soy;tree nuts,peanuts;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111018903161,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111035000058,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111035000430,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111035001635,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111099005396,soy,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111184001562,,,0,auto from gemini-3.5-flash
+Gemini (auto),us:6111242101180,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111242103528,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:6111250477567,milk;soy;tree nuts,tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:72250011372,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:72250020756,soy;wheat,sesame,0,auto from gemini-3.5-flash
+Gemini (auto),us:72945601345,sesame;soy;wheat,egg;milk;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:73420516208,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:73420516406,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:74323095746,egg;milk;soy;tree nuts;wheat,,0,auto from gemini-3.5-flash
+Gemini (auto),us:748404287947,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:748927055726,milk;soy,egg;peanuts;tree nuts;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:75720481279,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:782733000020,milk;soy,milk;peanuts;sesame;soy;tree nuts;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:78742040370,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8000320010118,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:811620021951,milk,,0,auto from gemini-3.5-flash
+Gemini (auto),us:815074022809,egg,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:815099021641,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:818290018571,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:82666701132,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:830028000856,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8402001028823,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8410109000078,milk;soy;tree nuts,tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:850004639856,egg,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:850045947576,sesame;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:851770008785,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:856088003750,tree nuts,milk;sesame;soy;tree nuts;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:856312002771,milk,,0,auto from gemini-3.5-flash
+Gemini (auto),us:857597003446,,,0,auto from gemini-3.5-flash
+Gemini (auto),us:8695077006196,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8801073110502,sesame;soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8801073113893,milk;soy;wheat,egg;fish;peanuts;sesame;shellfish;tree nuts,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8801073115514,soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:888849000005,,,1,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8901719117183,soy;wheat,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8901764042270,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:8902346034867,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:894700010021,milk,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:894700010069,milk,,0,auto from gemini-3.5-flash
+Gemini (auto),us:898999000503,,,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:96619196470,tree nuts,egg;milk;peanuts;soy;tree nuts;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:96619332731,tree nuts,milk;peanuts;sesame;wheat,0,auto from gemini-3.5-flash-lite
+Gemini (auto),us:96619422487,tree nuts,,0,auto from gemini-3.5-flash
+Gemini (auto),us:97339000030,,,0,auto from gemini-3.5-flash-lite
+Hrithikesh,us:6111184001562,,,0,
+Hrithikesh,us:74323095746,egg;milk;soy,,0,

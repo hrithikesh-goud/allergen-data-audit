@@ -1,0 +1,3254 @@
+[
+ {
+  "_id": "00018166",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:special-breads",
+    "en:crumpets"
+   ],
+   "code": "00018166",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Water, _Wheatflour_ (with _Wheatflour_, Calcium Carbonate, Iron, Niacin, Thiamin), Raising Agent (E450, Sodium Bicarbonate), Dried Fermented _Wheatflour_ (contains _Gluten_), Sugar, Salt, Yeast (Yeast, Vitamin D Yeast).",
+   "ingredients_text_en": "Water, _Wheatflour_ (with _Wheatflour_, Calcium Carbonate, Iron, Niacin, Thiamin), Raising Agent (E450, Sodium Bicarbonate), Dried Fermented _Wheatflour_ (contains _Gluten_), Sugar, Salt, Yeast (Yeast, Vitamin D Yeast).",
+   "lang": "en",
+   "product_name": "6 Ultimate Crumpets",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00019101",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread"
+   ],
+   "code": "00019101",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Fortified British Wheat Flour (Wheat Flour, Calcium Carbonate, Niacin, Iron, Thiamin), Salted Butter (33%) (Butter (Cows' Milk), Salt), Sugar, Sea Salt, Raising Agent: Ammonium Bicarbonate.",
+   "ingredients_text_en": "Fortified British Wheat Flour (Wheat Flour, Calcium Carbonate, Niacin, Iron, Thiamin), Salted Butter (33%) (Butter (Cows' Milk), Salt), Sugar, Sea Salt, Raising Agent: Ammonium Bicarbonate.",
+   "lang": "en",
+   "product_name": "SHORTBREAD all butter fingers",
+   "traces_tags": [
+    "en:gluten",
+    "en:nuts"
+   ]
+  }
+ },
+ {
+  "_id": "00031059",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:special-breads",
+    "en:english-muffins"
+   ],
+   "code": "00031059",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Yeast (Yeast, Vitamin D Yeast), Durum Wheat Semolina (contains Gluten) Dried Fermented Wheatflour (contains Gluten), Salt, Mother Yeast (Wheatflour (contains Gluten), Starter Culture), Chicory Fibre, Rapeseed Oil.\nAllergens: contains Wheat. Not suitable for those with a Milk allergy. Suitable for vegetarians.",
+   "ingredients_text_en": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Yeast (Yeast, Vitamin D Yeast), Durum Wheat Semolina (contains Gluten) Dried Fermented Wheatflour (contains Gluten), Salt, Mother Yeast (Wheatflour (contains Gluten), Starter Culture), Chicory Fibre, Rapeseed Oil.\nAllergens: contains Wheat. Not suitable for those with a Milk allergy. Suitable for vegetarians.",
+   "lang": "en",
+   "product_name": "4 English Muffins",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00038317",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "M&S Collection",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:desserts",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts",
+    "en:greek-style-yogurts"
+   ],
+   "code": "00038317",
+   "countries_tags": [
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "Greek yoghurt",
+   "ingredients_text_en": "Greek yoghurt",
+   "lang": "en",
+   "product_name": "Authentic Greek Yogurt Natural",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00041089",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:sweet-pastries-and-pies",
+    "en:pastries",
+    "en:viennoiseries",
+    "en:laminated-dough-pastries",
+    "en:croissants",
+    "en:butter-croissants"
+   ],
+   "code": "00041089",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour (contains Gluten), Butter (Milk) (24%), Water, Sugar, Yeast, Dried Wheat Gluten, Dried Whole Milk, Pasteurised Egg, Salt, Dried Fermented Wheatflour (contains Gluten), Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Wheatflour (contains Gluten), Butter (Milk) (24%), Water, Sugar, Yeast, Dried Wheat Gluten, Dried Whole Milk, Pasteurised Egg, Salt, Dried Fermented Wheatflour (contains Gluten), Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Marks & Spencer Frozen Croissanrs",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00101608",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "00101608",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "",
+   "lang": "fr",
+   "product_name": "Swiss Chocolate - Chunky Triple Nut",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00104975",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:chocolate-bars",
+    "en:dark-chocolates",
+    "en:dark-chocolate-bars"
+   ],
+   "code": "00104975",
+   "countries_tags": [
+    "en:belgium",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "100% cocoa",
+   "ingredients_text_en": "100% cocoa",
+   "lang": "en",
+   "product_name": "Single Origin - Intense Dark Cacao",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011210697003",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:15:23.879000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Tabasco, McIlhenny Company",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:hot-sauces",
+    "en:shelf-stable-other-sauces",
+    "en:sweet-chili-sauces"
+   ],
+   "code": "0011210697003",
+   "countries_tags": [
+    "en:belgium",
+    "en:france",
+    "en:germany",
+    "en:morocco",
+    "en:romania",
+    "en:spain",
+    "en:switzerland",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Red jalapeno pepper (42.8%), water, sugar, salt, garlic (8.0%), distilled vinegar, thickener xanthan gum, TABASCO Brand Pepper Sauce (distilled vinegar, red pepper, salt).",
+   "ingredients_text_en": "Red jalapeno pepper (42.8%), water, sugar, salt, garlic (8.0%), distilled vinegar, thickener xanthan gum, TABASCO Brand Pepper Sauce (distilled vinegar, red pepper, salt).",
+   "lang": "en",
+   "product_name": "Sriracha Sauce",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00112321",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:snacks",
+    "en:cereals-and-their-products",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:raw-doughs",
+    "en:pie-dough",
+    "en:sweet-pastries-and-pies",
+    "en:pastries",
+    "en:viennoiseries",
+    "en:raw-puff-pastry-with-pure-butter",
+    "en:All butter puff pastry"
+   ],
+   "code": "00112321",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour*, Unsalted Butter (Milk) (34%), Water, White Wine Vinegar, Salt, *Fortified with Calcium, Iron, Vitamins B3, B1 and Folic Acid Allergen Information May Contain Eggs, Contains Milk, Contains Wheat Not suitable for those with an Egg allergy.",
+   "ingredients_text_en": "",
+   "lang": "fr",
+   "product_name": "All butter puff pastry",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00130509",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:cereals-and-their-products",
+    "en:biscuits",
+    "en:breakfast-cereals"
+   ],
+   "code": "00130509",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "British Wholegrain Wheat (95%), Malted Barley Extract, Sugar, Salt, Niacin, Iron, Vitamin B2 (Riboflavin), Vitamin B1 (Thiamin), Folic Acid.",
+   "ingredients_text_en": "British Wholegrain Wheat (95%), Malted Barley Extract, Sugar, Salt, Niacin, Iron, Vitamin B2 (Riboflavin), Vitamin B1 (Thiamin), Folic Acid.",
+   "lang": "en",
+   "product_name": "Wheat Biscuits",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00132589",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:apple",
+    "en:fish",
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies",
+    "en:gummi-candies"
+   ],
+   "code": "00132589",
+   "countries_tags": [
+    "en:germany",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Glucose Syrup, Sugar, Modified Potato Starch, Dextrose, Modified Tapioca Starch, Fruit Juice from Concentrates 3.5% (Apple, Mandarin, Elderberry), Citric Acid, Malic Acid, Lactic Acid, Potato Protein, Fruit Concentrates (Red Grape, Elderberry), Gelling Agent (Pectin), Carnauba Wax,, Caramelised Sugar Syrup",
+   "ingredients_text_en": "Glucose Syrup, Sugar, Modified Potato Starch, Dextrose, Modified Tapioca Starch, Fruit Juice from Concentrates 3.5% (Apple, Mandarin, Elderberry), Citric Acid, Malic Acid, Lactic Acid, Potato Protein, Fruit Concentrates (Red Grape, Elderberry), Gelling Agent (Pectin), Carnauba Wax,, Caramelised Sugar Syrup",
+   "lang": "en",
+   "product_name": "Percy Pig soft fruit flavour gums made with fruit juice",
+   "traces_tags": [
+    "en:milk"
+   ]
+  }
+ },
+ {
+  "_id": "00132718",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:apple"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies"
+   ],
+   "code": "00132718",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Glucose Syrup Sugar. Modified Potato Starch Dextrose Modified Tapioca Starch Fruit Juice from Concentrates (3.5%) (Apple, Mandarin, derberry) Acid: Citric Acid, Malic Acid, Ectic Acid Potato Protein Flavourings Sunflower Oil Gelling Agent: Pectin Fruit Concentrates (Black Carrot, Blueberry). Clazing Agent: Carnauba Wax Caramelised Sugar Syrup. . Suitable Prepared to a Vegan recipe. Not for those with a Milk allergy because this allergen is present in the environment. Suitable for vegans Ace actin Pectine Concertie Myrtle) Apert o de sucre et pr CONSERVATION A Conse vant le voir sur le de onserver de pr\u00e9f\u00e9renc endroit frais et sec abri de la lumiere tor\u00e9 en Allemagy STORAGE For Bes",
+   "ingredients_text_en": "Glucose Syrup Sugar. Modified Potato Starch Dextrose Modified Tapioca Starch Fruit Juice from Concentrates (3.5%) (Apple, Mandarin, derberry) Acid: Citric Acid, Malic Acid, Ectic Acid Potato Protein Flavourings Sunflower Oil Gelling Agent: Pectin Fruit Concentrates (Black Carrot, Blueberry). Clazing Agent: Carnauba Wax Caramelised Sugar Syrup. . Suitable Prepared to a Vegan recipe. Not for those with a Milk allergy because this allergen is present in the environment. Suitable for vegans Ace actin Pectine Concertie Myrtle) Apert o de sucre et pr CONSERVATION A Conse vant le voir sur le de onserver de pr\u00e9f\u00e9renc endroit frais et sec abri de la lumiere tor\u00e9 en Allemagy STORAGE For Bes",
+   "lang": "en",
+   "product_name": "M&S FOOD- made with real fruit juice Se BEST BEFOR",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00146098",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:desserts",
+    "en:fermented-milk-products",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts",
+    "en:cow-milk-yogurts",
+    "en:whole-milk-yogurts"
+   ],
+   "code": "00146098",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Natural Yogurt (Cow's Milk)",
+   "ingredients_text_en": "Natural Yogurt (Cow's Milk)",
+   "lang": "en",
+   "product_name": "Natural Yogurt",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0016000502666",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Nature Valley",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:bars",
+    "en:cereal-bars",
+    "en:Oat bar",
+    "en:Whole Grain Oat Biscuit"
+   ],
+   "code": "0016000502666",
+   "countries_tags": [
+    "en:france",
+    "en:switzerland",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Whole grain rolled _oats_ (59%), sugar, sunflower oil, honey (2%), salt, molasses, emulsifier: sunflower lecithin; raising agent: sodium bicarbonate.",
+   "ingredients_text_en": "Whole grain rolled _oats_ (59%), sugar, sunflower oil, honey (2%), salt, molasses, emulsifier: sunflower lecithin; raising agent: sodium bicarbonate.",
+   "lang": "en",
+   "product_name": "NATURE VALLEY CRUNCHY OATS & HONEY",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts",
+    "en:soybeans"
+   ]
+  }
+ },
+ {
+  "_id": "00168069",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:special-breads",
+    "en:crumpets"
+   ],
+   "code": "00168069",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Eau, Farine de bl\u00e9 contient Gluten (avec Farine de bl\u00e9, Carbonate de calcium, Fer, Niacine, Thiamine), Fibres de chicor\u00e9e, Farine compl\u00e8te de bl\u00e9 (contient Gluten), Levain de seigle pasteuris\u00e9 (5%) (Eau, Farine de seigle (contient Gluten)), M\u00e9lange de c\u00e9r\u00e9ales et de graines (2,5%) (Seigle (contient Gluten), Graines de tournesol, Graines de lin brun, Graines de lin dor\u00e9, \u00c9peautre (Bl\u00e9 contient Gluten), Bl\u00e9 (contient Gluten)), Farine de bl\u00e9 ferment\u00e9 d\u00e9shydrat\u00e9 (contient Gluten), Poudre \u00e0 lever E450, Bicarbonate de soude, Sucre, Levure (Levure, Levure enrichie en vitamine D), Sel, Gluten de bl\u00e9.",
+   "ingredients_text_en": "Water, Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin). Chicory Fibre, Wholemeal Wheatflour (contains Gluten), Pasteurised Rye Sourdough (5%) (Water Rye Flour (contains Gluten)) Mixed Grains and Seeds (2.5%) (Rye (contains Gluten) Sunflower Seeds. Brown Linseed Golden Linseed Spelt (Wheat contains Gluten). Wheat (contains Gluten)) Dried Fermented Wheatflour (contains Gluten) Raising Agent: E450, Sodium Bicarbonate. Sugar. Yeast (Yeast Vitamin D Yeast) Salt. Wheat Gluten",
+   "lang": "fr",
+   "product_name": "",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00180252",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Trader Joe's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:Shredded-wheat"
+   ],
+   "code": "00180252",
+   "countries_tags": [
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "Caster Sugar T.5 19 22 6 A BAG Recycle Nutrition: Typical values per per teaspoon % adult RI adult RI (5g) per teaspoon (5g) 8400 Energy k 175 85 Energy kcal 40 20 19% 2000 70g 05 \u0648\u0643\u0644 20g",
+   "ingredients_text_en": "Caster Sugar T.5 19 22 6 A BAG Recycle Nutrition: Typical values per per teaspoon % adult RI adult RI (5g) per teaspoon (5g) 8400 Energy k 175 85 Energy kcal 40 20 19% 2000 70g 05 \u0648\u0643\u0644 20g",
+   "lang": "en",
+   "product_name": "Shredded Bite Size Wheats",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00181402",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:milks-liquid-and-powder",
+    "en:milks",
+    "en:whole-milks"
+   ],
+   "code": "00181402",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "milk",
+   "ingredients_text_en": "milk",
+   "lang": "en",
+   "product_name": "Whole 3.7% Fat Milk",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00208000",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:cheeses",
+    "en:fresh-cheeses",
+    "en:cottage-cheeses"
+   ],
+   "code": "00208000",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cottage Cheese (Cows' Milk), Salt.",
+   "ingredients_text_en": "Cottage Cheese (Cows' Milk), Salt.",
+   "lang": "en",
+   "product_name": "fat free NATURAL COTTAGE CHEESE",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0021000658831",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:19:52.154000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:Lactic"
+   ],
+   "brands": "Kraft",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:meals",
+    "en:pastas-and-dumplings",
+    "en:pasta-dishes",
+    "en:pastas",
+    "en:macaroni-and-cheese"
+   ],
+   "code": "0021000658831",
+   "countries_tags": [
+    "en:france",
+    "en:germany",
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED MACARONI (WHEAT FLOUR, DURUM FLOUR, NIACIN, FERROUS SULFATE [IRON], THIAMIN MONONITRATE [VITAMIN B1], RIBOFLAVIN [VITAMIN B2], FOLIC ACID), CHEESE SAUCE MIX (WHEY, MILKFAT, SALT, MILK PROTEIN CONCENTRATE, SODIUM TRIPHOSPHATE, TAPIOCA FLOUR, CITRIC ACID, CALCIUM PHOSPHATE, SODIUM PHOSPHATE, LACTIC ACID, PAPRIKA, TURMERIC, ANNATTO, CHEESE CULTURE, ENZYMES)",
+   "ingredients_text_en": "ENRICHED MACARONI (WHEAT FLOUR, DURUM FLOUR, NIACIN, FERROUS SULFATE [IRON], THIAMIN MONONITRATE [VITAMIN B1], RIBOFLAVIN [VITAMIN B2], FOLIC ACID), CHEESE SAUCE MIX (WHEY, MILKFAT, SALT, MILK PROTEIN CONCENTRATE, SODIUM TRIPHOSPHATE, TAPIOCA FLOUR, CITRIC ACID, CALCIUM PHOSPHATE, SODIUM PHOSPHATE, LACTIC ACID, PAPRIKA, TURMERIC, ANNATTO, CHEESE CULTURE, ENZYMES)",
+   "lang": "en",
+   "product_name": "mac & cheese",
+   "traces_tags": [
+    "en:gluten",
+    "en:milk"
+   ]
+  }
+ },
+ {
+  "_id": "00231671",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits"
+   ],
+   "code": "00231671",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Chocolat au lait (34%) (Sucre \u00b7 Beurre de cacao \u00b7 Lait en poudre entier \u00b7 Masse de cacao Lactos\u00e9rum en poudre (Lait) \u00b7 Lait en poudre \u00e9cr\u00e9m\u00e9 \u00b7 \u00c9mulsifiant : L\u00e9cithine de soja) \u00b7 Chocolat noir (17%) (Sucre \u00b7 Masse de cacao \u00b7 Beurre de cacao \u00b7 Butteroil (Lait) \u00b7 \u00c9mulsifiant : L\u00e9cithine de soja \u00b7 Ar\u00f4me vanille) Farine de bl\u00e9 contient Gluten (avec Farine de bl\u00e9, Carbonate de calcium, Fer, Niacine, Thiamine) Chocolat blanc (11%) (Sucre \u00b7 Beurre de cacao \u00b7 Lait en poudre \u00e9cr\u00e9m\u00e9 \u00b7 Butteroil (Lait) \u00b7 Lait en poudre entier \u00c9mulsifiant : L\u00e9cithine de soja \u00b7 Ar\u00f4me vanille) \u00b7 Sucre \u00b7 Huile de palme \u00b7 Graisse de palme \u00b7 Beurre (Lait) \u00b7 Huile de palmiste \u00b7 \u0160irop de sucre partiellement inverti \u00b7 Sirop de glucose Cacao en poudre \u00b7 Lait en poudre entier \u00b7 Lait en poudre \u00e9cr\u00e9m\u00e9 \u00b7 Avoine grossi\u00e8rement moulue \u00b7 Sel \u00b7 Gingembre Poudre \u00e0 lever : E503, Bicarbonate de soude, E450 \u00b7 Gingembre moulu \u00b7 Dextrose \u00b7 \u00c9mulsifiant : L\u00e9cithine de soja \u00b7 Ar\u00f4mes \u00b7 \u0152uf pasteuris\u00e9 \u00b7 Ecorce d'orange \u00c9corce de citron \u00b7 Colorant : Carot\u00e9no\u00efdes \u00b7 Correcteur d'acidit\u00e9 : Acide citrique, Chocolat au lait contient cacao 28% minimum, mati\u00e8re s\u00e8che de lait 16% minimum, Chocolat noir contient cacao 49% minimum, Chocolat blanc contient mati\u00e8re s\u00e8che de lait 23% minimum, Pour les allerg\u00e8nes, voir les ingr\u00e9dients indiqu\u00e9s en gras, Ne convient pas aux personnes allergiques aux fruits \u00e0 coque et aux arachides en raison des m\u00e9thodes de fabrication, IMPORTANT Contenu fid\u00e8le \u00e0 l'illustration sauf en cas de remplacement n\u00e9cessaire, INFORMATION La photo n'est pas repr\u00e9sentative de la taille, CONSERVATION",
+   "ingredients_text_en": "milk chocolate (34%) (sugar \u00b7 cocoa butter \u00b7 whole milk powder \u00b7 cocoa mass whey powder (milk) \u00b7 skimmed milk powder \u00b7 emulsifier : soya lecithin) \u00b7 dark chocolate (17%) (sugar \u00b7 cocoa mass \u00b7 cocoa butter \u00b7 butteroil (milk) \u00b7 emulsifier : soya lecithin \u00b7 vanilla flavor), wheat flour (contains gluten (with wheatflour, calcium carbonate, iron, niacin, thiamin), white chocolate (11%) (sugar \u00b7 cocoa butter \u00b7 skimmed milk powder \u00b7 butteroil (milk) \u00b7 whole milk powder emulsifier : soya lecithin \u00b7 vanilla flavor) \u00b7 sugar \u00b7 palm oil \u00b7 grease palm \u00b7 butter (milk) \u00b7 palm kernel oil \u00b7 \u0161irop partially inverted sugar \u00b7 glucose syrup cocoa powder \u00b7 whole milk powder \u00b7 skimmed milk powder \u00b7 oats, coarsely ground \u00b7 salt \u00b7 ginger baking powder : e503, bicarbonate of soda, e450 \u00b7 ground ginger \u00b7 dextrose \u00b7 emulsifier : soy lecithin \u00b7 flavorings \u00b7 egg pasteurized \u00b7 bark orange lemon peel \u00b7 pigment : carotenoids \u00b7 corrector of acidity : citric acid, milk chocolate contains cocoa 28% minimum, dry matter of milk 16% minimum, dark chocolate contains cocoa 49% minimum, white chocolate contains dry matter of milk 23% minimum, for allergens, see ingredients listed in bold, are not suitable for people allergic to nuts and peanuts due to manufacturing methods, important content faithful to the illustration, except in case of necessary replacement, information the photo is not representative of the size, conservation",
+   "lang": "fr",
+   "product_name": "Chocolate biscuit",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00234931",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:flatbreads",
+    "en:special-breads",
+    "en:pitas"
+   ],
+   "code": "00234931",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholemeal Wheat Flour, Water, Yeast, Spirit Vinegar Salt, Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Preservative: Calcium Propionate; Wheat Starch.",
+   "ingredients_text_en": "Wholemeal Wheat Flour, Water, Yeast, Spirit Vinegar Salt, Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Preservative: Calcium Propionate; Wheat Starch.",
+   "lang": "en",
+   "product_name": "6 Wholemeal Pittas",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00241908",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:flatbreads",
+    "en:white-breads",
+    "en:wheat-breads",
+    "en:wheat-flatbreads"
+   ],
+   "code": "00241908",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour* Water \u00b7 Palm \u2022 Oil Humectant: Glycerol. \u2022 Raising Agent: E450, Sodium Bicarbonate Sugar Dried Fermented \u2022 Wheatflour Emulsifier: \u2022 E471 Acidity Regulator: . Citric Acid \u00b7 Salt \u00b7 Inactive Yeast Wheat Starch \u00b7 Yeast \u2022 \u2022 (Yeast Vitamin D Yeast). \u2022",
+   "ingredients_text_en": "Wheatflour* Water \u00b7 Palm \u2022 Oil Humectant: Glycerol. \u2022 Raising Agent: E450, Sodium Bicarbonate Sugar Dried Fermented \u2022 Wheatflour Emulsifier: \u2022 E471 Acidity Regulator: . Citric Acid \u00b7 Salt \u00b7 Inactive Yeast Wheat Starch \u00b7 Yeast \u2022 \u2022 (Yeast Vitamin D Yeast). \u2022",
+   "lang": "en",
+   "product_name": "8 Tortilla Wraps",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00246231",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers, Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads"
+   ],
+   "code": "00246231",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Farine de bl\u00e9 contient Gluten (avec Farine de bl\u00e9, Carbonate de calcium, Fer, Niacine, Thiamine) Eau Levure (Levure\u00b7 Levure enrichie en vitamine D). Huile de palme Sel Fibres de chicor\u00e9e Farine de bl\u00e9 ferment\u00e9 d\u00e9shydrat\u00e9 (contient Gluten)\u00b7 Huile de colza Farine de soja \u00b7 \u00c9mulsifiant : E471, E472e Graisse de palme \u00b7 Agent de traitement de la farine : Acide ascorbique\u00b7 Amidon de bl\u00e9 (contient Gluten). Pour les allerg\u00e8nes, voir les ingr\u00e9dients indiqu\u00e9s en gras. Ne convient pas aux personnes allergiques au lait en raison des m\u00e9thodes de fabrication. IMPORTANT Pour \u00e9viter tout risque d'\u00e9touffement",
+   "lang": "fr",
+   "product_name": "Soft White",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00251303",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:puffed-grains",
+    "en:puffed-cereals",
+    "en:breakfast-cereals-fortified-with-vitamins-and-chemical-elements",
+    "en:Sweet-breakfast-cereals",
+    "en:Sweet-breakfast-cereals-fortified-with-vitamins-and-chemical-elements"
+   ],
+   "code": "00251303",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Rice, Sugar, Barley Malt Extract, Salt, emulsifier: mono - and diglycerides of fatty acids, Vitamins and Mineral Mix (Niacin, Iron, Thiamin, Pantothenic Acid, Riboflavin, Vitamin B6, Folic Acid, Vitamin D, Vitamin B12).",
+   "ingredients_text_en": "Rice, Sugar, Barley Malt Extract, Salt, emulsifier: mono - and diglycerides of fatty acids, Vitamins and Mineral Mix (Niacin, Iron, Thiamin, Pantothenic Acid, Riboflavin, Vitamin B6, Folic Acid, Vitamin D, Vitamin B12).",
+   "lang": "en",
+   "product_name": "Rice Pops",
+   "traces_tags": [
+    "en:milk",
+    "en:May contain nuts",
+    "en:wheat rye oats salt soya"
+   ]
+  }
+ },
+ {
+  "_id": "00252751",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's Taste The Difference",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads"
+   ],
+   "code": "00252751",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Rice Flour, Sea Salt, Rapeseed Oil, Extra Virgin Olive Oil (0.5%), Fermented Wheat Flour, Soya Flour, Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Rice Flour, Sea Salt, Rapeseed Oil, Extra Virgin Olive Oil (0.5%), Fermented Wheat Flour, Soya Flour, Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "White Sourdough Half Bloomer",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00277679",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:desserts",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts",
+    "en:greek-style-yogurts"
+   ],
+   "code": "00277679",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Our : Greek Style Natural Yogurt (Cows' Milk). Allerq\u0173 advice: For allerqens, see  in hold 78529",
+   "ingredients_text_en": "Our : Greek Style Natural Yogurt (Cows' Milk). Allerq\u0173 advice: For allerqens, see  in hold 78529",
+   "lang": "en",
+   "product_name": "GREEK STYLE NATURAL YOGURT",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00280457",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:wholemeal-breads"
+   ],
+   "code": "00280457",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholemeal Wheat Flour, Water, Wheat Gluten, Yeast, Rapeseed Oil, Salt, Spirit Vinegar, Soya Flour, Caramelised Sugar, Emulsifier: Mono - and Diacetyl Tartaric Acid Esters of Mono - and Diglycerides of Fatty Acids; Preservative: Calcium Propionate; Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Wholemeal Wheat Flour, Water, Wheat Gluten, Yeast, Rapeseed Oil, Salt, Spirit Vinegar, Soya Flour, Caramelised Sugar, Emulsifier: Mono - and Diacetyl Tartaric Acid Esters of Mono - and Diglycerides of Fatty Acids; Preservative: Calcium Propionate; Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Medium Wholemeal",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00282123",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's Taste the Difference",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:desserts",
+    "en:fermented-milk-products",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts",
+    "en:plain-fermented-dairy-desserts",
+    "en:greek-style-yogurts",
+    "en:plain-yogurts",
+    "en:greek-style-yogurts-plain"
+   ],
+   "code": "00282123",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Natural Greek Yogurt (Cows milk)",
+   "ingredients_text_en": "Natural Greek Yogurt (Cows milk)",
+   "lang": "en",
+   "product_name": "Authentic Greek Yogurt",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00299138",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:sweet-pastries-and-pies",
+    "en:cakes",
+    "en:pastries",
+    "en:viennoiseries",
+    "en:brioches",
+    "en:scones"
+   ],
+   "code": "00299138",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Farine de _bl\u00e9_ contient Gluten (avec Farine de _bl\u00e9_, Carbonate de calcium, Fer, Niacine, Thiamine), Babeurre (_Lait_) 15%, Beurre (_Lait_) 13%, Sucre, Cr\u00e8me caill\u00e9e (_Lait_) 5%, \u0152uf pasteuris\u00e9, Poudre \u00e0 lever : E450, Bicarbonate de soude.",
+   "lang": "fr",
+   "product_name": "4 Devon Scones",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00302661",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:19:52.154000",
+  "raw": {
+   "allergens_tags": [
+    "en:sesame-seeds"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:spreads",
+    "en:condiments",
+    "en:plant-based-spreads",
+    "en:salted-spreads",
+    "en:sauces",
+    "en:dips",
+    "en:hummus"
+   ],
+   "code": "00302661",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cooked Chickpeas (43%) (Water, Chickpeas), Water, Tahini (Sesame Seed Paste) (14%), Sunflower Oil, Extra Virgin Olive Oil, Concentrated Lemon Juice, Sea Salt, Garlic.",
+   "ingredients_text_en": "Cooked Chickpeas (43%) (Water, Chickpeas), Water, Tahini (Sesame Seed Paste) (14%), Sunflower Oil, Extra Virgin Olive Oil, Concentrated Lemon Juice, Sea Salt, Garlic.",
+   "lang": "en",
+   "product_name": "Organic Houmous ~ With added extra virgin olive oil",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00316286",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:desserts",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts",
+    "en:greek-style-yogurts"
+   ],
+   "code": "00316286",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "fat free greek style natural yogurt (cows'  milk )",
+   "ingredients_text_en": "fat free greek style natural yogurt (cows'  milk )",
+   "lang": "en",
+   "product_name": "Fat free Greek style natural yogurt",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00332408",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "00332408",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Milk Chocolate (50%) (Sugar Cocoa Butter\u26ab Cocoa Mass Dried Skimmed Milk Milk Fat Lactose (Milk). \u2022 Emulsifier: Soya Lecithin) Sugar Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) \u00b7 Butter (Milk). Pasteurised Egg - Dark Chocolate (2.5%) (Cocoa Mass - Sugar Cocoa Butter - Fat Reduced Cocoa Powder Emulsifier: Soya Lecithin) - Fat Reduced Cocoa Powder - Pasteurised Egg White Humectant: Glycerol Dried Skimmed Milk Dried Glucose Syrup - Emulsifier: E471 - Raising Agent: E450, Sodium Bicarbonate \u00b7 Salt. Palm Oil.",
+   "ingredients_text_en": "Milk Chocolate (50%) (Sugar Cocoa Butter\u26ab Cocoa Mass Dried Skimmed Milk Milk Fat Lactose (Milk). \u2022 Emulsifier: Soya Lecithin) Sugar Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) \u00b7 Butter (Milk). Pasteurised Egg - Dark Chocolate (2.5%) (Cocoa Mass - Sugar Cocoa Butter - Fat Reduced Cocoa Powder Emulsifier: Soya Lecithin) - Fat Reduced Cocoa Powder - Pasteurised Egg White Humectant: Glycerol Dried Skimmed Milk Dried Glucose Syrup - Emulsifier: E471 - Raising Agent: E450, Sodium Bicarbonate \u00b7 Salt. Palm Oil.",
+   "lang": "en",
+   "product_name": "Double Chocolate Mini Bites",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00332415",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:milk",
+    "en:orange",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bonbons"
+   ],
+   "code": "00332415",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "(With Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) \u2022 Glucose-Fructose Syrup \u2022 Pasteurised Free Range Egg \u2022 Butter (Milk) \u2022 Fat Reduced Cocoa Powder \u2022 Oranges \u2022 Pasteurised Free Range Egg White \u2022 Humectant: Glycerol \u2022 Dried Skimmed Milk \u2022 Concentrated Orange Juice \u2022 Dried Glucose Syrup \u2022 Emulsifier: E471 , Soya Lecithin \u2022 Raising Agent: E450, Sodium Bicarbonate \u2022 Salt \u2022 Acid: Citric Acid \u2022 Gelling Agent: pectin (from Fruit) \u2022 Flavourings (Orange, Lemon) \u2022 Acidity Regulator: E331 \u2022 Palm Oil \u2022 Caramelised Sugar. For allergens See ingredients in bold. {'lot suitable for Nut allerg sufferers due",
+   "ingredients_text_en": "(With Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) \u2022 Glucose-Fructose Syrup \u2022 Pasteurised Free Range Egg \u2022 Butter (Milk) \u2022 Fat Reduced Cocoa Powder \u2022 Oranges \u2022 Pasteurised Free Range Egg White \u2022 Humectant: Glycerol \u2022 Dried Skimmed Milk \u2022 Concentrated Orange Juice \u2022 Dried Glucose Syrup \u2022 Emulsifier: E471 , Soya Lecithin \u2022 Raising Agent: E450, Sodium Bicarbonate \u2022 Salt \u2022 Acid: Citric Acid \u2022 Gelling Agent: pectin (from Fruit) \u2022 Flavourings (Orange, Lemon) \u2022 Acidity Regulator: E331 \u2022 Palm Oil \u2022 Caramelised Sugar. For allergens See ingredients in bold. {'lot suitable for Nut allerg sufferers due",
+   "lang": "en",
+   "product_name": "Chocolate & Orange",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0034000109418",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Reese's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:nuts-and-their-products",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:nut-bars",
+    "en:peanut-bars"
+   ],
+   "code": "0034000109418",
+   "countries_tags": [
+    "en:estonia",
+    "en:france",
+    "en:spain",
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "MILK CHOCOLATE FLAVOUR COATING (40%) [SUGAR*; COCOA BUTTER; COCOA MASS; VEGETABLE OIL (PALM OIL: SHEA OIL; SUNFLOWER OIL: PALM KERNEL OIL AND/OR SAFFLOWER OIL); SKIMMED MILK POWDER; LACTOSE (MILK); MILK FAT; WHEY POWDER (MILK); EMULSIFIERS, SOYA LECITHIN (E322 POLYGLYCEROL POLYRICINOLEATE (E476); ARTIFICIAL FLAVOUR, VANILLIN); PEANUTS (26%); PEANUT BUTTER (17%) [PEANUTS SUGAR DEXTROSE: SALT: CORN SYRUP ANTIOXIDANT, TBHQ (E319); CARAMEL (17%) [HIGH FRUCTOSE CORN SYRUP*; HIGH MALTOSE CORN SYRUP*; SWEETENER SOITOL (E4201); SUGAR*;PALM KERNEL OIL: WHEY POWDER (MILK); WHEY PROTEIN CONCENTRATE (MILK); CALCIUM CASEINATE (MILK); SALT; ACIDITY REGULATOR,TRISODIUM CITRATE: ARTIFICIAL VANILLA PLAVOUR EMULSIFIER, MON0-AND DIGLYCERIDES (E471)]. *PRODUCED FROM GENETICALLY MODIFIED SUGAR BEETS, CORN, AND SOYA BEANS.",
+   "ingredients_text_en": "MILK CHOCOLATE FLAVOUR COATING (40%) [SUGAR*; COCOA BUTTER; COCOA MASS; VEGETABLE OIL (PALM OIL: SHEA OIL; SUNFLOWER OIL: PALM KERNEL OIL AND/OR SAFFLOWER OIL); SKIMMED MILK POWDER; LACTOSE (MILK); MILK FAT; WHEY POWDER (MILK); EMULSIFIERS, SOYA LECITHIN (E322 POLYGLYCEROL POLYRICINOLEATE (E476); ARTIFICIAL FLAVOUR, VANILLIN); PEANUTS (26%); PEANUT BUTTER (17%) [PEANUTS SUGAR DEXTROSE: SALT: CORN SYRUP ANTIOXIDANT, TBHQ (E319); CARAMEL (17%) [HIGH FRUCTOSE CORN SYRUP*; HIGH MALTOSE CORN SYRUP*; SWEETENER SOITOL (E4201); SUGAR*;PALM KERNEL OIL: WHEY POWDER (MILK); WHEY PROTEIN CONCENTRATE (MILK); CALCIUM CASEINATE (MILK); SALT; ACIDITY REGULATOR,TRISODIUM CITRATE: ARTIFICIAL VANILLA PLAVOUR EMULSIFIER, MON0-AND DIGLYCERIDES (E471)]. *PRODUCED FROM GENETICALLY MODIFIED SUGAR BEETS, CORN, AND SOYA BEANS.",
+   "lang": "en",
+   "product_name": "NUTRAGEOUS",
+   "traces_tags": [
+    "en:milk",
+    "en:nuts",
+    "en:peanuts",
+    "en:soybeans"
+   ]
+  }
+ },
+ {
+  "_id": "0034000470693",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Reese's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0034000470693",
+   "countries_tags": [
+    "en:france",
+    "en:ireland",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "milk chocolate flavour coating (65%) [sugar&quot;, cocoa butter, cocoa mass. skimmed milk powder, milk fat, lactose (milk), emulsifiers (soya lecithin (e322). polyglycerol polyricinoleate (e476) from castor bean oil)], peanut butter creme (35%) (peanuts, sugar&quot;. dextrose, cocoa butter, hydrogenated vegetable oil (palm kernel and palm oil). salt emulsifier (polyglycrol polyricinoleate (e476) from castor bean oil), antioxidant (tbhq (e319). &quot;produced from genetically modified sugar beets, and soya beans allergy advice: for allergens, please see ingredients highlighted in bold storage: to keep this product in perfect condition store in a cool and dry place (16\u00b0c-18\u00b0c and consume before the date given",
+   "ingredients_text_en": "milk chocolate flavour coating (65%) [sugar&quot;, cocoa butter, cocoa mass. skimmed milk powder, milk fat, lactose (milk), emulsifiers (soya lecithin (e322). polyglycerol polyricinoleate (e476) from castor bean oil)], peanut butter creme (35%) (peanuts, sugar&quot;. dextrose, cocoa butter, hydrogenated vegetable oil (palm kernel and palm oil). salt emulsifier (polyglycrol polyricinoleate (e476) from castor bean oil), antioxidant (tbhq (e319). &quot;produced from genetically modified sugar beets, and soya beans allergy advice: for allergens, please see ingredients highlighted in bold storage: to keep this product in perfect condition store in a cool and dry place (16\u00b0c-18\u00b0c and consume before the date given",
+   "lang": "en",
+   "product_name": "Peanut Butter Cups minis unwrapped",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0034000480074",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Reese's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:nuts-and-their-products",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:bonbons",
+    "en:chocolate-covered-nuts-and-fruits",
+    "en:nut-confectioneries",
+    "en:chocolate-covered-nuts",
+    "en:chocolate-covered-peanuts"
+   ],
+   "code": "0034000480074",
+   "countries_tags": [
+    "en:france",
+    "en:spain",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "milk chocolate coating (52%) [sugar*, cocoa butter, cocoa mass, skimmed milk powder, milk fat, lactose (milk) emulsifiers, soya lecithin* (e322), polyglycerol polyricinoleate (e476)], peanut butter (48%) [peanuts, sugar, dextrose, milk fat, salt, emulsifier, soya lecithin (e322), mono & diglycerides (e471), acidity regulator, citric acid (e330), antioxidants, tbhq (e319)].",
+   "ingredients_text_en": "milk chocolate coating (52%) [sugar*, cocoa butter, cocoa mass, skimmed milk powder, milk fat, lactose (milk) emulsifiers, soya lecithin* (e322), polyglycerol polyricinoleate (e476)], peanut butter (48%) [peanuts, sugar, dextrose, milk fat, salt, emulsifier, soya lecithin (e322), mono & diglycerides (e471), acidity regulator, citric acid (e330), antioxidants, tbhq (e319)].",
+   "lang": "es",
+   "product_name": "",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0034000939572",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Reese's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:bars",
+    "en:chocolates"
+   ],
+   "code": "0034000939572",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "MILK CHOCOLATE FLAVOUR COATING (52%) [SUGAR*; COCOA BUTTER; COCOA MASS; SKIMMED MILK POWDER; MILK FAT; LACTOSE (MILK); EMULSIFIERS, SOYA LECITHIN (E322), POLYGLYCEROL POLYRICINOLEATE (E476)]; PEANUT BUTTER CREME CENTER (48%) [PEANUTS; SUGAR*; DEXTROSE; SALT; ACIDITY REGULATOR, CITRIC ACID (E330), ANTIOXIDANT, TBHQ (E319)].",
+   "ingredients_text_en": "MILK CHOCOLATE FLAVOUR COATING (52%) [SUGAR*; COCOA BUTTER; COCOA MASS; SKIMMED MILK POWDER; MILK FAT; LACTOSE (MILK); EMULSIFIERS, SOYA LECITHIN (E322), POLYGLYCEROL POLYRICINOLEATE (E476)]; PEANUT BUTTER CREME CENTER (48%) [PEANUTS; SUGAR*; DEXTROSE; SALT; ACIDITY REGULATOR, CITRIC ACID (E330), ANTIOXIDANT, TBHQ (E319)].",
+   "lang": "en",
+   "product_name": "Peanut Butter Cups",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00343473",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's, Taste the difference",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:special-breads",
+    "en:crumpets"
+   ],
+   "code": "00343473",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Wheat Sourdough (4.0%) (Water, Fermented Wheat Flour), Raising Agents: Disodium Diphosphate, Potassium Hydrogen Carbonate; Yeast, Sugar, Fermented Wheat Flour, Salt, Fermented Rye Flour.",
+   "ingredients_text_en": "Fortified Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Wheat Sourdough (4.0%) (Water, Fermented Wheat Flour), Raising Agents: Disodium Diphosphate, Potassium Hydrogen Carbonate; Yeast, Sugar, Fermented Wheat Flour, Salt, Fermented Rye Flour.",
+   "lang": "en",
+   "product_name": "Taste the Difference Luxury Sourdough Crumpets",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00347884",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:snacks",
+    "en:cereals-and-their-products",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:breakfast-cereals",
+    "en:chocolates",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:chocolate-bars",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:corn-flakes",
+    "en:milk-chocolates",
+    "en:milk-chocolate-bars"
+   ],
+   "code": "00347884",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Milk Chocolate (65%) (Sugar Cocoa Butter \u00b7 Cocoa Mass . \u2022 Dried Skimmed Milk . Milk Fat Lactose (Milk) \u00b7 Emulsifier: Soya Lecithin) \u2022 \u00b7 Corn Sugar Salt Barley \u2022 \u2022 Malt Extract (contains Gluten) Iron Niacin . \u2022 Pantothenic Acid Vitamin B6 \u00b7 Riboflavins \u00b7 Thiamin \u00b7 \u2022 Folic Acid \u00b7 Vitamin D. . Vitamin B12. For allergens see ingredients in bold.",
+   "ingredients_text_en": "Milk Chocolate (65%) (Sugar \u2022 Cocoa Butter \u00b7 Cocoa Mass \u2022 \u2022 Dried Skimmed Milk \u00b7 Milk Fat Lactose (Milk) \u2022 Emulsifier: Soya Lecithin). \u2022 . Corn Sugar Salt \u00b7 Barley \u2022 Malt Extract (contains Gluten) Iron \u00b7 Niacin . \u2022 Pantothenic Acid Vitamin B6 \u00b7 Riboflavins \u00b7 Thiamin \u00b7 Folic Acid Vitamin D . Vitamin B12.",
+   "lang": "fr",
+   "product_name": "Chocolate  Cornflake Mini Bites",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00349222",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:19:52.154000",
+  "raw": {
+   "allergens_tags": [
+    "en:sesame-seeds"
+   ],
+   "brands": "Sainsbury's, So Organic",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:condiments",
+    "en:spreads",
+    "en:plant-based-spreads",
+    "en:salted-spreads",
+    "en:sauces",
+    "en:dips",
+    "en:hummus",
+    "en:classic-hummus"
+   ],
+   "code": "00349222",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cooked Chickpeas (43%) (Water, Organic Chickpeas), Water, Organic Sunflower Oil, Organic Tahini _Sesame_ Seed Paste (14%), Organic Concentrated Lemon Juice, Sea Salt, Organic Garlic.",
+   "ingredients_text_en": "Cooked Chickpeas (43%) (Water, Organic Chickpeas), Water, Organic Sunflower Oil, Organic Tahini _Sesame_ Seed Paste (14%), Organic Concentrated Lemon Juice, Sea Salt, Organic Garlic.",
+   "lang": "en",
+   "product_name": "Organic Houmous",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00351546",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:spreads",
+    "en:fats",
+    "en:spreadable-fats",
+    "en:animal-fats",
+    "en:dairy-spreads",
+    "en:milkfat",
+    "en:butters",
+    "en:salted-butters"
+   ],
+   "code": "00351546",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "_Butter_ (cow's _milk_) (98%), Salt (1.6%)",
+   "ingredients_text_en": "_Butter_ (cow's _milk_) (98%), Salt (1.6%)",
+   "lang": "en",
+   "product_name": "Salted English Butter",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00356251",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's, Sainsbury's Taste the difference",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:Farm house bread"
+   ],
+   "code": "00356251",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Fortified British Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Mixed Seeds (18%) (Sunflower Seeds, Brown Linseed, Golden Linseed, Millet, Pumpkin Seeds, Poppy Seed), Malted Wheat Flakes (4%), Wheat Gluten, Yeast, Rye Flour, Salt, Fermented Wheat Flour, Rapeseed Oil, Malted Wheat Flour, Soya Flour, Spirit Vinegar, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Fortified British Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Mixed Seeds (18%) (Sunflower Seeds, Brown Linseed, Golden Linseed, Millet, Pumpkin Seeds, Poppy Seed), Malted Wheat Flakes (4%), Wheat Gluten, Yeast, Rye Flour, Salt, Fermented Wheat Flour, Rapeseed Oil, Malted Wheat Flour, Soya Flour, Spirit Vinegar, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Superseed soft suite farmhouse",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00356268",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Sainsburys Taste the Difference",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads"
+   ],
+   "code": "00356268",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Fortified British Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Wholemeal British Wheat Flour, Sunflower Seeds (11%), Pumpkin Seeds (6%), Wheat Gluten, Wheat Fibre, Yeast, Wheat Bran, Fermented Wheat Flour, Salt, Oat Flakes, Rapeseed Oil, Soya Flour, Spirit Vinegar, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Fortified British Wheat Flour (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Wholemeal British Wheat Flour, Sunflower Seeds (11%), Pumpkin Seeds (6%), Wheat Gluten, Wheat Fibre, Yeast, Wheat Bran, Fermented Wheat Flour, Salt, Oat Flakes, Rapeseed Oil, Soya Flour, Spirit Vinegar, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Sunflower and Pumpkin Soft Farmhouse",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00356282",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's, Sainsbury's taste the difference",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:wholemeal-breads",
+    "en:Noodle-kit"
+   ],
+   "code": "00356282",
+   "countries_tags": [
+    "en:spain",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholemeal Wheat Flour, Water, Mixed Seeds (14%) (Sunflower Seeds, Brown Linseed, Millet, Poppy Seeds), Wheat Gluten, Yeast, Sugar, Fermented Wheat Flour, Salt, Rapeseed Oil, Soya Flour, Spirit Vinegar, Malted Barley Flour, Malted Wheat Flour, Rye Flour, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Wholemeal Wheat Flour, Water, Mixed Seeds (14%) (Sunflower Seeds, Brown Linseed, Millet, Poppy Seeds), Wheat Gluten, Yeast, Sugar, Fermented Wheat Flour, Salt, Rapeseed Oil, Soya Flour, Spirit Vinegar, Malted Barley Flour, Malted Wheat Flour, Rye Flour, Palm Oil, Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Multiseed Wholemeal Farmhouse Loaf",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00357937",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:dairies",
+    "en:milks-liquid-and-powder",
+    "en:milks",
+    "en:pasteurised-products",
+    "en:semi-skimmed-milks",
+    "en:pasteurised-milks",
+    "en:cow-milks",
+    "en:semi-skimmed-pasteurised-milk"
+   ],
+   "code": "00357937",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Pasteurised semi skimmed milk",
+   "ingredients_text_en": "Pasteurised semi skimmed milk",
+   "lang": "en",
+   "product_name": "SEMI SKIMMED 1.8% FAT MILK",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00358149",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:corn-flakes"
+   ],
+   "code": "00358149",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Maize (93%), Sugar, Salt, Barley Malt Extract, Niacin, Vitamin E, Ferric Diphosphate (Iron), Pantothenic Acid, Riboflavin, Vitamin B6, Thiamin, Folic Acid, Vitamin B12.",
+   "ingredients_text_en": "Maize (93%), Sugar, Salt, Barley Malt Extract, Niacin, Vitamin E, Ferric Diphosphate (Iron), Pantothenic Acid, Riboflavin, Vitamin B6, Thiamin, Folic Acid, Vitamin B12.",
+   "lang": "en",
+   "product_name": "Corn Flakes",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00358910",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Spinazie",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads"
+   ],
+   "code": "00358910",
+   "countries_tags": [
+    "en:netherlands",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat flour (_Wheat_ flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Yeast (Yeast, Vitamin D Yeast), Chicory Fibre, Fermented _Wheat_ flour (_Gluten_), Salt, _Soya_ Flour, Palm Oil, Rapeseed Oil, Malted - Wheat_ flour (_Gluten_), Flour Treatment Agent (Ascorbic Acid).",
+   "ingredients_text_en": "Wheat flour (_Wheat_ flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Yeast (Yeast, Vitamin D Yeast), Chicory Fibre, Fermented _Wheat_ flour (_Gluten_), Salt, _Soya_ Flour, Palm Oil, Rapeseed Oil, Malted - Wheat_ flour (_Gluten_), Flour Treatment Agent (Ascorbic Acid).",
+   "lang": "nl",
+   "product_name": "Spinazie feta borek",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00359047",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:19:52.154000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:canned-foods",
+    "en:vegetables-based-foods",
+    "en:canned-plant-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:canned-tomato-products",
+    "en:concentrated-tomato-products",
+    "en:tomato-pastes",
+    "en:double-concentrate-tomato-paste"
+   ],
+   "code": "00359047",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Tomatoes, Acidity Regulator: Citric Acid",
+   "ingredients_text_en": "Tomatoes, Acidity Regulator: Citric Acid",
+   "lang": "en",
+   "product_name": "Italian Tomato Pur\u00e9e Double Concentrate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00367615",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:rolled-flakes"
+   ],
+   "code": "00367615",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "wholegrain rolled oats (60%), wholegrain oat flour (38%), calcium carbonate, niacin, iron, vitamin b2 (riboflavin), vitamin b6, vitamin b1 (thiamin), folic acid, vitamin d, vitamin b12. allergy advice: for allergens, including cereals containing gluten, see ingredients in bold. also, not suitable for customers with an allergy to milk due to manufacturing methods folic acid supports the immune system to function normally thiamin plays a role in keeping the heart working normally eal in to nomal skin and visioa enjoy as pat of a varied and balancesd diet and a heaithy wye busu tn ayor e sfieyed unaeyoq box widely reed",
+   "ingredients_text_en": "wholegrain rolled oats (60%), wholegrain oat flour (38%), calcium carbonate, niacin, iron, vitamin b2 (riboflavin), vitamin b6, vitamin b1 (thiamin), folic acid, vitamin d, vitamin b12. allergy advice: for allergens, including cereals containing gluten, see ingredients in bold. also, not suitable for customers with an allergy to milk due to manufacturing methods folic acid supports the immune system to function normally thiamin plays a role in keeping the heart working normally eal in to nomal skin and visioa enjoy as pat of a varied and balancesd diet and a heaithy wye busu tn ayor e sfieyed unaeyoq box widely reed",
+   "lang": "en",
+   "product_name": "Ready Oats",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00370950",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Stamford Street Co.",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:spreads",
+    "en:cheeses",
+    "en:salted-spreads",
+    "en:cheese-spreads",
+    "en:uncured-soft-cheese-spreadable-with-around-20-fat"
+   ],
+   "code": "00370950",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "full fat soft cheese (cows milk), citrus fibre",
+   "ingredients_text_en": "full fat soft cheese (cows milk), citrus fibre",
+   "lang": "en",
+   "product_name": "Soft Cheese",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00372749",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sandwiches",
+    "en:flatbreads",
+    "en:wraps",
+    "en:white-breads",
+    "en:wheat-breads",
+    "en:wheat-flatbreads"
+   ],
+   "code": "00372749",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholemeal Wheatflour (contains Gluten) Water \u2022 Palm Oil \u2022 Humectant: Glycerol Dried Fermented Wheatflour (contains Gluten) Raising Agent: E450, Sodium Bicarbonate Wheatflour contains Gluten (with Wheatflour, Calcium - Carbonate, Iron, Niacin, Thiamin) Sugar Emulsifier: E471 - Acidity Regulator: Citric Acid Salt Inactive Yeast Wheat Starch (contains Gluten) Yeast (Yeast Vitamin D Yeast). For allergens see ingredients in bold. Suitable for vegans",
+   "ingredients_text_en": "Wholemeal Wheatflour (contains Gluten) Water \u2022 Palm Oil \u2022 Humectant: Glycerol Dried Fermented Wheatflour (contains Gluten) Raising Agent: E450, Sodium Bicarbonate Wheatflour contains Gluten (with Wheatflour, Calcium - Carbonate, Iron, Niacin, Thiamin) Sugar Emulsifier: E471 - Acidity Regulator: Citric Acid Salt Inactive Yeast Wheat Starch (contains Gluten) Yeast (Yeast Vitamin D Yeast). For allergens see ingredients in bold. Suitable for vegans",
+   "lang": "en",
+   "product_name": "Wholemeal Tortilla Wraps",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00373272",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Sainsbury's, Mary anns",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:cheeses",
+    "en:italian-cheeses",
+    "en:stretched-curd-cheeses",
+    "en:mozzarella",
+    "en:grated-cheese"
+   ],
+   "code": "00373272",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Mozzarella Cheese (Cows' Milk), Anti-caking Agent: Potato Starch.",
+   "ingredients_text_en": "Mozzarella Cheese (Cows' Milk), Anti-caking Agent: Potato Starch.",
+   "lang": "en",
+   "product_name": "Mozzarella",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00379953",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:almond-cookies"
+   ],
+   "code": "00379953",
+   "countries_tags": [
+    "en:france",
+    "en:thailand",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) 6%, Nibbed Almonds (6%), Cornflour, Flavouring, Glucose Syrup, Raising Agent: Sodium Bicarbonate, E450, E503, Dried Skimmed Milk, Salt, Emulsifier: Soya Lecithin",
+   "ingredients_text_en": "",
+   "lang": "en",
+   "product_name": "ALMOND BISCUITS",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00388030",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:wheat-flakes",
+    "en:extruded-wheat-flakes"
+   ],
+   "code": "00388030",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholegrain _Wheat_ (76%), _Wheat_ Bran (13%), Sugar, _Barley_ Malt Extract, Salt, Niacin, Vitamin E, Ferric Diphosphate, Pantothenic Acid, Riboflavin, Vitamin B6, Thiamin, Folic Acid, Vitamin B12.",
+   "ingredients_text_en": "Wholegrain _Wheat_ (76%), _Wheat_ Bran (13%), Sugar, _Barley_ Malt Extract, Salt, Niacin, Vitamin E, Ferric Diphosphate, Pantothenic Acid, Riboflavin, Vitamin B6, Thiamin, Folic Acid, Vitamin B12.",
+   "lang": "en",
+   "product_name": "Wholegrain Bran Flakes",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0039047001138",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Walkers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:dry-biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread"
+   ],
+   "code": "0039047001138",
+   "countries_tags": [
+    "en:cyprus",
+    "en:france",
+    "en:germany",
+    "en:italy",
+    "en:sweden",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "_Weizen_mehl (_Weizen_mehl, Kalziumkarbonat, Eisen, Niacin, Thiamin), Butter 32% (aus _Milch_), Zucker, Salz",
+   "ingredients_text_en": "_wheat_ flour (_wheat_ flour, calcium carbonate, iron, niacin, thiamin), butter 32 % (_milk_), sugar, salt.",
+   "lang": "de",
+   "product_name": "Pure Butter Shortbread",
+   "traces_tags": [
+    "en:nuts"
+   ]
+  }
+ },
+ {
+  "_id": "0039047001442",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:nuts"
+   ],
+   "brands": "Walkers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:shortbread-cookies",
+    "en:biscuits-cookies-shelf-stable",
+    "en:shortbread",
+    "fr:Biscuits \u00e9cossais",
+    "fr:Go\u00fbter"
+   ],
+   "code": "0039047001442",
+   "countries_tags": [
+    "en:france",
+    "en:germany",
+    "en:switzerland",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Farine de BLE (farine de BLE, carbonate de calcium, fer, niacine, thiamine), BEURRE (lait) (31%), sucre, sucre demerara (4%), sel. presence eventuelle de FRUITS A COQUE.",
+   "ingredients_text_en": "wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), butter (milk) (31%), sugar, demerara sugar (4%), salt",
+   "lang": "fr",
+   "product_name": "Shortbread Highlanders",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts"
+   ]
+  }
+ },
+ {
+  "_id": "0039047011304",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Walker\u2019s",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread"
+   ],
+   "code": "0039047011304",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), butter (milk) (34%), sugar, salt.",
+   "ingredients_text_en": "Wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), butter (milk) (34%), sugar, salt.",
+   "lang": "en",
+   "product_name": "Shortbread Fingers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0039047011496",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Walkers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread",
+    "fr:Biscuits \u00e9cossais",
+    "fr:Go\u00fbter"
+   ],
+   "code": "0039047011496",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Farine de bl\u00e9 (farine de bl\u00e9, carbonate de calcium, fer, niacine, thiamine), beurre (lait) (29%), sucre, p\u00e9pites de chocolat noir (11%) (sucre, p\u00e2te de cacao, beurre de cacao, \u00e9mulsifiant: l\u00e9cithine de soja; ar\u00f4me naturel de vanille), sel. Les allerg\u00e8nes, y compris les c\u00e9r\u00e9ales qui contiennent du gluten, sont indiqu\u00e9s en gras. Pr\u00e9sence \u00e9ventuelle de fruits \u00e0 coque.",
+   "ingredients_text_en": "Wheat flour, butter, sugar, sweet chocolate chips (sugar, chocolate liquor, cocoa butter, soy lecithin, natural flavor), salt.",
+   "lang": "fr",
+   "product_name": "Chocolate Chip Shortbread",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts"
+   ]
+  }
+ },
+ {
+  "_id": "0039047014473",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Walkers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread"
+   ],
+   "code": "0039047014473",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), butter (milk) (31%), sugar, demerara sugar (4%), salt.",
+   "ingredients_text_en": "Wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), butter (milk) (31%), sugar, demerara sugar (4%), salt.",
+   "lang": "en",
+   "product_name": "Shortbread highlanders",
+   "traces_tags": [
+    "en:nuts"
+   ]
+  }
+ },
+ {
+  "_id": "0039047014589",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:nuts",
+    "en:peanuts"
+   ],
+   "brands": "Walkers",
+   "categories_tags": [
+    "en:snacks",
+    "en:festive-foods",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:christmas-foods-and-drinks",
+    "en:biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread",
+    "fr:Biscuits \u00e9cossais",
+    "fr:Go\u00fbter"
+   ],
+   "code": "0039047014589",
+   "countries_tags": [
+    "en:france",
+    "en:switzerland",
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "Farine de BLE (farine de BLE, carbonate de calcium, fer, niacine, thiamine), BEURRE (lait) (32%), sucre, sel.presence eventuelle de FRUITS A COQUES.",
+   "ingredients_text_en": "Wheat flour, butter, sugar, salt.",
+   "lang": "fr",
+   "product_name": "Festive shapes",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0039047050013",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Walkers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "0039047050013",
+   "countries_tags": [
+    "en:france",
+    "en:germany",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), vegetable oils (rapeseed, palm), sugar, oats (22%), golden syrup (6%), skimmed milk powder, raising agents: sodium bicarbonate, disodium diphoshate, salt, natural flavouring.",
+   "ingredients_text_en": "Wheat flour (wheat flour, calcium carbonate, iron, niacin, thiamin), vegetable oils (rapeseed, palm), sugar, oats (22%), golden syrup (6%), skimmed milk powder, raising agents: sodium bicarbonate, disodium diphoshate, salt, natural flavouring.",
+   "lang": "fr",
+   "product_name": "",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0039047700154",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Walker's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:shortbread-cookies",
+    "en:shortbread"
+   ],
+   "code": "0039047700154",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat flour (wheat flour, calcium carbonate, niacin, iron, folic acid, thiamin), butter (milk) (35%), sugar, salt.",
+   "ingredients_text_en": "Wheat flour (wheat flour, calcium carbonate, niacin, iron, folic acid, thiamin), butter (milk) (35%), sugar, salt.",
+   "lang": "en",
+   "product_name": "Wee Shorties Mini Shortbread Fingers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00392211",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "00392211",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "cocoa mass, sugar, cocoa butter, emulsifier, soya, lecithin, vanilla extract,",
+   "ingredients_text_en": "cocoa mass, sugar, cocoa butter, emulsifier, soya, lecithin, vanilla extract,",
+   "lang": "en",
+   "product_name": "Dominican dark chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00392730",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "00392730",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cocoa Mass*, Cocoa Butter*, Sugar, Cocoa Solids 90% minimum.",
+   "ingredients_text_en": "Cocoa Mass*, Cocoa Butter*, Sugar, Cocoa Solids 90% minimum.",
+   "lang": "en",
+   "product_name": "Ugandan dark chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00392754",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:chocolate-bars",
+    "en:dark-chocolates",
+    "en:dark-chocolate-bars",
+    "en:dark-chocolate-bars-with-70-cocoa-or-more"
+   ],
+   "code": "00392754",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cocoa Mass, Cocoa Butter, Sugar. Dark Chocolate contains: Cocoa Solids 80% minimum.",
+   "ingredients_text_en": "Cocoa Mass, Cocoa Butter, Sugar. Dark Chocolate contains: Cocoa Solids 80% minimum.",
+   "lang": "en",
+   "product_name": "80% Dark Chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00392778",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Sainsbury's, Sainsbury's taste the difference",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "00392778",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cocoa Mass (56%), Sweetener: Erythritol, Cocoa Butter (14%), Vanilla Extract, Sweetener: Stevia, Cocoa Solids 70% minimum",
+   "ingredients_text_en": "Cocoa Mass (56%), Sweetener: Erythritol, Cocoa Butter (14%), Vanilla Extract, Sweetener: Stevia, Cocoa Solids 70% minimum",
+   "lang": "en",
+   "product_name": "Single Estate Venezuelan Dark clChocolate",
+   "traces_tags": [
+    "en:milk",
+    "en:nuts"
+   ]
+  }
+ },
+ {
+  "_id": "00392785",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:chocolate-bars",
+    "en:dark-chocolates",
+    "en:dark-chocolate-bars"
+   ],
+   "code": "00392785",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cocoa Mass, Sugar, Cocoa Butter, Whole Cows' Milk Powder, Emulsifier: Soya Lecithin; Vanilla Extract",
+   "ingredients_text_en": "Cocoa Mass, Sugar, Cocoa Butter, Whole Cows' Milk Powder, Emulsifier: Soya Lecithin; Vanilla Extract",
+   "lang": "en",
+   "product_name": "Peruvian Dark Milk Chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00392990",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads"
+   ],
+   "code": "00392990",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin). Green Olives Water Extra Virgin Olive Oil. Salt Wheat Fibre (contains Gluten) Dried Fermented Wheatflour (contains Gluten). Wheat Gluten Yeast (Yeast Vitamin D Yeast). Dried Red Chilli Flakes Cracked Black Pepper Dried Oregano. For allergens see ingredients in bold. Suitable for vegetarians Although extra care has been taken to remove all olive stones, some may still remain. To avoid danger of suffocation, keep this wrapper away from babies and small children. STORAGE C",
+   "ingredients_text_en": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin). Green Olives Water Extra Virgin Olive Oil. Salt Wheat Fibre (contains Gluten) Dried Fermented Wheatflour (contains Gluten). Wheat Gluten Yeast (Yeast Vitamin D Yeast). Dried Red Chilli Flakes Cracked Black Pepper Dried Oregano. For allergens see ingredients in bold. Suitable for vegetarians Although extra care has been taken to remove all olive stones, some may still remain. To avoid danger of suffocation, keep this wrapper away from babies and small children. STORAGE C",
+   "lang": "en",
+   "product_name": "Green Olive Ciabatta Rolls",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00394697",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:dry-biscuits"
+   ],
+   "code": "00394697",
+   "countries_tags": [
+    "en:france",
+    "en:germany",
+    "en:thailand",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, nut Niacin, Thiamin) \u00b7 Salted Butter (24%) (Butter (Milk) \u00b7 Salt) \u00b7 Crystallised Stem Ginger (18%) (Stem Ginger \u00b7 Sugar) \u00b7 Sugar \u00b7 Oat Flakes (12%) \u00b7 Golden Syrup (Invert Sugar Syrup) \u00b7 Ground Ginger \u00b7 Raising Agent: E503, Sodium Bicarbonate, E450 \u00b7 Dried Skimmed Milk.",
+   "ingredients_text_en": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, nut Niacin, Thiamin) \u00b7 Salted Butter (24%) (Butter (Milk) \u00b7 Salt) \u00b7 Crystallised Stem Ginger (18%) (Stem Ginger \u00b7 Sugar) \u00b7 Sugar \u00b7 Oat Flakes (12%) \u00b7 Golden Syrup (Invert Sugar Syrup) \u00b7 Ground Ginger \u00b7 Raising Agent: E503, Sodium Bicarbonate, E450 \u00b7 Dried Skimmed Milk.",
+   "lang": "en",
+   "product_name": "all butter cookies with stem ginger and oats",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00395496",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:nuts"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:almond-cookies"
+   ],
+   "code": "00395496",
+   "countries_tags": [
+    "en:czech-republic",
+    "en:france",
+    "en:thailand",
+    "en:united-kingdom",
+    "en:Scotland"
+   ],
+   "ingredients_text": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, not su nut Niacin, Thiamin) \u00b7 Salted Butter (24%) (Butter (Milk)\u00b7 Salt) \u00b7 Sugar \u00b7 Nibbed Pistachio Nuts (14%) \u00b7 Nibbed Almonds (8%) \u00b7 Golden Syrup (Invert Sugar Syrup) \u00b7 Raising Agent: E450, E503, Sodium Bicarbonate \u00b7 Dried Skimmed Milk.",
+   "ingredients_text_en": "Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, not su nut Niacin, Thiamin) \u00b7 Salted Butter (24%) (Butter (Milk)\u00b7 Salt) \u00b7 Sugar \u00b7 Nibbed Pistachio Nuts (14%) \u00b7 Nibbed Almonds (8%) \u00b7 Golden Syrup (Invert Sugar Syrup) \u00b7 Raising Agent: E450, E503, Sodium Bicarbonate \u00b7 Dried Skimmed Milk.",
+   "lang": "en",
+   "product_name": "all butter cookies with pistachio nuts and almonds",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts"
+   ]
+  }
+ },
+ {
+  "_id": "00405249",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:nuts"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:mueslis",
+    "en:Nutty-granola"
+   ],
+   "code": "00405249",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Oat Flakes, Maltodextrin Fibre, Wheat Flakes, Palm Oil, Mixed Nuts (25%) (Hazelnuts, Cashew Nuts, Brazil Nuts, Almonds), Maple Syrup (2%), Pumpkin Seeds, Sunflower Seeds, Coconut, Linseed.",
+   "ingredients_text_en": "Oat Flakes, Maltodextrin Fibre, Wheat Flakes, Palm Oil, Mixed Nuts (25%) (Hazelnuts, Cashew Nuts, Brazil Nuts, Almonds), Maple Syrup (2%), Pumpkin Seeds, Sunflower Seeds, Coconut, Linseed.",
+   "lang": "en",
+   "product_name": "Nutty Granola",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00405799",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:white-breads"
+   ],
+   "code": "00405799",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour \u00b7 Water \u00b7 Chicory Fibre \u00b7 Yeast \u00b7 Palm Oil \u00b7 Salt \u00b7 Vinegar \u00b7 Rapeseed Oil \u00b7 Soya Flour \u00b7 Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Wheatflour \u00b7 Water \u00b7 Chicory Fibre \u00b7 Yeast \u00b7 Palm Oil \u00b7 Salt \u00b7 Vinegar \u00b7 Rapeseed Oil \u00b7 Soya Flour \u00b7 Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Thick White Super Soft Loaf",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0040600029759",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Lindt",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "0040600029759",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "p\u00e2te de cacao, beurre de cacao, cacao maigre en poudre, sucre",
+   "lang": "pt",
+   "product_name": "",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00409780",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:milk",
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "00409780",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), COATING (SUGAR, PALM AND PALM KERNEL OIL, COCOA POWDER [PROCESSED WITH ALKALI], DRIED BUTTERMILK POWDER, SOY LECITHIN, NATURAL FLAVORS), SUGAR, SEMISWEET CHOCOLATE CHIPS (SUGAR, CHOCOLATE LIQUOR, COCOA BUTTER, DEXTROSE [CORN], SOY LECITHIN, NATURAL FLAVOR), PALM OIL, COCONUT, EGG WHITES, NATURAL FLAVOR, LEAVENING (SODIUM BICARONATE, AMMONIUM BICARBONATE), SALT, MOLASSES.",
+   "ingredients_text_en": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), COATING (SUGAR, PALM AND PALM KERNEL OIL, COCOA POWDER [PROCESSED WITH ALKALI], DRIED BUTTERMILK POWDER, SOY LECITHIN, NATURAL FLAVORS), SUGAR, SEMISWEET CHOCOLATE CHIPS (SUGAR, CHOCOLATE LIQUOR, COCOA BUTTER, DEXTROSE [CORN], SOY LECITHIN, NATURAL FLAVOR), PALM OIL, COCONUT, EGG WHITES, NATURAL FLAVOR, LEAVENING (SODIUM BICARONATE, AMMONIUM BICARBONATE), SALT, MOLASSES.",
+   "lang": "en",
+   "product_name": "No pork sausage rolls",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts"
+   ]
+  }
+ },
+ {
+  "_id": "00410205",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "SO",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:rolled-flakes",
+    "en:rolled-oats",
+    "en:porridge"
+   ],
+   "code": "00410205",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Oats (100%).",
+   "ingredients_text_en": "Oats (100%).",
+   "lang": "en",
+   "product_name": "Scottish porridge oats",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00411424",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's, Sainsbury's taste the difference",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:bread-loaves",
+    "en:baguettes",
+    "en:pre-baked-breads"
+   ],
+   "code": "00411424",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat Flour, Water, Wheat Sourdough, Alcohol, Salt, Wheat Gluten, Yeast, Malted Wheat Flour, Malted Barley Flour, Barley Malt Extract, Antioxidant: Ascorbic Acid; Deactivated Yeast.",
+   "ingredients_text_en": "Wheat Flour, Water, Wheat Sourdough, Alcohol, Salt, Wheat Gluten, Yeast, Malted Wheat Flour, Malted Barley Flour, Barley Malt Extract, Antioxidant: Ascorbic Acid; Deactivated Yeast.",
+   "lang": "en",
+   "product_name": "2 Bake at Home White Baguettes",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00414234",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps"
+   ],
+   "code": "00414234",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Maize flour, vegetable oil (sunflower/rapeseed), corn germ, salt",
+   "ingredients_text_en": "Maize flour, vegetable oil (sunflower/rapeseed), corn germ, salt",
+   "lang": "en",
+   "product_name": "Lightly Salted Corn Tortillas Chips",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0041500007229",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:19:52.154000",
+  "raw": {
+   "allergens_tags": [
+    "en:mustard"
+   ],
+   "brands": "French's",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:mustards",
+    "en:mild-mustards",
+    "en:yellow-mustards",
+    "en:Groceries"
+   ],
+   "code": "0041500007229",
+   "countries_tags": [
+    "en:france",
+    "en:germany",
+    "en:ireland",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Water, spirit vinegar, MUSTARD seed (14%), salt, spices, flavourings.",
+   "ingredients_text_en": "Water, spirit vinegar, MUSTARD seed (14%), salt, spices, flavourings.",
+   "lang": "en",
+   "product_name": "French's Classic Yellow Mustard",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0041500888125",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:19:52.154000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Frank's RedHot",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:hot-sauces"
+   ],
+   "code": "0041500888125",
+   "countries_tags": [
+    "en:norway",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cayenne chili (35%), eddike, vand, salt, hvidl\u00f8gspulver",
+   "ingredients_text_en": "Fermented Red Cayenne Peppers (35%), Spirit Vinegar, Water, Salt, Garlic Powder.",
+   "lang": "nb",
+   "product_name": "Redhot Sause Original Frank\u00b4S",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00423069",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Marks & Spencers, Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "00423069",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Farine de _bl\u00e9_ contient _gluten_ (avec Farine de _bl\u00e9_, Carbonate de calcium, Fer, Niacine, Thiamine), Beurre (_lait_) (26%), Sucre, F\u00e9cule de ma\u00efs , Sel, Poudre \u00e0 lever: Bicarbonate de soude, E450, E503, Ar\u00f4me.",
+   "lang": "fr",
+   "product_name": "Biscuits Pur Beurre",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts"
+   ]
+  }
+ },
+ {
+  "_id": "00423946",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:white-breads",
+    "en:wheat-breads"
+   ],
+   "code": "00423946",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "_Wheat_ flour (_Wheat_ flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, _Wheat_ Fibre (_Gluten_), Salt, _Wheat_ Gluten, Yeast (Yeast, Vitamin D Yeast), Dried Fermented _Wheat_ flour (_Gluten_).",
+   "ingredients_text_en": "_Wheat_ flour (_Wheat_ flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, _Wheat_ Fibre (_Gluten_), Salt, _Wheat_ Gluten, Yeast (Yeast, Vitamin D Yeast), Dried Fermented _Wheat_ flour (_Gluten_).",
+   "lang": "en",
+   "product_name": "Ciabatta Rolls",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00433990",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:milk-chocolates"
+   ],
+   "code": "00433990",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Sugar, Cocoa Butter, Dried Whole _Milk_, Cocoa Mass-Ground _Hazelnuts_ (1%), Emulsifier (_Soya_ Lecithin), Vanilla Flavouring, Milk Chocolate contains Cocoa Solids 35% minimum, Milk Solids 21% minimum.",
+   "ingredients_text_en": "Sugar, Cocoa Butter, Dried Whole _Milk_, Cocoa Mass-Ground _Hazelnuts_ (1%), Emulsifier (_Soya_ Lecithin), Vanilla Flavouring, Milk Chocolate contains Cocoa Solids 35% minimum, Milk Solids 21% minimum.",
+   "lang": "en",
+   "product_name": "SWISS Chocolate Extra Fine Milk",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts"
+   ]
+  }
+ },
+ {
+  "_id": "00434010",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts",
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Doperwten",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates",
+    "en:extra-fine-dark-chocolates",
+    "en:swiss-chocolates"
+   ],
+   "code": "00434010",
+   "countries_tags": [
+    "en:netherlands",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cocoa Mass, Sugar, Cocoa Butter, Cocoa Powder, Natural Flavouring.",
+   "ingredients_text_en": "Cocoa Mass, Sugar, Cocoa Butter, Cocoa Powder, Natural Flavouring.",
+   "lang": "nl",
+   "product_name": "Doperwten",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00434102",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:nuts"
+   ],
+   "brands": "Marks & Spencers, Marks & Spencers, Swiss Chocolatier",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:chocolates-with-almonds"
+   ],
+   "code": "00434102",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Masse de cacao, sucre, beurre de cacao, cacao en poudre, miel, amandes, blanc d'oeuf en poudre, ar\u00f4me.",
+   "ingredients_text_en": "Cocoa Mass, Sugar, Cocoa Butter, Cocoa Powder, Honey, Almonds, Dried Egg White, Flavouring.",
+   "lang": "fr",
+   "product_name": "Swiss chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00434164",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "00434164",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Cocoa Mass nut Sugar Cocoa Butter Cocoa Powder Flavouring. Dark Chocolate contains Cocoa Solids 72% minimum.",
+   "lang": "en",
+   "product_name": "Extra fine dark chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0043647868039",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:15:23.879000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Tiptree",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:tomato-ketchup",
+    "en:Groceries"
+   ],
+   "code": "0043647868039",
+   "countries_tags": [
+    "en:france",
+    "en:germany",
+    "en:spain",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Tomatoes, Sugar, Wine Vinegar, Lemon Juice, Salt, Spices.",
+   "ingredients_text_en": "Tomatoes, Sugar, Wine Vinegar, Lemon Juice, Salt, Spices.",
+   "lang": "en",
+   "product_name": "TOMATO KETCHUP",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00440783",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:breadsticks"
+   ],
+   "code": "00440783",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat Flour, Olive Oil (7%), Yeast, Barley Malt Extract, Salt.",
+   "ingredients_text_en": "Wheat Flour, Olive Oil (7%), Yeast, Barley Malt Extract, Salt.",
+   "lang": "en",
+   "product_name": "Grissini Breadsticks",
+   "traces_tags": [
+    "en:milk",
+    "en:sesame-seeds",
+    "en:soybeans"
+   ]
+  }
+ },
+ {
+  "_id": "00442862",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "00442862",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Fortified wheat flour (_wheat_ flour, calcium carbonate, niacin, iron, thiamine), sugar, glucose-fructose syrup, palm oil, semolina (_wheat_), ginger powder 1%, sodium hydrogen carbonate, disodium diphosphate salt, lemon oil.",
+   "ingredients_text_en": "Fortified wheat flour (_wheat_ flour, calcium carbonate, niacin, iron, thiamine), sugar, glucose-fructose syrup, palm oil, semolina (_wheat_), ginger powder 1%, sodium hydrogen carbonate, disodium diphosphate salt, lemon oil.",
+   "lang": "en",
+   "product_name": "Ginger snaps",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0046000283265",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "General Mills Inc.",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:flatbreads",
+    "en:white-breads",
+    "en:wheat-breads",
+    "en:wheat-flatbreads"
+   ],
+   "code": "0046000283265",
+   "countries_tags": [
+    "en:greece",
+    "en:spain",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat flour, water, stabiliser (glycerol), sunflower oil, emulsifier (mono - and diglycerides of fatty acids), dextrose, raising agents (sodium bicarbonate, diphosphates), salt.",
+   "ingredients_text_en": "Wheat flour, water, stabiliser (glycerol), sunflower oil, emulsifier (mono - and diglycerides of fatty acids), dextrose, raising agents (sodium bicarbonate, diphosphates), salt.",
+   "lang": "en",
+   "product_name": "Tortillas de trigo",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00472012",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:meals",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:cereals-and-their-products",
+    "en:biscuits",
+    "en:cereal-semolinas",
+    "en:shortbread-cookies",
+    "en:wheat-semolinas",
+    "en:durum-wheat-semolinas",
+    "en:durum-wheat-semolinas-for-couscous",
+    "en:shortbread"
+   ],
+   "code": "00472012",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheat",
+   "ingredients_text_en": "Wheat",
+   "lang": "en",
+   "product_name": "All butter choc chip shortbread",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00473729",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:cocoa-and-its-products",
+    "en:biscuits",
+    "en:chocolates",
+    "en:chocolate-bars",
+    "en:milk-chocolates",
+    "en:milk-chocolate-bars"
+   ],
+   "code": "00473729",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Milk Chocolate (91%) (Sugar, Cocoa Butter, Whole Cows' Milk Powder, Cocoa Mass, Whey Powder (Cows' Milk), Emulsifier: Soya Lecithin; Flavouring), Butter Cookie (3%) (Sugar, Wheat Flour, Concentrated Butter (Cows' Milk), Lactose (Cows' Milk), Milk Proteins (Cows' Milk), Salt, Barley Malt Extract, Raising Agent: Sodium Bicarbonate), Cocoa Cookie (3%) (Wheat Flour, Sugar, Butter (from Cows' Milk), Cocoa Powder, Margarine: Vegetable Oils and Fats; Glucose Syrup, Colour: Vegetable Carbon; Salt, Raising Agent: Ammonium Bicarbonate), Vanilla Cookie (3%) (Wheat Flour, Sugar, Sunflower Oil, Skimmed Cows' Milk Powder, Glucose-Fructose Syrup, Raising Agent: Sodium Bicarbonate, Ammonium Bicarbonate; Salt, Bourbon Vanilla Bean Powder). Milk Chocolate contains: Cocoa Solids 30% minimum. Milk Solids 18% minimum.",
+   "ingredients_text_en": "Milk Chocolate (91%) (Sugar, Cocoa Butter, Whole Cows' Milk Powder, Cocoa Mass, Whey Powder (Cows' Milk), Emulsifier: Soya Lecithin; Flavouring), Butter Cookie (3%) (Sugar, Wheat Flour, Concentrated Butter (Cows' Milk), Lactose (Cows' Milk), Milk Proteins (Cows' Milk), Salt, Barley Malt Extract, Raising Agent: Sodium Bicarbonate), Cocoa Cookie (3%) (Wheat Flour, Sugar, Butter (from Cows' Milk), Cocoa Powder, Margarine: Vegetable Oils and Fats; Glucose Syrup, Colour: Vegetable Carbon; Salt, Raising Agent: Ammonium Bicarbonate), Vanilla Cookie (3%) (Wheat Flour, Sugar, Sunflower Oil, Skimmed Cows' Milk Powder, Glucose-Fructose Syrup, Raising Agent: Sodium Bicarbonate, Ammonium Bicarbonate; Salt, Bourbon Vanilla Bean Powder). Milk Chocolate contains: Cocoa Solids 30% minimum. Milk Solids 18% minimum.",
+   "lang": "en",
+   "product_name": "Triple cookie chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00496223",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:wholemeal-breads",
+    "en:wholemeal-sliced-breads"
+   ],
+   "code": "00496223",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholemeal Wheatflour, Water, Seeds and Grains (13%) (Toasted Brown Linseed, Toasted Sunflower Seeds, Millet Seeds, Sunflower Seeds, Poppy Seeds, Maize, Pumpkin Seeds, Toasted Buckwheat, Golden Linseed). Wheat Gluten. Yeast, Fermented Wheatflour. Salt. Malted Barley Flour. Wheatflour. Palm Oil. Soya Flour. Caramelised Sugar. Rapeseed Oil.  Rapeseed Lecithin Flour, Ascorbic Acid.",
+   "ingredients_text_en": "Wholemeal Wheatflour, Water, Seeds and Grains (13%) (Toasted Brown Linseed, Toasted Sunflower Seeds, Millet Seeds, Sunflower Seeds, Poppy Seeds, Maize, Pumpkin Seeds, Toasted Buckwheat, Golden Linseed). Wheat Gluten. Yeast, Fermented Wheatflour. Salt. Malted Barley Flour. Wheatflour. Palm Oil. Soya Flour. Caramelised Sugar. Rapeseed Oil.  Rapeseed Lecithin Flour, Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Wholemeal seeded farmhouse",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00515221",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Marks & Spencers",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:wholemeal-breads",
+    "en:wholemeal-sliced-breads"
+   ],
+   "code": "00515221",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholemeal Wheatflour (contains Gluten) - Water \u00b7 Malted Wheat (contains Gluten) - Dried Wheat Gluten \u00b7 Brown Sugar \u00b7 Yeast (Yeast, Vitamin D Yeast) Dried Fermented Wheatflour (contains Gluten) \u00b7 Salt \u00b7 Soya Flour \u00b7 Palm Oil - Fractionated Palm Oil - Wheatflour (contains Gluten) \u00b7 Rapeseed Oil\u00b7 Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) Caramelised Sugar Syrup \u00b7 Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Wholemeal Wheatflour (contains Gluten) - Water \u00b7 Malted Wheat (contains Gluten) - Dried Wheat Gluten \u00b7 Brown Sugar \u00b7 Yeast (Yeast, Vitamin D Yeast) Dried Fermented Wheatflour (contains Gluten) \u00b7 Salt \u00b7 Soya Flour \u00b7 Palm Oil - Fractionated Palm Oil - Wheatflour (contains Gluten) \u00b7 Rapeseed Oil\u00b7 Wheatflour contains Gluten (with Wheatflour, Calcium Carbonate, Iron, Niacin, Thiamin) Caramelised Sugar Syrup \u00b7 Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "en",
+   "product_name": "Medium Wholemeal Super Soft Loaf",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00524841",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Trader Joe's",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:cooking-helpers",
+    "en:cakes",
+    "en:pastry-helpers",
+    "en:baking-mixes",
+    "en:dessert-mixes",
+    "en:muffins",
+    "en:cake-mixes",
+    "en:muffins-mix"
+   ],
+   "code": "00524841",
+   "countries_tags": [
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "unbleached enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), sugar, dried pumpkin flakes, spices, salt, arabic gum, soybean oil, leavening (sodium bicarbonate, sodium acid pyrophosphate)",
+   "ingredients_text_en": "unbleached enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), sugar, dried pumpkin flakes, spices, salt, arabic gum, soybean oil, leavening (sodium bicarbonate, sodium acid pyrophosphate)",
+   "lang": "en",
+   "product_name": "Pumpkin Bread & Muffin Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0052600751233",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs"
+   ],
+   "brands": "Fluff",
+   "categories_tags": [
+    "en:breakfasts",
+    "en:snacks",
+    "en:spreads",
+    "en:sweet-snacks",
+    "en:sweet-spreads",
+    "en:confectioneries"
+   ],
+   "code": "0052600751233",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Corn Syrup, Sugar, Dried Egg White, Colour: Beetroot Red; Flavouring",
+   "ingredients_text_en": "Corn Syrup, Sugar, Dried Egg White, Colour: Beetroot Red; Flavouring",
+   "lang": "en",
+   "product_name": "Fluff Marshmallow",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00553179",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Sainsbury's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:rolled-flakes",
+    "en:porridge",
+    "en:rolled-oats"
+   ],
+   "code": "00553179",
+   "countries_tags": [
+    "en:france",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wholegrain Scottish Oat Flakes (100%)",
+   "ingredients_text_en": "Wholegrain Scottish Oat Flakes (100%)",
+   "lang": "en",
+   "product_name": "Scottish Porridge Oats",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00556293",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "M&S Bakery",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads"
+   ],
+   "code": "00556293",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Wheatflour (with Wheatflour, Calcium Carbonate Iron, Niacin, Thiamin), Water, Wheat Gluten, Salt, yeast, Inactive Dried Yeast, Wheat Bran (contains Gluten), Malted Wheatflour (contains Gluten), Roasted Wheatgerm (contains Gluten), Barley Malt Extract (contains Gluten), Starter Culture Yeast (Yeast Vitamin D Yeast), Flour Treatment Agent: Ascorbic Acid.",
+   "ingredients_text_en": "Wheatflour (with Wheatflour, Calcium Carbonate Iron, Niacin, Thiamin), Water, Wheat Gluten, Salt, yeast, Inactive Dried Yeast, Wheat Bran (contains Gluten), Malted Wheatflour (contains Gluten), Roasted Wheatgerm (contains Gluten), Barley Malt Extract (contains Gluten), Starter Culture Yeast (Yeast Vitamin D Yeast), Flour Treatment Agent: Ascorbic Acid.",
+   "lang": "el",
+   "product_name": "",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00557825",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "M&S Collection",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "code": "00557825",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "coco mass, cane sugar, coco butter, vanilla extract,",
+   "ingredients_text_en": "coco mass, cane sugar, coco butter, vanilla extract,",
+   "lang": "en",
+   "product_name": "dark chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0058449221333",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Nature's Path",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:cereals-with-fruits",
+    "en:mueslis",
+    "en:mueslis-with-fruits",
+    "en:breakfast-cereals-not-fortified-with-vitamins-and-chemical-elements"
+   ],
+   "code": "0058449221333",
+   "countries_tags": [
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Gluten-free whole grain rolled oats, cane sugar, sunflower oil and/or soy oil, yogurt chips (milk) (sugar, palm kernel oil, non-fat milk powder, lactic acid, emulsifier: soy lecithin, vanilla), rice starch, freeze-dried blueberries, freeze-dried berry blend (strawberries, raspberries), sea salt, flavouring, antioxidant: tocopherols.",
+   "ingredients_text_en": "Gluten-free whole grain rolled oats, cane sugar, sunflower oil and/or soy oil, yogurt chips (milk) (sugar, palm kernel oil, non-fat milk powder, lactic acid, emulsifier: soy lecithin, vanilla), rice starch, freeze-dried blueberries, freeze-dried berry blend (strawberries, raspberries), sea salt, flavouring, antioxidant: tocopherols.",
+   "lang": "en",
+   "product_name": "Nice And Bobbly Granola",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0058449771890",
+  "source": "open_food_facts",
+  "region": "uk_ie",
+  "acquired_at": "2026-12-17 15:45:39.005000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Nature's Path Organic",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:breakfast-cereals-rich-in-fibre"
+   ],
+   "code": "0058449771890",
+   "countries_tags": [
+    "en:france",
+    "en:spain",
+    "en:united-kingdom"
+   ],
+   "ingredients_text": "Corn meal*, corn flour*, raw cane sugar*, flaxseed* (5%), buckwheat flour, quinoa* (4%), amaranth* (2%), sea salt, tocopherols (Vitamin E).",
+   "ingredients_text_en": "Corn meal*, corn flour*, raw cane sugar*, flaxseed* (5%), buckwheat flour, quinoa* (4%), amaranth* (2%), sea salt, tocopherols (Vitamin E).",
+   "lang": "en",
+   "product_name": "Mesa Sunrise Gluten Free Cereal Flakes",
+   "traces_tags": [
+    "en:nuts",
+    "en:peanuts",
+    "en:soybeans"
+   ]
+  }
+ }
+]

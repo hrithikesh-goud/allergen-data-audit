@@ -1,0 +1,2796 @@
+[
+ {
+  "_id": "00001526",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Trader Joe's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads"
+   ],
+   "code": "00001526",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "bread flour (unbleached enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], malted barley flour), water, sourdough starter (bread flour [unbleached enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], malted barley flour], water), salt",
+   "ingredients_text_en": "bread flour (unbleached enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], malted barley flour), water, sourdough starter (bread flour [unbleached enriched flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], malted barley flour], water), salt",
+   "lang": "en",
+   "product_name": "San Francisco Style Sourdough Bread",
+   "traces_tags": [
+    "en:eggs",
+    "en:nuts",
+    "en:soybeans"
+   ]
+  }
+ },
+ {
+  "_id": "00001977",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Trader Joe's",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sourdough-breads"
+   ],
+   "code": "00001977",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "UNBLEACHED ENRICHED FLOUR WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID], WATER, SQURDOUGH STARTER, (UNBLEACHED ENRICHED FLOUR, WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN, MONONITRATE, RIBOFLAVIN, WATER), CRACKED WHEAT, SALT",
+   "ingredients_text_en": "UNBLEACHED ENRICHED FLOUR WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID], WATER, SQURDOUGH STARTER, (UNBLEACHED ENRICHED FLOUR, WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN, MONONITRATE, RIBOFLAVIN, WATER), CRACKED WHEAT, SALT",
+   "lang": "en",
+   "product_name": "Cracked Wheat Sourdough Bread",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0000790300007",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gelatin"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0000790300007",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Sugar, white grape juice from concentrate, corn syrup, modified corn starch, gelatin, citric acid, ascorbic acid (vitamin c), apple puree, natural & artificial flavors, sodium citrate, carnauba wax, artificial colors (fd&c yellow 6, red 40, blue 1, yellow 5).",
+   "ingredients_text_en": "Sugar, white grape juice from concentrate, corn syrup, modified corn starch, gelatin, citric acid, ascorbic acid (vitamin c), apple puree, natural & artificial flavors, sodium citrate, carnauba wax, artificial colors (fd&c yellow 6, red 40, blue 1, yellow 5).",
+   "lang": "en",
+   "product_name": "Candy crush, fruit snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0000790320111",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gelatin"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0000790320111",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Corn syrup, sugar, water, apple juice concentrate, modified food starch (corn), gelatin, dextrose, apple puree, citric acid, natural & artificial flavor, ascorbic acid (vitamin c), mineral oil, carnauba wax, artificial colors (fd&c red 40, yellow 5, yellow 6, blue 1).",
+   "ingredients_text_en": "Corn syrup, sugar, water, apple juice concentrate, modified food starch (corn), gelatin, dextrose, apple puree, citric acid, natural & artificial flavor, ascorbic acid (vitamin c), mineral oil, carnauba wax, artificial colors (fd&c red 40, yellow 5, yellow 6, blue 1).",
+   "lang": "en",
+   "product_name": "Fruit snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0000790320135",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gelatin"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0000790320135",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Corn syrup, sugar, water, apple juice concentrate, modified food starch (corn), gelatin, dextrose, apple puree, citric acid, natural & artificial flavor, ascorbic acid (vitamin c), mineral oil, carnauba wax, artificial colors (fd&c red 40, titanium dioxide).",
+   "ingredients_text_en": "Corn syrup, sugar, water, apple juice concentrate, modified food starch (corn), gelatin, dextrose, apple puree, citric acid, natural & artificial flavor, ascorbic acid (vitamin c), mineral oil, carnauba wax, artificial colors (fd&c red 40, titanium dioxide).",
+   "lang": "en",
+   "product_name": "Fruit snack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0002114002439",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Winn-Dixie",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0002114002439",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), canola and/or soybean and/or palm oil with tbhq for freshness, sugar, contains 2% or less of: salt, leaving (baking soda and/or calcium phosphate). high fructose corn syrup, soy lecithin, natural flavor, sodium sulfite.",
+   "ingredients_text_en": "Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), canola and/or soybean and/or palm oil with tbhq for freshness, sugar, contains 2% or less of: salt, leaving (baking soda and/or calcium phosphate). high fructose corn syrup, soy lecithin, natural flavor, sodium sulfite.",
+   "lang": "en",
+   "product_name": "Baked snack crackers, original",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0003003407923",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:cheeses"
+   ],
+   "code": "0003003407923",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "d"
+   ],
+   "ingredients_text": "Pasteurized milk, red and green jalapeno peppers, cheese cultures, salt, enzymes.",
+   "ingredients_text_en": "Pasteurized milk, red and green jalapeno peppers, cheese cultures, salt, enzymes.",
+   "lang": "en",
+   "product_name": "Snack cheese, pepper jack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0003003407924",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:cheeses"
+   ],
+   "code": "0003003407924",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "d"
+   ],
+   "ingredients_text": "Pasteurized milk, cheese culture, salt, enzymes, annatto (for color).",
+   "ingredients_text_en": "Pasteurized milk, cheese culture, salt, enzymes, annatto (for color).",
+   "lang": "en",
+   "product_name": "Colby jack snack cheese",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0003003491449",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts",
+    "en:peanuts",
+    "en:soybeans",
+    "en:sulphur-dioxide-and-sulphites"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0003003491449",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Yogurt raisins (yogurt coating [sugar, palm kernel oil, reduced mineral whey powder, whole milk solids, yogurt powder {cultured whey protein concentrate and cultured skim milk}, soy lecithin {emulsifier}, artificial color {titanium dioxide}, salt, lactic acid, natural flavor], flame raisins [raisins, sunflower oil], tapioca dextrin, tapioca syrup, confectioner's glaze [shellac]), flame raisins (raisins, sunflower oil), roasted virginia peanuts (peanuts, peanut oil), dried papaya chunks (papaya, sugar, sulphur dioxide [preservative], yellow 6), pineapple core (pineapple, sugar, citric acid, sulphur dioxide [preservative]), dried apricots (apricots, sulphur dioxide [preservative]), almonds (almonds, peanut oil).",
+   "ingredients_text_en": "Yogurt raisins (yogurt coating [sugar, palm kernel oil, reduced mineral whey powder, whole milk solids, yogurt powder {cultured whey protein concentrate and cultured skim milk}, soy lecithin {emulsifier}, artificial color {titanium dioxide}, salt, lactic acid, natural flavor], flame raisins [raisins, sunflower oil], tapioca dextrin, tapioca syrup, confectioner's glaze [shellac]), flame raisins (raisins, sunflower oil), roasted virginia peanuts (peanuts, peanut oil), dried papaya chunks (papaya, sugar, sulphur dioxide [preservative], yellow 6), pineapple core (pineapple, sugar, citric acid, sulphur dioxide [preservative]), dried apricots (apricots, sulphur dioxide [preservative]), almonds (almonds, peanut oil).",
+   "lang": "en",
+   "product_name": "Dried yogurt fruit & snack mix, fruit & snack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "00038317",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "M&S Collection",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:desserts",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts",
+    "en:greek-style-yogurts"
+   ],
+   "code": "00038317",
+   "countries_tags": [
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "Greek yoghurt",
+   "ingredients_text_en": "Greek yoghurt",
+   "lang": "en",
+   "product_name": "Authentic Greek Yogurt Natural",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0004656701449",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0004656701449",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate {vitamin b1}, riboflavin {vitamin b2}, folic acid), vegetable oil (contains one or more of the following: palm, canola, soybean with tbhq for freshness), sugar, salt, contains two percent or less of: high fructose corn syrup, leavening (baking soda, calcium phosphate), soy lecithin (emulsifier), sodium sulfite, natural flavor.",
+   "ingredients_text_en": "Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate {vitamin b1}, riboflavin {vitamin b2}, folic acid), vegetable oil (contains one or more of the following: palm, canola, soybean with tbhq for freshness), sugar, salt, contains two percent or less of: high fructose corn syrup, leavening (baking soda, calcium phosphate), soy lecithin (emulsifier), sodium sulfite, natural flavor.",
+   "lang": "en",
+   "product_name": "Snack crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0004656701450",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0004656701450",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate {vitamin b1}, riboflavin {vitamin b2}, folic acid), whole wheat flour, vegetable oil (contains one or more of the following: palm, canola, soybean with tbhq for freshness), sugar, salt, contains two percent or less of: leavening (baking soda, calcium phosphate), high fructose corn syrup, soy lecithin (emulsifier), sodium sulfite.",
+   "ingredients_text_en": "Enriched flour (wheat flour, niacin, reduced iron, thiamin mononitrate {vitamin b1}, riboflavin {vitamin b2}, folic acid), whole wheat flour, vegetable oil (contains one or more of the following: palm, canola, soybean with tbhq for freshness), sugar, salt, contains two percent or less of: leavening (baking soda, calcium phosphate), high fructose corn syrup, soy lecithin (emulsifier), sodium sulfite.",
+   "lang": "en",
+   "product_name": "Snack crackers, wheat",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007078400379",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Tops",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:cakes"
+   ],
+   "code": "0007078400379",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), high fructose corn syrup, water, palm oil and fractionated palm oil, sugar, contains less than 2 % of each of the following: vegetable shortening (palm oil, mono - and diglycerides, polysorbate 60), cocoa processed with alkali, food starch-modified, salt, corn starch, vegetable shortening (interesterfied soybean oil, hydrogenated cottonseed oil), preservatives (sodium propionate, potassium sorbate, sodium benzoate), corn syrup, soybean oil, dextrose, wheat flour, malted barley flour, titanium dioxide color, glucono delta lactone, sodium stearoyl lactylate, chocolate liquor, xanthan gum, artificial flavors, calcium carbonate, sodium alginate, corn syrup solids, citric acid, agar, yellow 5, yellow 6, propylene glycol, maltodextrin, wheat starch, soy lecithin, mono - and diglycerides, sorbitan monostearate, baking soda.",
+   "ingredients_text_en": "Enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), high fructose corn syrup, water, palm oil and fractionated palm oil, sugar, contains less than 2 % of each of the following: vegetable shortening (palm oil, mono - and diglycerides, polysorbate 60), cocoa processed with alkali, food starch-modified, salt, corn starch, vegetable shortening (interesterfied soybean oil, hydrogenated cottonseed oil), preservatives (sodium propionate, potassium sorbate, sodium benzoate), corn syrup, soybean oil, dextrose, wheat flour, malted barley flour, titanium dioxide color, glucono delta lactone, sodium stearoyl lactylate, chocolate liquor, xanthan gum, artificial flavors, calcium carbonate, sodium alginate, corn syrup solids, citric acid, agar, yellow 5, yellow 6, propylene glycol, maltodextrin, wheat starch, soy lecithin, mono - and diglycerides, sorbitan monostearate, baking soda.",
+   "lang": "en",
+   "product_name": "Mini snack pies, chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007078447424",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gelatin"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0007078447424",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Apple juice from concentrate, corn syrup, sugar, gelatin, modified cornstarch, citric acid, natural flavors, ascorbic acid (vitamin c), sodium citrate, carnauba wax, fruit and vegetable juice (color), spirulina extract (color), paprika oleoresin (color), turmeric oleoresin (color).",
+   "ingredients_text_en": "Apple juice from concentrate, corn syrup, sugar, gelatin, modified cornstarch, citric acid, natural flavors, ascorbic acid (vitamin c), sodium citrate, carnauba wax, fruit and vegetable juice (color), spirulina extract (color), paprika oleoresin (color), turmeric oleoresin (color).",
+   "lang": "en",
+   "product_name": "Dinosaurs fruit flavored snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007078450934",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0007078450934",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched wheat flour (wheat flour, niacinamide, reduced iron, thiamin mononitrate, riboflavin, folic acid), whole wheat, degermed yellow cornmeal, vegetable oil (contains one or more of the following oils: canola, sunflower), sugar, contains 2% or less of: salt, rye flour, maltodextrin, natural flavor (contains milk), yeast, hydrolyzed corn protein, molasses, sodium bicarbonate, garlic, onion powder, corn flour, caramel color, malt syrup, calcium carbonate, spices, dextrose, yeast extract, trisodium phosphate, disodium inosinate and disodium guanylate, sodium ascorbate, citric acid, bht (a preservative), reduced iron, caraway seed, fumaric acid, sodium diacetate, vitamin a palmitate, zinc oxide, niacinamide, vitamin d, folic acid, pyridoxine hydrochloride (vitamin b6), riboflavin (vitamin b2), thiamin mononitrate (vitamin b1), vitamin b12.",
+   "ingredients_text_en": "Enriched wheat flour (wheat flour, niacinamide, reduced iron, thiamin mononitrate, riboflavin, folic acid), whole wheat, degermed yellow cornmeal, vegetable oil (contains one or more of the following oils: canola, sunflower), sugar, contains 2% or less of: salt, rye flour, maltodextrin, natural flavor (contains milk), yeast, hydrolyzed corn protein, molasses, sodium bicarbonate, garlic, onion powder, corn flour, caramel color, malt syrup, calcium carbonate, spices, dextrose, yeast extract, trisodium phosphate, disodium inosinate and disodium guanylate, sodium ascorbate, citric acid, bht (a preservative), reduced iron, caraway seed, fumaric acid, sodium diacetate, vitamin a palmitate, zinc oxide, niacinamide, vitamin d, folic acid, pyridoxine hydrochloride (vitamin b6), riboflavin (vitamin b2), thiamin mononitrate (vitamin b1), vitamin b12.",
+   "lang": "en",
+   "product_name": "Snack mix, traditional",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007078450940",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0007078450940",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched wheat flour (wheat flour, niacinamide, reduced iron, thiamin mononitrate, riboflavin, folic acid), degermed yellow cornmeal, whole grain wheat, canola oil, sugar, maltodextrin, contains 2% or less of: salt, rye flour, corn syrup solids, garlic powder, yeast, baking soda, molasses, malt syrup, spices, natural flavor (contains soy), whey, onion powder, calcium carbonate, parmesan cheese (cultured milk, salt, enzyme), romano cheese made from cow's milk (cultured milk, salt, enzyme),trisodium phosphate, caramel color, sodium ascorbate (vitamin c), bht (a preservative), reduced iron, fumaric acid, vitamin a palmitate, zinc oxide, niacinamide, vitamin d, folic acid, pyridoxine hydrochloride (vitamin b6), riboflavin (vitamin b2), thiamin mononitrate (vitamin b1), vitamin b12.",
+   "ingredients_text_en": "Enriched wheat flour (wheat flour, niacinamide, reduced iron, thiamin mononitrate, riboflavin, folic acid), degermed yellow cornmeal, whole grain wheat, canola oil, sugar, maltodextrin, contains 2% or less of: salt, rye flour, corn syrup solids, garlic powder, yeast, baking soda, molasses, malt syrup, spices, natural flavor (contains soy), whey, onion powder, calcium carbonate, parmesan cheese (cultured milk, salt, enzyme), romano cheese made from cow's milk (cultured milk, salt, enzyme),trisodium phosphate, caramel color, sodium ascorbate (vitamin c), bht (a preservative), reduced iron, fumaric acid, vitamin a palmitate, zinc oxide, niacinamide, vitamin d, folic acid, pyridoxine hydrochloride (vitamin b6), riboflavin (vitamin b2), thiamin mononitrate (vitamin b1), vitamin b12.",
+   "lang": "en",
+   "product_name": "Bold snack mix, salty",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007203678698",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0007203678698",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Organic wheat flour, organic high oleic safflower oil and/or organic high oleic sunflower oil and/or organic palm oil, organic sugar, contains less than 2% of each of the following: organic cane syrup, ammonium bicarbonate, monocalcium phosphate, sea salt, baking soda, salt, organic soy lecithin, tocopherols preservative, natural flavor, acacia (gum arabic), papain, enzymes.",
+   "ingredients_text_en": "Organic wheat flour, organic high oleic safflower oil and/or organic high oleic sunflower oil and/or organic palm oil, organic sugar, contains less than 2% of each of the following: organic cane syrup, ammonium bicarbonate, monocalcium phosphate, sea salt, baking soda, salt, organic soy lecithin, tocopherols preservative, natural flavor, acacia (gum arabic), papain, enzymes.",
+   "lang": "en",
+   "product_name": "Baked snack crackers with a buttery taste",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007417527753",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruit-based-foods-and-beverages",
+    "en:fruits-and-vegetables-based-foods",
+    "en:canned-foods",
+    "en:fruit-based-foods",
+    "en:canned-plant-based-foods",
+    "en:canned-fruits"
+   ],
+   "code": "0007417527753",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Diced peaches, water, diced pears, sugar, pineapple sectors, natural flavors, ascorbic acid (vitamin c) to protect color, citric acid.",
+   "ingredients_text_en": "Diced peaches, water, diced pears, sugar, pineapple sectors, natural flavors, ascorbic acid (vitamin c) to protect color, citric acid.",
+   "lang": "en",
+   "product_name": "Snack bowls, mixed fruit",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0007789044766",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0007789044766",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Unbleached wheat flour, water, canola oil, cane sugar, salt, yeast, baking soda.",
+   "ingredients_text_en": "Unbleached wheat flour, water, canola oil, cane sugar, salt, yeast, baking soda.",
+   "lang": "en",
+   "product_name": "Soup & snack oyster crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0008346800087",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0008346800087",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Chocolate flavored coating (polydextrose, palm kernel oil, sugar, whey protein concentrate, cocoa powder, nonfat dry milk solids, whole milk solids, soy lecithin [an emulsifier], salt, natural flavor), pretzels (enriched wheat flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], vegetable oil [may contain one or more of the following: corn, canola, soybean], salt, malt, corn syrup, sodium bicarbonate, yeast), gum arabic, confectioner's glaze.",
+   "ingredients_text_en": "Chocolate flavored coating (polydextrose, palm kernel oil, sugar, whey protein concentrate, cocoa powder, nonfat dry milk solids, whole milk solids, soy lecithin [an emulsifier], salt, natural flavor), pretzels (enriched wheat flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], vegetable oil [may contain one or more of the following: corn, canola, soybean], salt, malt, corn syrup, sodium bicarbonate, yeast), gum arabic, confectioner's glaze.",
+   "lang": "en",
+   "product_name": "Snack bites",
+   "traces_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ]
+  }
+ },
+ {
+  "_id": "0008346800094",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0008346800094",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Chocolate flavored coating (polydextrose, palm kernel oil, sugar, whey protein concentrate, cocoa powder, nonfat dry milk solids, whole milk solids, soy lecithin [an emulsifier], salt, natural flavor), pretzels (enriched wheat flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], vegetable oil [may contain one or more of the following: corn, canola, soybean], salt, malt, corn syrup, sodium bicarbonate, yeast), gum arabic, confectioner's glaze.",
+   "ingredients_text_en": "Chocolate flavored coating (polydextrose, palm kernel oil, sugar, whey protein concentrate, cocoa powder, nonfat dry milk solids, whole milk solids, soy lecithin [an emulsifier], salt, natural flavor), pretzels (enriched wheat flour [wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid], vegetable oil [may contain one or more of the following: corn, canola, soybean], salt, malt, corn syrup, sodium bicarbonate, yeast), gum arabic, confectioner's glaze.",
+   "lang": "en",
+   "product_name": "100 calorie snacks snack bites",
+   "traces_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ]
+  }
+ },
+ {
+  "_id": "0009300003384",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Mt. Olive",
+   "categories_tags": [
+    "en:Salted snacks"
+   ],
+   "code": "0009300003384",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Cucumbers, high fructose corn syrup, vinegar, salt, calcium chloride, alum, 0.1% sodium benzoate (preservative), natural flavors, polysorbate 80, and yellow 5.",
+   "ingredients_text_en": "Cucumbers, high fructose corn syrup, vinegar, salt, calcium chloride, alum, 0.1% sodium benzoate (preservative), natural flavors, polysorbate 80, and yellow 5.",
+   "lang": "en",
+   "product_name": "Sweet Petite",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0009800800056",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Nutella",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:spreads",
+    "en:nuts-and-their-products",
+    "en:plant-based-spreads",
+    "en:sweet-spreads",
+    "en:oilseed-purees",
+    "fr:pates-a-tartiner",
+    "en:hazelnut-spreads",
+    "en:nut-butters",
+    "en:chocolate-spreads",
+    "en:cocoa-and-hazelnuts-spreads",
+    "en:hazelnut-butters"
+   ],
+   "code": "0009800800056",
+   "countries_tags": [
+    "en:canada",
+    "en:morocco",
+    "en:saudi-arabia",
+    "en:united-states"
+   ],
+   "ingredients_text": "NUTELLA: SUGAR, PALM OIL, HAZELNUTS, COCOA, SKIM MILK, WHEY (MILK), LECITHIN AS EMULSIFIER (SOY), VANILLIN: AN ARTIFICIAL FLAVOR. BREADSTICKS: WHEAT FLOUR, PALM OIL, SALT, BAKER'S YEAST, MALT EXTRACT.",
+   "ingredients_text_en": "NUTELLA: SUGAR, PALM OIL, HAZELNUTS, COCOA, SKIM MILK, WHEY (MILK), LECITHIN AS EMULSIFIER (SOY), VANILLIN: AN ARTIFICIAL FLAVOR. BREADSTICKS: WHEAT FLOUR, PALM OIL, SALT, BAKER'S YEAST, MALT EXTRACT.",
+   "lang": "en",
+   "product_name": "nutella & GO! with Breadsticks",
+   "traces_tags": [
+    "en:75235356"
+   ]
+  }
+ },
+ {
+  "_id": "0009800895007",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Nutella",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:fats",
+    "en:spreads",
+    "en:sweet-spreads",
+    "en:vegetable-fats",
+    "fr:pates-a-tartiner",
+    "en:hazelnut-spreads",
+    "en:chocolate-spreads",
+    "en:cocoa-and-hazelnuts-spreads"
+   ],
+   "code": "0009800895007",
+   "countries_tags": [
+    "en:germany",
+    "en:united-states"
+   ],
+   "ingredients_text": "sugar, palm oil, hazelnuts, skim milk, cocoa, lecithin as emulsifier (soy), vanillin: an artificial flavor,",
+   "ingredients_text_en": "sugar, palm oil, hazelnuts, skim milk, cocoa, lecithin as emulsifier (soy), vanillin: an artificial flavor,",
+   "lang": "en",
+   "product_name": "Nutella",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0009800895250",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Nutella",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:fats",
+    "en:spreads",
+    "en:sweet-spreads",
+    "en:vegetable-fats",
+    "fr:pates-a-tartiner",
+    "en:hazelnut-spreads",
+    "en:chocolate-spreads",
+    "en:cocoa-and-hazelnuts-spreads"
+   ],
+   "code": "0009800895250",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "sugar, palm oil, hazelnuts, cocoa, skim milk, whey (milk), lecithin as emulsifier (soy), vanillin: an artificial flavor,",
+   "ingredients_text_en": "sugar, palm oil, hazelnuts, cocoa, skim milk, whey (milk), lecithin as emulsifier (soy), vanillin: an artificial flavor,",
+   "lang": "en",
+   "product_name": "Hazelnut Spread With Cocoa",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0010994000016",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0010994000016",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Cornmeal, canola and/or sunflower oil, whey, cheddar cheese (milk, cultures, salt, calcium chloride, enzymes, may contain annatto color), contains 2% or less of salt, monosodium glutamate, corn maltodextrin, buttermilk powder, disodium phosphate, natural flavor, annatto extract, citric acid, lactic acid, yellow 6 (color), calcium lactate, yellow 5 (color), disodium inosinate, disodium guanylate.",
+   "ingredients_text_en": "Cornmeal, canola and/or sunflower oil, whey, cheddar cheese (milk, cultures, salt, calcium chloride, enzymes, may contain annatto color), contains 2% or less of salt, monosodium glutamate, corn maltodextrin, buttermilk powder, disodium phosphate, natural flavor, annatto extract, citric acid, lactic acid, yellow 6 (color), calcium lactate, yellow 5 (color), disodium inosinate, disodium guanylate.",
+   "lang": "en",
+   "product_name": "Corn snack puffs",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110011367",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:Null"
+   ],
+   "code": "0011110011367",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL [WITH TBHQ {PRESERVATIVE}]), SUGAR. CONTAINS 2% OR LESS SALT, LEAVENING (BAKING SODA, CALCIUM PHOSPHATE), HIGH FRUCTOSE CORN SYRUP, SOY LECITHIN, NATURAL FLAVOR, SODIUM SULFITE.",
+   "ingredients_text_en": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL [WITH TBHQ {PRESERVATIVE}]), SUGAR. CONTAINS 2% OR LESS SALT, LEAVENING (BAKING SODA, CALCIUM PHOSPHATE), HIGH FRUCTOSE CORN SYRUP, SOY LECITHIN, NATURAL FLAVOR, SODIUM SULFITE.",
+   "lang": "en",
+   "product_name": "The Original Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110019769",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "The Kroger Co.",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0011110019769",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Enriched flour (wheat flour, barley malt, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, soybean oil (with tbhq [antioxidant]), sugar, barley malt syrup, salt, corn syrup, vinegar, monocalcium phosphate, baking soda, ammonium bicarbonate, sodium sulfite, whey, enzymes.",
+   "ingredients_text_en": "Enriched flour (wheat flour, barley malt, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), water, soybean oil (with tbhq [antioxidant]), sugar, barley malt syrup, salt, corn syrup, vinegar, monocalcium phosphate, baking soda, ammonium bicarbonate, sodium sulfite, whey, enzymes.",
+   "lang": "en",
+   "product_name": "Snack crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110040176",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:mustard"
+   ],
+   "brands": "Private Selection",
+   "code": "0011110040176",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "turkey, sea salt, contains 2% or less of: imported cane sugar, mustard, spices, dextrose, lactic acid starter culture, cherry powder, cultured celery powder, celery powder, garlic powder, beef collagen casing",
+   "ingredients_text_en": "turkey, sea salt, contains 2% or less of: imported cane sugar, mustard, spices, dextrose, lactic acid starter culture, cherry powder, cultured celery powder, celery powder, garlic powder, beef collagen casing",
+   "lang": "en",
+   "product_name": "Natural Turkey Snack Bites",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110790224",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "The Kroger Co.",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011110790224",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ORGANIC DRIED SEAWEED, ORGANIC EXPELLER PRESSED CANOLA OIL, SEA SALT.",
+   "ingredients_text_en": "ORGANIC DRIED SEAWEED, ORGANIC EXPELLER PRESSED CANOLA OIL, SEA SALT.",
+   "lang": "en",
+   "product_name": "Roasted Seaweed Snack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110806352",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruit-based-foods-and-beverages",
+    "en:fruits-and-vegetables-based-foods",
+    "en:canned-foods",
+    "en:fruit-based-foods",
+    "en:canned-plant-based-foods",
+    "en:canned-fruits"
+   ],
+   "code": "0011110806352",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Papaya (red and yellow), water, pineapple, pineapple juice from concentrate, sugar, passion fruit juice, ascorbic acid (vitamin c) to protect color, natural flavor, citric acid.",
+   "ingredients_text_en": "Papaya (red and yellow), water, pineapple, pineapple juice from concentrate, sugar, passion fruit juice, ascorbic acid (vitamin c) to protect color, natural flavor, citric acid.",
+   "lang": "en",
+   "product_name": "Tropical fruit snack bowls",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110808660",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0011110808660",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Organic wheat flour (wheat flour, niacin, iron, riboflavin, thiamine, folic acid), organic sunflower oil, organic cane sugar, organic cane syrup, malt extract, sea salt, leavening (sodium bicarbonate, monocalcium phosphate, ammonium bicarbonate), natural flavor, enzymes.",
+   "ingredients_text_en": "Organic wheat flour (wheat flour, niacin, iron, riboflavin, thiamine, folic acid), organic sunflower oil, organic cane sugar, organic cane syrup, malt extract, sea salt, leavening (sodium bicarbonate, monocalcium phosphate, ammonium bicarbonate), natural flavor, enzymes.",
+   "lang": "en",
+   "product_name": "Organic snack crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110814197",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:beef",
+    "en:gluten",
+    "en:milk",
+    "en:pork",
+    "en:soybeans"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:meals",
+    "en:pizzas-pies-and-quiches",
+    "en:pizzas"
+   ],
+   "code": "0011110814197",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Water, enriched wheat flour (wheat flour, ferrous sulfate, niacin, thiamine mononitrate, riboflavin, folic acid), tomato paste, pepperoni (pork, beef, salt, water, dextrose, spices, lactic acid starter culture, oleoresin of paprika, dehydrated garlic, flavoring, sodium nitrite, bha, bht, citric acid), topping blend (imitation mozzarella cheese [water, palm oil, casein {milk protein}, modified food starch, food starch, contains 2% or less of: natural flavor, salt, sodium aluminum phosphate, sodium phosphate, lactic acid, sorbic acid {as a preservative}, artificial color], mozzarella cheese [milk, cheese cultures, salt, enzymes]), soybean oil, less than 2% of modified food starch, salt, dehydrated minced onions, sodium bicarbonate, leavening (sodium acid pyrophosphate, corn starch, monocalcium phosphate, calcium sulfate), sugar, spices, granulated onions, soy lecithin, methylcellulose.",
+   "ingredients_text_en": "Water, enriched wheat flour (wheat flour, ferrous sulfate, niacin, thiamine mononitrate, riboflavin, folic acid), tomato paste, pepperoni (pork, beef, salt, water, dextrose, spices, lactic acid starter culture, oleoresin of paprika, dehydrated garlic, flavoring, sodium nitrite, bha, bht, citric acid), topping blend (imitation mozzarella cheese [water, palm oil, casein {milk protein}, modified food starch, food starch, contains 2% or less of: natural flavor, salt, sodium aluminum phosphate, sodium phosphate, lactic acid, sorbic acid {as a preservative}, artificial color], mozzarella cheese [milk, cheese cultures, salt, enzymes]), soybean oil, less than 2% of modified food starch, salt, dehydrated minced onions, sodium bicarbonate, leavening (sodium acid pyrophosphate, corn starch, monocalcium phosphate, calcium sulfate), sugar, spices, granulated onions, soy lecithin, methylcellulose.",
+   "lang": "en",
+   "product_name": "Pizza snack pepperoni rolls count",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110826084",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011110826084",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Water, nonfat milk, sugar, modified corn starch, cocoa (processed with alkali), partially hydrogenated palm oil, contains 2% or less of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavor.",
+   "ingredients_text_en": "Water, nonfat milk, sugar, modified corn starch, cocoa (processed with alkali), partially hydrogenated palm oil, contains 2% or less of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavor.",
+   "lang": "en",
+   "product_name": "Pudding snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110826176",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011110826176",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Water, nonfat milk, sugar, modified corn starch, partially hydrogenated palm oil, cocoa (processed with alkali), contains 2% or less of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavor, color added.",
+   "ingredients_text_en": "Water, nonfat milk, sugar, modified corn starch, partially hydrogenated palm oil, cocoa (processed with alkali), contains 2% or less of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavor, color added.",
+   "lang": "en",
+   "product_name": "Pudding snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110826350",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011110826350",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "NONFAT MILK, WATER, SUGAR, PARTIALLY HYDROGENATED PALM OIL, MODIFIED CORN STARCH, TAPIOCA, CONTAINS 2% OR LESS OF: SALT, CALCIUM CARBONATE, SODIUM STEAROYL LACTYLATE, ARTIFICIAL FLAVOR, COLOR ADDED (INCLUDING YELLOW 5 LAKE AND YELLOW 6 LAKE)",
+   "ingredients_text_en": "NONFAT MILK, WATER, SUGAR, PARTIALLY HYDROGENATED PALM OIL, MODIFIED CORN STARCH, TAPIOCA, CONTAINS 2% OR LESS OF: SALT, CALCIUM CARBONATE, SODIUM STEAROYL LACTYLATE, ARTIFICIAL FLAVOR, COLOR ADDED (INCLUDING YELLOW 5 LAKE AND YELLOW 6 LAKE)",
+   "lang": "en",
+   "product_name": "Topioca Pudding Snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110834607",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "simple truth organic",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:biscuits-and-crackers",
+    "en:crackers-appetizers"
+   ],
+   "code": "0011110834607",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "organic enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), organic palm oil, organic sugar, salt, water, organic cane syrup, organic malted barley extract, ammonium bicarbonate, monocalcium phosphate, sodium bicarbonate, enzymes,",
+   "ingredients_text_en": "organic enriched flour (wheat flour, niacin, reduced iron, thiamine mononitrate, riboflavin, folic acid), organic palm oil, organic sugar, salt, water, organic cane syrup, organic malted barley extract, ammonium bicarbonate, monocalcium phosphate, sodium bicarbonate, enzymes,",
+   "lang": "en",
+   "product_name": "SNACK CRACKERS",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110835970",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:sesame-seeds"
+   ],
+   "brands": "Kroger, The Kroger Co.",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011110835970",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "SEAWEED, EXPELLER PRESSED CANOLA OIL, SESAME OIL, SEA SALT.",
+   "ingredients_text_en": "SEAWEED, EXPELLER PRESSED CANOLA OIL, SESAME OIL, SEA SALT.",
+   "lang": "en",
+   "product_name": "Roasted Seaweed Snack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110837561",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruit-based-foods-and-beverages",
+    "en:fruits-and-vegetables-based-foods",
+    "en:canned-foods",
+    "en:fruit-based-foods",
+    "en:canned-plant-based-foods",
+    "en:canned-fruits"
+   ],
+   "code": "0011110837561",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "MANGOES, WATER, SUGAR, CITRIC ACID, ASCORBIC ACID (VITAMIN C) TO PROTECT COLOR, NATURAL FLAVORING, CALCIUM CHLORIDE",
+   "ingredients_text_en": "MANGOES, WATER, SUGAR, CITRIC ACID, ASCORBIC ACID (VITAMIN C) TO PROTECT COLOR, NATURAL FLAVORING, CALCIUM CHLORIDE",
+   "lang": "en",
+   "product_name": "Mangoes In Light Syrup",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110846327",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011110846327",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACINAMIDE, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), WHOLE WHEAT, DEGERMED YELLOW CORN MEAL, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING OILS: CANOLA, SUNFLOWER), SUGAR, CONTAINS 2% OR LESS OF: SALT, RYE FLOUR, MALTODEXTRIN, NATURAL FLAVOR (CONTAINS MILK), YEAST, HYDROLYZED CORN PROTEIN, MOLASSES, SODIUM BICARBONATE, GARLIC, ONION POWDER, CORN FLOUR, CARAMEL COLOR, MALT SYRUP, CALCIUM CARBONATE, SPICES, DEXTROSE, YEAST EXTRACT, TRISODIUM PHOSPHATE, DISODIUM INOSINATE AND DISODIUM GUANYLATE, SODIUM ASCORBATE, CITRIC ACID, BHT (A PRESERVATIVE), REDUCED IRON, CARAWAY SEED, FUMARIC ACID, SODIUM DIACETATE, VITAMIN A PALMITATE, ZINC OXIDE, NIACINAMIDE, VITAMIN D, FOLIC ACID, PYRIDOXINE HYDROCHLORIDE, RIBOFLAVIN, THIAMINE MONONITRATE, VITAMIN B12.",
+   "ingredients_text_en": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACINAMIDE, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), WHOLE WHEAT, DEGERMED YELLOW CORN MEAL, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING OILS: CANOLA, SUNFLOWER), SUGAR, CONTAINS 2% OR LESS OF: SALT, RYE FLOUR, MALTODEXTRIN, NATURAL FLAVOR (CONTAINS MILK), YEAST, HYDROLYZED CORN PROTEIN, MOLASSES, SODIUM BICARBONATE, GARLIC, ONION POWDER, CORN FLOUR, CARAMEL COLOR, MALT SYRUP, CALCIUM CARBONATE, SPICES, DEXTROSE, YEAST EXTRACT, TRISODIUM PHOSPHATE, DISODIUM INOSINATE AND DISODIUM GUANYLATE, SODIUM ASCORBATE, CITRIC ACID, BHT (A PRESERVATIVE), REDUCED IRON, CARAWAY SEED, FUMARIC ACID, SODIUM DIACETATE, VITAMIN A PALMITATE, ZINC OXIDE, NIACINAMIDE, VITAMIN D, FOLIC ACID, PYRIDOXINE HYDROCHLORIDE, RIBOFLAVIN, THIAMINE MONONITRATE, VITAMIN B12.",
+   "lang": "en",
+   "product_name": "Traditional Snack Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110853714",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011110853714",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACINAMIDE, IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), DEGERMED YELLOW CORN MEAL, WHOLE WHEAT, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING OILS: CANOLA, SUNFLOWER, SOYBEAN), SUGAR, WHEY, CONTAINS 2% OR LESS OF: BUTTERMILK, CORN SYRUP SOLIDS, SALT, CHEDDAR CHEESE (CULTURED MILK, CALCIUM CHLORIDE, SALT, ENZYMES), YEAST, SOUR CREAM POWDER (CREAM, NONFAT DRY MILK, CULTURES), NATURAL FLAVOR, MALTODEXTRIN, MOLASSES, SODIUM BICARBONATE, ONION POWDER, MALT SYRUP, CALCIUM CARBONATE, AMMONIUM BICARBONATE, COLOR (YELLOW LAKES 5 & 6 AND ANNATTO EXTRACT), MONOCALCIUM PHOSPHATE, TRISODIUM PHOSPHATE, SPICES, SODIUM ASCORBATE, ENZYMES, BHT (A PRESERVATIVE), IRON, VITAMIN A PALMITATE, ZINC OXIDE, NIACINAMIDE, VITAMIN D, FOLIC ACID, PYRIDOXINE HYDROCHLORIDE, RIBOFLAVIN, THIAMINE MONONITRATE, VITAMIN B12.",
+   "ingredients_text_en": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACINAMIDE, IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), DEGERMED YELLOW CORN MEAL, WHOLE WHEAT, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING OILS: CANOLA, SUNFLOWER, SOYBEAN), SUGAR, WHEY, CONTAINS 2% OR LESS OF: BUTTERMILK, CORN SYRUP SOLIDS, SALT, CHEDDAR CHEESE (CULTURED MILK, CALCIUM CHLORIDE, SALT, ENZYMES), YEAST, SOUR CREAM POWDER (CREAM, NONFAT DRY MILK, CULTURES), NATURAL FLAVOR, MALTODEXTRIN, MOLASSES, SODIUM BICARBONATE, ONION POWDER, MALT SYRUP, CALCIUM CARBONATE, AMMONIUM BICARBONATE, COLOR (YELLOW LAKES 5 & 6 AND ANNATTO EXTRACT), MONOCALCIUM PHOSPHATE, TRISODIUM PHOSPHATE, SPICES, SODIUM ASCORBATE, ENZYMES, BHT (A PRESERVATIVE), IRON, VITAMIN A PALMITATE, ZINC OXIDE, NIACINAMIDE, VITAMIN D, FOLIC ACID, PYRIDOXINE HYDROCHLORIDE, RIBOFLAVIN, THIAMINE MONONITRATE, VITAMIN B12.",
+   "lang": "en",
+   "product_name": "Cheddar Snack Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110866981",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:dips",
+    "en:Groceries"
+   ],
+   "code": "0011110866981",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "TOMATOES, TOMATO JUICE, WATER, JALAPENO PEPPERS, SALT, DEHYDRATED ONION, DEHYDRATED CHOPPED GARLIC SPICE, VINEGAR, CITRIC ACID, CALCIUM CHLORIDE.",
+   "ingredients_text_en": "TOMATOES, TOMATO JUICE, WATER, JALAPENO PEPPERS, SALT, DEHYDRATED ONION, DEHYDRATED CHOPPED GARLIC SPICE, VINEGAR, CITRIC ACID, CALCIUM CHLORIDE.",
+   "lang": "en",
+   "product_name": "Salsa Snack Bowls",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110868459",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Simple Truth Organic, The Kroger Co.",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:biscuits-and-crackers",
+    "en:crackers-appetizers"
+   ],
+   "code": "0011110868459",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "lang": "en",
+   "product_name": "Wheat Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110870988",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:beef",
+    "en:pork",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011110870988",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Beef, pork, mechanically separated chicken, water, textured soy protein concentrate, salt, contains 2% or less of: sextrose, flavorings, corn syrup, smoke flavoring, lactic acid starter culture, sodium erythorbate, sodium nitrate, paprika, caramelized ized sugar, maltodextrin.",
+   "ingredients_text_en": "Beef, pork, mechanically separated chicken, water, textured soy protein concentrate, salt, contains 2% or less of: sextrose, flavorings, corn syrup, smoke flavoring, lactic acid starter culture, sodium erythorbate, sodium nitrate, paprika, caramelized ized sugar, maltodextrin.",
+   "lang": "en",
+   "product_name": "Snack stick",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110872340",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011110872340",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Organic seaweed, organic sunflower oil, organic onion, organic sugar, sea salt.",
+   "ingredients_text_en": "Organic seaweed, organic sunflower oil, organic onion, organic sugar, sea salt.",
+   "lang": "en",
+   "product_name": "Roasted seaweed snack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110886910",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:undefined"
+   ],
+   "code": "0011110886910",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES, ANNATTO [COLOR], NATAMYCIN [A NATURAL MOLD INHIBITOR]), DRIED FRUIT AND NUT BLEND (ALMONDS, CRANBERRIES, SUGAR, LESS THAN 2% VEGETABLE OIL [CANOLA, SAFFLOWER AND/OR SUNFLOWER], SALT).",
+   "ingredients_text_en": "CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES, ANNATTO [COLOR], NATAMYCIN [A NATURAL MOLD INHIBITOR]), DRIED FRUIT AND NUT BLEND (ALMONDS, CRANBERRIES, SUGAR, LESS THAN 2% VEGETABLE OIL [CANOLA, SAFFLOWER AND/OR SUNFLOWER], SALT).",
+   "lang": "en",
+   "product_name": "Snack Medleys",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011110886927",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:nuts"
+   ],
+   "brands": "Kroger",
+   "categories_tags": [
+    "en:undefined"
+   ],
+   "code": "0011110886927",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES, ANNATO [COLOR], NATAMYCIN [A NATURAL MOLD INHIBITOR]), DRIED FRUIT AND NUT BLEND (CASHEWS, CRANBERRIES, SUGAR, LESS THAN 2% CANOLA OIL, SALT).",
+   "ingredients_text_en": "CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES, ANNATO [COLOR], NATAMYCIN [A NATURAL MOLD INHIBITOR]), DRIED FRUIT AND NUT BLEND (CASHEWS, CRANBERRIES, SUGAR, LESS THAN 2% CANOLA OIL, SALT).",
+   "lang": "en",
+   "product_name": "Snack Medleys",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011150000819",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Roundy's",
+   "categories_tags": [
+    "en:undefined"
+   ],
+   "code": "0011150000819",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WATER. CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), WHEY SOYBEAN OIL, MODIFIED FOOD STARCH, SODIUM PHOSPHATE, LESS THAN 2% SALT, LACTIC ACID, NATURAL FLAVOR, SODIUM HEXAMETAPHOSPHATE, SODIUM ALGINATE, SORBIC ACID (AS A PRESERVATIVE), XANTHAN GUM, ANNATTO COLOR.",
+   "ingredients_text_en": "WATER. CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), WHEY SOYBEAN OIL, MODIFIED FOOD STARCH, SODIUM PHOSPHATE, LESS THAN 2% SALT, LACTIC ACID, NATURAL FLAVOR, SODIUM HEXAMETAPHOSPHATE, SODIUM ALGINATE, SORBIC ACID (AS A PRESERVATIVE), XANTHAN GUM, ANNATTO COLOR.",
+   "lang": "en",
+   "product_name": "Snack Cheese",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011150000826",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Roundy's",
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:cheeses"
+   ],
+   "code": "0011150000826",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WATER, CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), WHEY, SOYBEAN OIL, MODIFIED FOOD STARCH, SODIUM PHOSPHATE, LESS THAN 2% SALT, LACTIC ACID, NATURAL FLAVORS, SODIUM HEXAMETAPHOSPHATE, SODIUM ALGINATE, SORBIC ACID (AS A PRESERVATIVE), XANTHAN GUM, ANNATTO COLOR.",
+   "ingredients_text_en": "WATER, CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), WHEY, SOYBEAN OIL, MODIFIED FOOD STARCH, SODIUM PHOSPHATE, LESS THAN 2% SALT, LACTIC ACID, NATURAL FLAVORS, SODIUM HEXAMETAPHOSPHATE, SODIUM ALGINATE, SORBIC ACID (AS A PRESERVATIVE), XANTHAN GUM, ANNATTO COLOR.",
+   "lang": "en",
+   "product_name": "Snack Cheese",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011152027807",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Hapi",
+   "categories_tags": [
+    "en:undefined"
+   ],
+   "code": "0011152027807",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "GLUTINOUS RICE, RICE, WAXY CORN STARCH, SOY SAUCE (WATER, SOYBEANS, EAT, SALT), GREEN PEAS, SOY BEAN, SUGAR, WHEAT FLOUR, GLUTINOUS RICE POWDER (GLUTINOUS RICE, CORN STARCH), MODIFIED TAPIOCA STARCH, RAPESEED OIL, SALT, POTATO STARCH, CARAMEL COLOR, COOKING WINE (GLUTINOUS RICE, WATER, ETHANOL, NON-GLUTINOUS RICE), DEXTRIN, CHILI PEPPER, PALM OIL, FD&C YELLOW NO.5, FD&C YELLOW NO. 6, RED PEPPER EXTRACT, FD&C BLUE NO. 1, MONOSODIUM GLUTAMATE.",
+   "ingredients_text_en": "GLUTINOUS RICE, RICE, WAXY CORN STARCH, SOY SAUCE (WATER, SOYBEANS, EAT, SALT), GREEN PEAS, SOY BEAN, SUGAR, WHEAT FLOUR, GLUTINOUS RICE POWDER (GLUTINOUS RICE, CORN STARCH), MODIFIED TAPIOCA STARCH, RAPESEED OIL, SALT, POTATO STARCH, CARAMEL COLOR, COOKING WINE (GLUTINOUS RICE, WATER, ETHANOL, NON-GLUTINOUS RICE), DEXTRIN, CHILI PEPPER, PALM OIL, FD&C YELLOW NO.5, FD&C YELLOW NO. 6, RED PEPPER EXTRACT, FD&C BLUE NO. 1, MONOSODIUM GLUTAMATE.",
+   "lang": "en",
+   "product_name": "Snacks Crazy Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011152028132",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:gluten",
+    "en:sesame-seeds",
+    "en:soybeans"
+   ],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011152028132",
+   "countries_tags": [
+    "en:spain",
+    "en:united-states"
+   ],
+   "ingredients_text": "Glutinous rice, rice, waxy corn starch, soybean, glutinous rice flour, soy sauce (water, soybean, wheat, salt), green peas, wheat flour, sugar, sesame seed, glutinous rice powder (glutinous rice, corn starch), modified tapioca starch, rapeseed oil, salt, dextrin, potato starch, seaweed, caramel color, wasabi powder, cooking wine (glutinous rice, water, ethanol, non-glutinous rice), soy sauce powder (wheat, soybean, dextrin, salt, malted rice, water, caramel color), rice powder, onion powder, soy sauce (water, soybean, wheat, salt, malted rice), ammonium bicarbonate, chili, bbq flavor (oleoresin seasoning mix [ginger, nutmeg, celery, paprika, vegetable oil], smoke oil, roasted garlic oil), fd&c yellow no. 5, garlic powder, palm oil, glucose syrup, sodium bicarbonate, fd&c yellow no. 6, red pepper extract, fd&c blue no. 1, leek powder, citric acid, celery powder, disodium 5' ribonucleotide, monosodium glutamate.",
+   "ingredients_text_en": "Glutinous rice, rice, waxy corn starch, soybean, glutinous rice flour, soy sauce (water, soybean, wheat, salt), green peas, wheat flour, sugar, sesame seed, glutinous rice powder (glutinous rice, corn starch), modified tapioca starch, rapeseed oil, salt, dextrin, potato starch, seaweed, caramel color, wasabi powder, cooking wine (glutinous rice, water, ethanol, non-glutinous rice), soy sauce powder (wheat, soybean, dextrin, salt, malted rice, water, caramel color), rice powder, onion powder, soy sauce (water, soybean, wheat, salt, malted rice), ammonium bicarbonate, chili, bbq flavor (oleoresin seasoning mix [ginger, nutmeg, celery, paprika, vegetable oil], smoke oil, roasted garlic oil), fd&c yellow no. 5, garlic powder, palm oil, glucose syrup, sodium bicarbonate, fd&c yellow no. 6, red pepper extract, fd&c blue no. 1, leek powder, citric acid, celery powder, disodium 5' ribonucleotide, monosodium glutamate.",
+   "lang": "en",
+   "product_name": "Party mix snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011152028347",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:sesame-seeds",
+    "en:soybeans"
+   ],
+   "brands": "hapi",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011152028347",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Glutinous rice, soy sauce (soy bean, wheat, salt, water), sugar, sesame seed, modified tapioca starch.",
+   "ingredients_text_en": "Glutinous rice, soy sauce (soy bean, wheat, salt, water), sugar, sesame seed, modified tapioca starch.",
+   "lang": "en",
+   "product_name": "Sesame Bits Snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011152116556",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:eggs",
+    "en:gluten",
+    "en:peanuts"
+   ],
+   "brands": "Hapi",
+   "categories_tags": [
+    "en:Fortune cookies"
+   ],
+   "code": "0011152116556",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, IRON, THIAMINE, MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, WATER, WHOLE EGG POWDER (LESS THAN 2% SODIUM SILICO ALUMINATE ADDED AS AN ANTICAKING AGENT), BAKING POWDER (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORNSTARCH AND MONOCALCIUM PHOSPHATE), SODIUM BICARBONATE, SALT, PEANUT OIL, ARTIFICIAL BUTTER, VANILLA FLAVORING, TURMERIC EXTRACT.",
+   "ingredients_text_en": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, IRON, THIAMINE, MONONITRATE, RIBOFLAVIN, FOLIC ACID), SUGAR, WATER, WHOLE EGG POWDER (LESS THAN 2% SODIUM SILICO ALUMINATE ADDED AS AN ANTICAKING AGENT), BAKING POWDER (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORNSTARCH AND MONOCALCIUM PHOSPHATE), SODIUM BICARBONATE, SALT, PEANUT OIL, ARTIFICIAL BUTTER, VANILLA FLAVORING, TURMERIC EXTRACT.",
+   "lang": "en",
+   "product_name": "Fortune Cookies",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011152287966",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk",
+    "en:soybeans"
+   ],
+   "brands": "Jfc International Inc.",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011152287966",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Vegetable oil (palm, soybeans, rapeseed, corn), sugar, corn grits, unsweetened chocolate, whole milk powder, cocoa powder, salt, soy lecithin, glycerol esters of fatty acids, calcium carbonate, artificial flavor.",
+   "ingredients_text_en": "Vegetable oil (palm, soybeans, rapeseed, corn), sugar, corn grits, unsweetened chocolate, whole milk powder, cocoa powder, salt, soy lecithin, glycerol esters of fatty acids, calcium carbonate, artificial flavor.",
+   "lang": "en",
+   "product_name": "Ginbis, Corn Puff Snack",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011152851686",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:mustard",
+    "en:sesame-seeds",
+    "en:soybeans"
+   ],
+   "brands": "Jfc International Inc.",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0011152851686",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Glutinous rice, soy sauce (soybeans, wheat, salt, water), sugar, potato starch, green peas, seaweed, wheat flour, palm oil, sunflower oil, horseradish, chili, garlic and onion powder, paprika extract, caramel color, sesame seeds, honey, fd&c yellow #6, fd&c blue #1 and fd&c yellow #5.",
+   "ingredients_text_en": "Glutinous rice, soy sauce (soybeans, wheat, salt, water), sugar, potato starch, green peas, seaweed, wheat flour, palm oil, sunflower oil, horseradish, chili, garlic and onion powder, paprika extract, caramel color, sesame seeds, honey, fd&c yellow #6, fd&c blue #1 and fd&c yellow #5.",
+   "lang": "en",
+   "product_name": "Mixed cracker snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011210008328",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Tabasco",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:hot-sauces",
+    "en:Groceries"
+   ],
+   "code": "0011210008328",
+   "countries_tags": [
+    "en:france",
+    "en:morocco",
+    "en:united-states",
+    "en:world"
+   ],
+   "ingredients_text": "Red jalape\u00f1o pepper, water, sugar, salt, garlic, distilled vinegar, xanthan gum, TABASCO brand Pepper Sauce (distilled vinegar, red pepper, salt)",
+   "ingredients_text_en": "Red jalape\u00f1o pepper, water, sugar, salt, garlic, distilled vinegar, xanthan gum, TABASCO brand Pepper Sauce (distilled vinegar, red pepper, salt)",
+   "lang": "en",
+   "product_name": "Sriracha Sauce",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213015507",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011213015507",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Water, nonfat milk, sugar, modified cornstarch, palm oil, cocoa (processed with alkali), less than 2% of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavors, color added.",
+   "ingredients_text_en": "Water, nonfat milk, sugar, modified cornstarch, palm oil, cocoa (processed with alkali), less than 2% of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavors, color added.",
+   "lang": "en",
+   "product_name": "Pudding snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213015514",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Spartan",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011213015514",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WATER, NONFAT MILK, SUGAR, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM OIL, LESS THAN 2% OF: CALCIUM CARBONATE, SALT, SODIUM STEAROYL LACTYLATE, DISODIUM PHOSPHATE, NATURAL AND ARTIFICIAL FLAVOR, COLOR ADDED (INCLUDING YELLOW 5 AND YELLOW 6).",
+   "ingredients_text_en": "WATER, NONFAT MILK, SUGAR, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM OIL, LESS THAN 2% OF: CALCIUM CARBONATE, SALT, SODIUM STEAROYL LACTYLATE, DISODIUM PHOSPHATE, NATURAL AND ARTIFICIAL FLAVOR, COLOR ADDED (INCLUDING YELLOW 5 AND YELLOW 6).",
+   "lang": "en",
+   "product_name": "Pudding Snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213015521",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011213015521",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Nonfat milk, water, sugar, palm oil, modified cornstarch, tapioca, less than 2% of: calcium carbonate, salt, sodium stearoyl lactylate, disodium phosphate, artificial flavor, color added (including yellow 5 lake, yellow 6 lake).",
+   "ingredients_text_en": "Nonfat milk, water, sugar, palm oil, modified cornstarch, tapioca, less than 2% of: calcium carbonate, salt, sodium stearoyl lactylate, disodium phosphate, artificial flavor, color added (including yellow 5 lake, yellow 6 lake).",
+   "lang": "en",
+   "product_name": "Pudding Snacks, Tapioca",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213015538",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Restaurant Item",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011213015538",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WATER, NONFAT MILK, SUGAR, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM OIL, LESS THAN 2% OF: CALCIUM CARBONATE, SALT, COLOR ADDED (CARAMEL COLOR, YELLOW 6, YELLOW 5), SODIUM STEAROYL LACTYLATE, DISODIUM PHOSPHATE, NATURAL AND ARTIFICIAL FLAVOR.",
+   "ingredients_text_en": "WATER, NONFAT MILK, SUGAR, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM OIL, LESS THAN 2% OF: CALCIUM CARBONATE, SALT, COLOR ADDED (CARAMEL COLOR, YELLOW 6, YELLOW 5), SODIUM STEAROYL LACTYLATE, DISODIUM PHOSPHATE, NATURAL AND ARTIFICIAL FLAVOR.",
+   "lang": "en",
+   "product_name": "Pudding Snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213020266",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Spartan",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011213020266",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Water, nonfat milk, sugar, modified cornstarch, cocoa (processed with alkali), palm oil, less than 2% of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavors.",
+   "ingredients_text_en": "Water, nonfat milk, sugar, modified cornstarch, cocoa (processed with alkali), palm oil, less than 2% of: calcium carbonate, salt, sodium stearoyl lactylate, artificial flavors.",
+   "lang": "en",
+   "product_name": "Pudding snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213025865",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:apple",
+    "en:orange"
+   ],
+   "brands": "Spartan",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0011213025865",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "CORN SYRUP, SUGAR, FRUIT JUICE CONCENTRATE (APPLE, GRAPE, LEMON, ORANGE, STRAWBERRY), MODIFIED CORN STARCH, CORN STARCH, HIGH OLEIC CANOLA OIL, LESS THAN 2% OF: MALIC ACID, ASCORBIC ACID (VITAMIN C), NATURAL AND ARTIFICIAL FLAVORS, YELLOW #5, BLUE #1, RED #40, WHITE MINERAL OIL, CARNAUBA WAX.",
+   "ingredients_text_en": "CORN SYRUP, SUGAR, FRUIT JUICE CONCENTRATE (APPLE, GRAPE, LEMON, ORANGE, STRAWBERRY), MODIFIED CORN STARCH, CORN STARCH, HIGH OLEIC CANOLA OIL, LESS THAN 2% OF: MALIC ACID, ASCORBIC ACID (VITAMIN C), NATURAL AND ARTIFICIAL FLAVORS, YELLOW #5, BLUE #1, RED #40, WHITE MINERAL OIL, CARNAUBA WAX.",
+   "lang": "en",
+   "product_name": "Fruit Flavored Snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213040684",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries"
+   ],
+   "code": "0011213040684",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Corn syrup, sugar, modified corn starch, apple juice concentrate, corn starch, high oleic canola oil, contains less than 2% of: malic acid, natural and artificial flavors, ascorbic acid (vitamin c), white mineral oil, carnauba wax, red 40, grape juice concentrate, strawberry juice concentrate, orange juice concentrate, raspberry juice, concentrate, blue 1, yellow 5, yellow 6.",
+   "ingredients_text_en": "Corn syrup, sugar, modified corn starch, apple juice concentrate, corn starch, high oleic canola oil, contains less than 2% of: malic acid, natural and artificial flavors, ascorbic acid (vitamin c), white mineral oil, carnauba wax, red 40, grape juice concentrate, strawberry juice concentrate, orange juice concentrate, raspberry juice, concentrate, blue 1, yellow 5, yellow 6.",
+   "lang": "en",
+   "product_name": "Assorted fruit flavored snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213088884",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Spartan",
+   "categories_tags": [
+    "en:desserts"
+   ],
+   "code": "0011213088884",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WATER, NONFAT MILK, SUGAR, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM OIL, LESS THAN 2% OF: CALCIUM CARBONATE, SALT, SODIUM STEAROYL LACTYLATE, DISODIUM PHOSPHATE, ARTIFICIAL FLAVOR, NATURAL FLAVOR WITH OTHER NATURAL FLAVORS, COLOR ADDED (INCLUDING YELLOW 5 AND YELLOW 6).",
+   "ingredients_text_en": "WATER, NONFAT MILK, SUGAR, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM OIL, LESS THAN 2% OF: CALCIUM CARBONATE, SALT, SODIUM STEAROYL LACTYLATE, DISODIUM PHOSPHATE, ARTIFICIAL FLAVOR, NATURAL FLAVOR WITH OTHER NATURAL FLAVORS, COLOR ADDED (INCLUDING YELLOW 5 AND YELLOW 6).",
+   "lang": "en",
+   "product_name": "Pudding Snacks Made With Real Nonfat Milk",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213259482",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Spartan",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0011213259482",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE (VITAMIN B1), RIBOFLAVIN (VITAMIN B2), FOLIC ACID), VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING:PALM, CANOLA, SOYBEAN WITH TBHQ FOR FRESHNESS), CONTAINS TWO PERCENT OR LESS OF: ENZYMES, YEAST, MALTED BARLEY FLOUR, SODIUM SULFITE, SALT, LEAVENING (BAKING SODA).",
+   "ingredients_text_en": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE (VITAMIN B1), RIBOFLAVIN (VITAMIN B2), FOLIC ACID), VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING:PALM, CANOLA, SOYBEAN WITH TBHQ FOR FRESHNESS), CONTAINS TWO PERCENT OR LESS OF: ENZYMES, YEAST, MALTED BARLEY FLOUR, SODIUM SULFITE, SALT, LEAVENING (BAKING SODA).",
+   "lang": "en",
+   "product_name": "Saltine Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011213260266",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Spartan",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0011213260266",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE [VITAMIN B1], RIBOFLAVIN [VITAMIN B2], FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL WITH TBHQ ADDED TO PRESERVE FRESHNESS, SUGAR, CONTAINS 2% OR LESS OF: SALT, LEAVENING (SODIUM",
+   "ingredients_text_en": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE [VITAMIN B1], RIBOFLAVIN [VITAMIN B2], FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL WITH TBHQ ADDED TO PRESERVE FRESHNESS, SUGAR, CONTAINS 2% OR LESS OF: SALT, LEAVENING (SODIUM",
+   "lang": "en",
+   "product_name": "Snack Crackers Rich & Crisp",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011225109034",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Topco, Valu Time",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:crackers"
+   ],
+   "code": "0011225109034",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL WITH TBHQ FOR FRESHNESS, SUGAR, CONTAINS 2% OR LESS OF: SALT, LEAVENING (BAKING SODA AND/OR CALCIUM PHOSPHATE), HIGH FRUCTOSE CORN SYRUP, SOY LECITHIN, NATURAL FLAVOR, SODIUM SULFITE.",
+   "ingredients_text_en": "ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID), CANOLA AND/OR SOYBEAN AND/OR PALM OIL WITH TBHQ FOR FRESHNESS, SUGAR, CONTAINS 2% OR LESS OF: SALT, LEAVENING (BAKING SODA AND/OR CALCIUM PHOSPHATE), HIGH FRUCTOSE CORN SYRUP, SOY LECITHIN, NATURAL FLAVOR, SODIUM SULFITE.",
+   "lang": "en",
+   "product_name": "Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011822547215",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:soybeans"
+   ],
+   "brands": "Rite Aid",
+   "categories_tags": [],
+   "code": "0011822547215",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "CORN CHIPS: WHOLE GRAIN CORN, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING: CANOLA CORN, COTTONSEED, SAFFLOWER, SOYBEAN, OR SUNFLOWER), SALT, BBQ SEASONING (CORN FLOUR, SALT, SUGAR, SPICES, TORULA YEAST, MONOSODIUM GLUTAMATE, ONION POWDER, TOMATO",
+   "ingredients_text_en": "CORN CHIPS: WHOLE GRAIN CORN, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING: CANOLA CORN, COTTONSEED, SAFFLOWER, SOYBEAN, OR SUNFLOWER), SALT, BBQ SEASONING (CORN FLOUR, SALT, SUGAR, SPICES, TORULA YEAST, MONOSODIUM GLUTAMATE, ONION POWDER, TOMATO",
+   "lang": "en",
+   "product_name": "Snack Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011822584456",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Rite Aid Corporation",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011822584456",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Green beans, canola oil, dextrin, sea salt.",
+   "ingredients_text_en": "Green beans, canola oil, dextrin, sea salt.",
+   "lang": "en",
+   "product_name": "Dried green bean snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011822584562",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Rite Aid Corporation",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0011822584562",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WHEAT FLOUR, ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), HIGH OLEIC CANOLA OIL, RYE FLOUR, SEASONING BLEND (SALT, SUGAR, WORCESTERSHIRE SAUCE POWDER [MALTODEXTRIN, MOLASSES, VINEGAR, CORN SYRUP, SALT,",
+   "ingredients_text_en": "WHEAT FLOUR, ENRICHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), HIGH OLEIC CANOLA OIL, RYE FLOUR, SEASONING BLEND (SALT, SUGAR, WORCESTERSHIRE SAUCE POWDER [MALTODEXTRIN, MOLASSES, VINEGAR, CORN SYRUP, SALT,",
+   "lang": "en",
+   "product_name": "Snack Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0011822664943",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Big Win, Rite Aid Corporation",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes"
+   ],
+   "code": "0011822664943",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SOYBEAN OIL AND/OR PALM OIL, SUGAR, LEAVENING (MONOCALCIUM PHOSPHATE, SODIUM BICARBONATE, AMMONIUM BICARBONATE), SALT, CORN SYRUP, SOY LECITHIN (EMULSI",
+   "ingredients_text_en": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), SOYBEAN OIL AND/OR PALM OIL, SUGAR, LEAVENING (MONOCALCIUM PHOSPHATE, SODIUM BICARBONATE, AMMONIUM BICARBONATE), SALT, CORN SYRUP, SOY LECITHIN (EMULSI",
+   "lang": "en",
+   "product_name": "Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0012000028496",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:milk"
+   ],
+   "brands": "Starbucks",
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:functional-drinks",
+    "en:energy-drinks",
+    "en:sweetened-beverages",
+    "en:Coffee energy drink"
+   ],
+   "code": "0012000028496",
+   "countries_tags": [
+    "en:france",
+    "en:united-states"
+   ],
+   "ingredients_text": "Starbucks Coffee (Water, Coffee), Reduced-Fat Milk, Skim Milk, Sugar, Maltodextrin, Dextrose, Taurine, Cellulose Gel, Natural Flavor, Panax Ginseng Root Extract, Inositol, Sodium Ascorbate, Guarana (Paullinia Cupana) Seed Extract, Cellulose Gum, Niacinamide, Sucralose, Ascorbic Acid (Vitamin C), Tricalcium Phosphate, Pyridoxine Hydrochloride (Vitamin B6), Riboflavin, Vitamin A Palmitate, Vitamin D3.",
+   "ingredients_text_en": "Starbucks Coffee (Water, Coffee), Reduced-Fat Milk, Skim Milk, Sugar, Maltodextrin, Dextrose, Taurine, Cellulose Gel, Natural Flavor, Panax Ginseng Root Extract, Inositol, Sodium Ascorbate, Guarana (Paullinia Cupana) Seed Extract, Cellulose Gum, Niacinamide, Sucralose, Ascorbic Acid (Vitamin C), Tricalcium Phosphate, Pyridoxine Hydrochloride (Vitamin B6), Riboflavin, Vitamin A Palmitate, Vitamin D3.",
+   "lang": "en",
+   "product_name": "DOUBLESHOT ENERGY ENERGY COFFEE BEVERAGE",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0012044037539",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Old Spice",
+   "categories_tags": [],
+   "code": "0012044037539",
+   "countries_tags": [
+    "en:morocco",
+    "en:united-states"
+   ],
+   "ingredients_text": "DIPROPYLENE GLYCOL, WATER, PROPYLENE GLYCOL, SODIUM STEARATE, FRAGRANCE, POLOXAMINE 1307, PPG-3 MYRISTYL ETHER, TETRASODIUM EDTA, BLUE 1",
+   "ingredients_text_en": "DIPROPYLENE GLYCOL, WATER, PROPYLENE GLYCOL, SODIUM STEARATE, FRAGRANCE, POLOXAMINE 1307, PPG-3 MYRISTYL ETHER, TETRASODIUM EDTA, BLUE 1",
+   "lang": "en",
+   "product_name": "Swagger Deodorant",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0012044038918",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Old Spice",
+   "categories_tags": [
+    "en:incorrect-product-type",
+    "en:non-food-products",
+    "en:open-beauty-facts",
+    "en:deodorants"
+   ],
+   "code": "0012044038918",
+   "countries_tags": [
+    "en:morocco",
+    "en:united-states"
+   ],
+   "ingredients_text": "DIPROPYLENE GLYCOL, WATER, PROPYLENE GLYCOL, SODIUM STEARATE, POLOXAMINE 1307, FRAGRANCE, PPG-3 MYRISTYL ETHER, TETRASODIUM EDTA, VIOLET 2, GREEN 6",
+   "ingredients_text_en": "DIPROPYLENE GLYCOL, WATER, PROPYLENE GLYCOL, SODIUM STEARATE, POLOXAMINE 1307, FRAGRANCE, PPG-3 MYRISTYL ETHER, TETRASODIUM EDTA, VIOLET 2, GREEN 6",
+   "lang": "es",
+   "product_name": "Desodorante",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0012524003689",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:peanuts",
+    "en:soybeans"
+   ],
+   "brands": "Tom Clark Confections  Inc.",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0012524003689",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "ingredients_text": "Sugar, peanuts, partially hydrogenated cottonseed and/or soybean oil, salt fd&c blue #1, red #40 & yellow #5.",
+   "ingredients_text_en": "Sugar, peanuts, partially hydrogenated cottonseed and/or soybean oil, salt fd&c blue #1, red #40 & yellow #5.",
+   "lang": "en",
+   "product_name": "Snack Farm, Toffee Peanuts",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0012970425035",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Nutella",
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:chocolate-spreads",
+    "en:hazelnut-spreads"
+   ],
+   "code": "0012970425035",
+   "countries_tags": [
+    "en:france",
+    "en:morocco",
+    "en:united-states"
+   ],
+   "lang": "en",
+   "product_name": "Nutella",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013000001243",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "es:JMAF"
+   ],
+   "brands": "Heinz",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup"
+   ],
+   "code": "0013000001243",
+   "countries_tags": [
+    "en:argentina",
+    "en:mexico",
+    "en:united-states"
+   ],
+   "ingredients_text": "CONCENTRADO DE TOMATE (AGUA Y PASTA DE TOMATE), AZ\u00daCARES A\u00d1ADIDOS (JARABE DE MA\u00cdZ DE ALTA FRUCTOSA Y JARABE DE MAIZ), VINAGRE, SAL YODADA, OLEORRESINA DE PAPRIKA, CEBOLLA EN POLVO Y SABORIZANTE NATURAL.",
+   "ingredients_text_en": "Tomato concentrate from red ripe tomatoes, distilled vinegar, high fructose corn syrup, corn syrup, salt, spice, onion powder, natural flavoring.",
+   "lang": "es",
+   "product_name": "Tomato Ketchup",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013000004640",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Heinz",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:Groceries"
+   ],
+   "code": "0013000004640",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, CANE SUGAR. SALT, ONION POWDER, SPICE, NATURAL FLAVORING.",
+   "ingredients_text_en": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, CANE SUGAR. SALT, ONION POWDER, SPICE, NATURAL FLAVORING.",
+   "lang": "en",
+   "product_name": "Tomato Ketchup Simply",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013000006057",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Heinz",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:tomato-ketchup",
+    "en:Groceries"
+   ],
+   "code": "0013000006057",
+   "countries_tags": [
+    "en:germany",
+    "en:united-states"
+   ],
+   "ingredients_text": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, SALT, SPICE, ONION POWDER, NATURAL FLAVORING",
+   "ingredients_text_en": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, HIGH FRUCTOSE CORN SYRUP, CORN SYRUP, SALT, SPICE, ONION POWDER, NATURAL FLAVORING",
+   "lang": "en",
+   "product_name": "Tomato Ketchup",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013000052528",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Heinz",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup"
+   ],
+   "code": "0013000052528",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, CANE SUGAR, SALT, ONION POWDER, SPICE, NATURAL FLAVORING",
+   "ingredients_text_en": "TOMATO CONCENTRATE FROM RED RIPE TOMATOES, DISTILLED VINEGAR, CANE SUGAR, SALT, ONION POWDER, SPICE, NATURAL FLAVORING",
+   "lang": "en",
+   "product_name": "Tomato Ketchup",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013130006125",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Cream of Wheat",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:porridge",
+    "en:plain-porridge"
+   ],
+   "code": "0013130006125",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "WHEAT FARINA, CALCIUM CARBONATE, DEFATTED WHEAT GERM, DISODIUM PHOSPHATE, FERRIC ORTHOPHOSPHATE (IRON), NIACINAMIDE (VITAMIN B3), THIAMINE MONONITRATE (VITAMIN B1), PYRIDOXINE HYDROCHLORIDE (VITAMIN B6), RIBOFLAVIN (VITAMIN B2), FOLIC ACID, CHOLECALCIFEROL (VITAMIN D3).",
+   "ingredients_text_en": "WHEAT FARINA, CALCIUM CARBONATE, DEFATTED WHEAT GERM, DISODIUM PHOSPHATE, FERRIC ORTHOPHOSPHATE (IRON), NIACINAMIDE (VITAMIN B3), THIAMINE MONONITRATE (VITAMIN B1), PYRIDOXINE HYDROCHLORIDE (VITAMIN B6), RIBOFLAVIN (VITAMIN B2), FOLIC ACID, CHOLECALCIFEROL (VITAMIN D3).",
+   "lang": "en",
+   "product_name": "Cream of Wheat\tOriginal 2\u00bd Minute",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013409451328",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery"
+   ],
+   "brands": "Sweet Baby Ray's",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:barbecue-sauces",
+    "en:Undefined"
+   ],
+   "code": "0013409451328",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "HIGH FRUCTOSE CORN SYRUP, DISTILLED VINEGAR, TOMATO PASTE, MODIFIED FOOD STARCH, CONTAINS LESS THAN 2% OF: SALT, PINEAPPLE JUICE CONCENTRATE, NATURAL SMOKE FLAVOR, SPICES, CARAMEL COLOR, SODIUM BENZOATE AS A PRESERVATIVE, MOLASSES, CORN SYRUP, GALRIC*, SUGAR*, TAMARIND, NATURAL FLAVOR.",
+   "ingredients_text_en": "HIGH FRUCTOSE CORN SYRUP, DISTILLED VINEGAR, TOMATO PASTE, MODIFIED FOOD STARCH, CONTAINS LESS THAN 2% OF: SALT, PINEAPPLE JUICE CONCENTRATE, NATURAL SMOKE FLAVOR, SPICES, CARAMEL COLOR, SODIUM BENZOATE AS A PRESERVATIVE, MOLASSES, CORN SYRUP, GALRIC*, SUGAR*, TAMARIND, NATURAL FLAVOR.",
+   "lang": "en",
+   "product_name": "Barbecue Sauce",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013409918104",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:mustard"
+   ],
+   "brands": "Sweet Baby Ray's",
+   "categories_tags": [
+    "en:condiments",
+    "en:sauces",
+    "en:barbecue-sauces",
+    "en:Groceries"
+   ],
+   "code": "0013409918104",
+   "countries_tags": [
+    "en:austria",
+    "en:germany",
+    "en:sweden",
+    "en:united-kingdom",
+    "en:united-states"
+   ],
+   "ingredients_text": "Sugars (glucose-fructose, con - centrated pineapple juice, refiners' molasses, sugar), Tomato paste, Vinegar, Water, Modified corn starch, Salt, Natural smoke flavour, Spices, Caramel colour, Sodium benzoate (preservative), Dried garlic, Mustard flour, Tamarind, Natural flavour, Celery seed. Contains: Mustard.",
+   "ingredients_text_en": "Sugars (glucose-fructose, con - centrated pineapple juice, refiners' molasses, sugar), Tomato paste, Vinegar, Water, Modified corn starch, Salt, Natural smoke flavour, Spices, Caramel colour, Sodium benzoate (preservative), Dried garlic, Mustard flour, Tamarind, Natural flavour, Celery seed. Contains: Mustard.",
+   "lang": "en",
+   "product_name": "Barbecue Sauce",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562000043",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:38:17.714000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annie's",
+   "categories_tags": [
+    "en:meals",
+    "en:pasta-dishes",
+    "en:instant-pasta",
+    "en:instant-pasta-with-cheese",
+    "en:macaroni-and-cheese"
+   ],
+   "code": "0013562000043",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic pasta (organic wheat flour), dried cheddar cheese (cultured pasteurized milk, salt, non-animal enzymes), whey, butter, nonfat milk, salt, sodium phosphate, silicon dioxide (for anticaking).",
+   "ingredients_text_en": "Organic pasta (organic wheat flour), dried cheddar cheese (cultured pasteurized milk, salt, non-animal enzymes), whey, butter, nonfat milk, salt, sodium phosphate, silicon dioxide (for anticaking).",
+   "lang": "en",
+   "product_name": "Shells & White Cheddar Macaroni & Cheese",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562000388",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annies",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:sweet-snacks",
+    "en:appetizers",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:Ap\u00e9ritif",
+    "en:Biscuit ap\u00e9ritif feuillet\u00e9",
+    "en:Biscuits ap\u00e9ritifs",
+    "en:Snacks sal\u00e9s"
+   ],
+   "code": "0013562000388",
+   "countries_tags": [
+    "en:canada"
+   ],
+   "ingredients_text": "ORGANIC WHEAT FLOUR, ORGANIC EXPELLER-PRESSED SUNFLOWER OIL, SALT, ORGANIC CHEDDAR CHEESE (ORGANIC PASTEURIZED MILK, BACTERIAL CULTURES, SALT, NON-ANIMAL MICROBIAL ENZYMES), BAKING SODA, ORGANIC YEAST, ORGANIC SKIM MILK, ORGANIC PAPRIKA, MONOCALCIUM PHOSPHATE, ORGANIC CELERY SEED POWDER, ORGANIC ONION POWDER, ORGANIC ANNATTTO (FOR COLOUR), ENZYMES. CONTAINS: WHEAT AND MILK MAY CONTAIN: SOY INGR\u00c9DIENTS : FARINE DE BL\u00c9 BIOLOGIQUE, HUILE DE TOURNESOL BIOLOGIQUE EXTRAITE PAR PRESSION, SEL, FROMAGE CHEDDAR BIOLOGIQUE (LAIT BIOLOGIQUE PASTEURISE, CULTURES BACT\u00c9RIENNES, SEL, ENZYMES MICROBIENNES NON ANIMALES), BICARBONATE DE SODIUM, LEVURE BIOLOGIQUE, LAIT \u00c9CR\u00c9ME BIOLOGIQUE PAPRIKA BIOLOGIQUE, PHOSPHATE MONOCALCIQUE GRAINES DE CELERI BIOLOGIQUES MOULUES, POUDRE D'OIGNON BIOLOGIQUE, ROCOU BIOLOGIQUE (POUR LA COULEUR), ENZYMES. CONTIENT: BLE ET LAIT. PEUT CONTENIR: SOYA PRODUCT OF USA/PRODUIT DES E.-U.A. MANUFACTURED FOR ANNIE'S, INC. FABRIQUE POUR ANNIE'S INC",
+   "ingredients_text_en": "ORGANIC WHEAT FLOUR, ORGANIC EXPELLER-PRESSED SUNFLOWER OIL, SALT, ORGANIC CHEDDAR CHEESE (ORGANIC PASTEURIZED MILK, BACTERIAL CULTURES, SALT, NON-ANIMAL MICROBIAL ENZYMES), BAKING SODA, ORGANIC YEAST, ORGANIC SKIM MILK, ORGANIC PAPRIKA, MONOCALCIUM PHOSPHATE, ORGANIC CELERY SEED POWDER, ORGANIC ONION POWDER, ORGANIC ANNATTTO (FOR COLOUR), ENZYMES. CONTAINS: WHEAT AND MILK MAY CONTAIN: SOY INGR\u00c9DIENTS : FARINE DE BL\u00c9 BIOLOGIQUE, HUILE DE TOURNESOL BIOLOGIQUE EXTRAITE PAR PRESSION, SEL, FROMAGE CHEDDAR BIOLOGIQUE (LAIT BIOLOGIQUE PASTEURISE, CULTURES BACT\u00c9RIENNES, SEL, ENZYMES MICROBIENNES NON ANIMALES), BICARBONATE DE SODIUM, LEVURE BIOLOGIQUE, LAIT \u00c9CR\u00c9ME BIOLOGIQUE PAPRIKA BIOLOGIQUE, PHOSPHATE MONOCALCIQUE GRAINES DE CELERI BIOLOGIQUES MOULUES, POUDRE D'OIGNON BIOLOGIQUE, ROCOU BIOLOGIQUE (POUR LA COULEUR), ENZYMES. CONTIENT: BLE ET LAIT. PEUT CONTENIR: SOYA PRODUCT OF USA/PRODUIT DES E.-U.A. MANUFACTURED FOR ANNIE'S, INC. FABRIQUE POUR ANNIE'S INC",
+   "lang": "fr",
+   "product_name": "Homegrown bunnies baked snack crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562000418",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Annie's",
+   "code": "0013562000418",
+   "countries_tags": [
+    "en:canada",
+    "en:france",
+    "en:world"
+   ],
+   "ingredients_text": "organic wheat flour, organic cane sugar, organic expeller-pressed sunflower oil, organic invert cane syrup, organic whole wheat flour (graham flour), organic cocoa powder, organic semi sweet chocolate chips (organic cane sugar, organic unsweetened chocolate, organic cocoa butter, organic vanilla extract), calcium carbonate, natural flavour, baking soda, sea salt, tocopherols to protect flavour. contains wheat",
+   "ingredients_text_en": "organic wheat flour, organic cane sugar, organic expeller-pressed sunflower oil, organic invert cane syrup, organic whole wheat flour (graham flour), organic cocoa powder, organic semi sweet chocolate chips (organic cane sugar, organic unsweetened chocolate, organic cocoa butter, organic vanilla extract), calcium carbonate, natural flavour, baking soda, sea salt, tocopherols to protect flavour. contains wheat",
+   "lang": "en",
+   "product_name": "Bunny Grahams Chocolate Flavoured",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562000777",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annie's",
+   "categories_tags": [],
+   "code": "0013562000777",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ORGANIC WHEAT FLOUR, EXPELLER-PRESSED SUNFLOWER OIL, SALT, CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), YEAST, PAPRIKA, CULTURED WHOLE MILK, NONFAT MILK, ONION POWDER, CELERY SEED POWDER, CELERY SEED POWDER, ANNATTO EXTRACT (FOR COLO",
+   "ingredients_text_en": "ORGANIC WHEAT FLOUR, EXPELLER-PRESSED SUNFLOWER OIL, SALT, CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), YEAST, PAPRIKA, CULTURED WHOLE MILK, NONFAT MILK, ONION POWDER, CELERY SEED POWDER, CELERY SEED POWDER, ANNATTO EXTRACT (FOR COLO",
+   "lang": "en",
+   "product_name": "Cheddar Bunnies Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562000845",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annie's",
+   "categories_tags": [
+    "en:undefined"
+   ],
+   "code": "0013562000845",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ORGANIC WHEAT FLOUR, ORGANIC EXPELLER-PRESSED VEGETABLE OIL (ORGANIC SUNFLOWER OIL, ORGANIC CANOLA OIL), SALT, DRIED ORGANIC CHEDDAR CHEESE (PASTEURIZED ORGANIC MILK, CHEESE CULTURES, SALT, ENZYMES), ORGANIC CANE SUGAR, ORGANIC WHEY, ORGANIC CHEDDAR CHEES",
+   "ingredients_text_en": "ORGANIC WHEAT FLOUR, ORGANIC EXPELLER-PRESSED VEGETABLE OIL (ORGANIC SUNFLOWER OIL, ORGANIC CANOLA OIL), SALT, DRIED ORGANIC CHEDDAR CHEESE (PASTEURIZED ORGANIC MILK, CHEESE CULTURES, SALT, ENZYMES), ORGANIC CANE SUGAR, ORGANIC WHEY, ORGANIC CHEDDAR CHEES",
+   "lang": "en",
+   "product_name": "Organic Cheddar Snack Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562000869",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annie's",
+   "categories_tags": [],
+   "code": "0013562000869",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "ORGANIC WHEAT FLOUR, ORGANIC EXPELLER-PRESSED VEGETABLE OIL (ORGANIC SUNFLOWER OIL, ORGANIC CANOLA OIL), SALT, ORGANIC CANE SUGAR, ORGANIC CHEDDAR CHEESE (PASTEURIZED ORGANIC MILK, CHEESE CULTURES, SEA SALT, ENZYMES), ORGANIC CREAM, ORGANIC YEAST, ORGANIC",
+   "ingredients_text_en": "ORGANIC WHEAT FLOUR, ORGANIC EXPELLER-PRESSED VEGETABLE OIL (ORGANIC SUNFLOWER OIL, ORGANIC CANOLA OIL), SALT, ORGANIC CANE SUGAR, ORGANIC CHEDDAR CHEESE (PASTEURIZED ORGANIC MILK, CHEESE CULTURES, SEA SALT, ENZYMES), ORGANIC CREAM, ORGANIC YEAST, ORGANIC",
+   "lang": "en",
+   "product_name": "Organic Snack Mix",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562001477",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:gluten",
+    "en:milk",
+    "en:sesame-seeds",
+    "en:soybeans"
+   ],
+   "brands": "Annie's",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0013562001477",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Wild Garden Hummus: Chickpeas, Sesame Paste, Water, Sea Salt, Natural Spices, Citric Acid. Annie'S Friends Bunny Grahams: Organic Whole Grain Wheat Flour, Organic Wheat Flour, Organic Cane Sugar, Expeller-Pressed Sunflower Oil, Organic Graham Flour, Organic Cane Syrup, Organic Corn Flour, Honey, Calcium Carbonate, Cocoa, Chocolate Cookie Bits (Organic Wheat Flour, Organic Cane Sugar, Sunflower Oil, Organic Roasted Barley Flour, Cocoa, Salt, Baking Soda), Natural Flavors (Vanilla, Chocolate And Graham Cracker), Baking Soda, Sea Salt, Chocolate Chips (Sugar, Unsweetened Chocolate, Cocoa Butter, Soy Lecithin, Vanilla Extract), Natural Vitamin E (To Protect Flavor). Annie'S Cheddar Squares: Organic Wheat Flour, Expeller-Pressed Sunflower Oil, Organic Whole Grain Wheat Flour, Salt, Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes), Yeast, Paprika, Cultured Whole Milk, Nonfat Milk, Annatto Extract (For Color), Onion Powder, Ground Celery Seed, Natural Vitamin E (To Protect Flavor). Annie'S Organic Orchard Strawberry Fruit Bites: Organic Apple Puree Concentrate, Organic Apple Juice Concentrate, Organic Strawberry Juice Concentrate, Natural Strawberry And Other Fruit Flavors, Citrus Pectin, Organic Colors (Organic Black Carrot, Organic Black Currant, And Organic Apple Extracts), Ascorbic Acid (Vitamin C), Organic Lemon Juice Concentrate, Organic Expeller Pressed Sunflower Oil, Carnauba Wax, Vitamin E (To Protect Flavor), Citric Acid.",
+   "ingredients_text_en": "Wild Garden Hummus: Chickpeas, Sesame Paste, Water, Sea Salt, Natural Spices, Citric Acid. Annie'S Friends Bunny Grahams: Organic Whole Grain Wheat Flour, Organic Wheat Flour, Organic Cane Sugar, Expeller-Pressed Sunflower Oil, Organic Graham Flour, Organic Cane Syrup, Organic Corn Flour, Honey, Calcium Carbonate, Cocoa, Chocolate Cookie Bits (Organic Wheat Flour, Organic Cane Sugar, Sunflower Oil, Organic Roasted Barley Flour, Cocoa, Salt, Baking Soda), Natural Flavors (Vanilla, Chocolate And Graham Cracker), Baking Soda, Sea Salt, Chocolate Chips (Sugar, Unsweetened Chocolate, Cocoa Butter, Soy Lecithin, Vanilla Extract), Natural Vitamin E (To Protect Flavor). Annie'S Cheddar Squares: Organic Wheat Flour, Expeller-Pressed Sunflower Oil, Organic Whole Grain Wheat Flour, Salt, Cheddar Cheese (Pasteurized Milk, Cheese Culture, Salt, Enzymes), Yeast, Paprika, Cultured Whole Milk, Nonfat Milk, Annatto Extract (For Color), Onion Powder, Ground Celery Seed, Natural Vitamin E (To Protect Flavor). Annie'S Organic Orchard Strawberry Fruit Bites: Organic Apple Puree Concentrate, Organic Apple Juice Concentrate, Organic Strawberry Juice Concentrate, Natural Strawberry And Other Fruit Flavors, Citrus Pectin, Organic Colors (Organic Black Carrot, Organic Black Currant, And Organic Apple Extracts), Ascorbic Acid (Vitamin C), Organic Lemon Juice Concentrate, Organic Expeller Pressed Sunflower Oil, Carnauba Wax, Vitamin E (To Protect Flavor), Citric Acid.",
+   "lang": "en",
+   "product_name": "Snack Kit Hummus And Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562001491",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:nuts",
+    "en:soybeans"
+   ],
+   "brands": "Annie's",
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "code": "0013562001491",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic Trail Mix: Organic Raisins (Treated With Organic Sunflower And/Or Organic Canola Oil), Organic Hulled Sunflower Seeds, Organic Cashews, Organic Shelled Pumpkin Seeds, Organic Almonds). Annie'S Double Chocolate Chip Granola Bar: Gluten Free Toasted Oats (Whole Grain Oats, Organic Cane Sugar, Canola Oil, Mixed Tocopherols [Contains Soy]), Tapioca Syrup, Rice Crisp, Palm Oil, Chocolate Chips (Cane Sugar, Chocolate, Cocoa Butter, Soy Lecithin, Vanilla), Organic Cane Syrup, Organic Tapioca Syrup Solids, Organic Inulin, Rice Fiber, Cocoa, Natural Flavors, Sea Salt, Organic Sunflower Lecithin. Annie'S Cocoa & Vanilla Cookies: Cane Sugar, Rice Flour, Yellow Corn Flour, Palm Oil, Brown Rice Flour, Corn Starch, Organic Tapioca Starch, Soy Flour, Organic Tapioca Syrup, Cocoa, Natural Chocolate And Vanilla Flavors, Salt, Baking Soda, Soy Lecithin, Xanthan Gum. Annie'S Organic Orchard Strawberry Fruit Bites: Organic Apple Puree Concentrate, Organic Apple Juice Concentrate, Organic Strawberry Juice Concentrate, Natural Strawberry And Other Fruit Flavors, Citrus Pectin, Organic Colors (Organic Black Carrot, Organic Black Currant, And Organic Apple Extracts), Ascorbic Acid (Vitamin C), Organic Lemon Juice Concentrate, Organic Expeller Pressed Sunflower Oil, Carnauba Wax, Vitamin E (To Protect Flavor), Citric Acid.",
+   "ingredients_text_en": "Organic Trail Mix: Organic Raisins (Treated With Organic Sunflower And/Or Organic Canola Oil), Organic Hulled Sunflower Seeds, Organic Cashews, Organic Shelled Pumpkin Seeds, Organic Almonds). Annie'S Double Chocolate Chip Granola Bar: Gluten Free Toasted Oats (Whole Grain Oats, Organic Cane Sugar, Canola Oil, Mixed Tocopherols [Contains Soy]), Tapioca Syrup, Rice Crisp, Palm Oil, Chocolate Chips (Cane Sugar, Chocolate, Cocoa Butter, Soy Lecithin, Vanilla), Organic Cane Syrup, Organic Tapioca Syrup Solids, Organic Inulin, Rice Fiber, Cocoa, Natural Flavors, Sea Salt, Organic Sunflower Lecithin. Annie'S Cocoa & Vanilla Cookies: Cane Sugar, Rice Flour, Yellow Corn Flour, Palm Oil, Brown Rice Flour, Corn Starch, Organic Tapioca Starch, Soy Flour, Organic Tapioca Syrup, Cocoa, Natural Chocolate And Vanilla Flavors, Salt, Baking Soda, Soy Lecithin, Xanthan Gum. Annie'S Organic Orchard Strawberry Fruit Bites: Organic Apple Puree Concentrate, Organic Apple Juice Concentrate, Organic Strawberry Juice Concentrate, Natural Strawberry And Other Fruit Flavors, Citrus Pectin, Organic Colors (Organic Black Carrot, Organic Black Currant, And Organic Apple Extracts), Ascorbic Acid (Vitamin C), Organic Lemon Juice Concentrate, Organic Expeller Pressed Sunflower Oil, Carnauba Wax, Vitamin E (To Protect Flavor), Citric Acid.",
+   "lang": "en",
+   "product_name": "Snack Kit",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562001545",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Cheddar bunnies",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:biscuits-and-crackers",
+    "en:crackers-appetizers"
+   ],
+   "code": "0013562001545",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic Wheat Flour, Expeller-Pressed Sunflower Oil, Salt, Cheddar Cheese (Milk, Bacterial Culture, Salt, Microbial Enzymes), Yeast, Paprika, Cultured Whole Milk (Whole Milk, Bacterial Culture), Skim Milk, Annatto Extract For Colour, Ground Celery Seed, Onion, Tocopherols To Protect Flavour.",
+   "ingredients_text_en": "Organic Wheat Flour, Expeller-Pressed Sunflower Oil, Salt, Cheddar Cheese (Milk, Bacterial Culture, Salt, Microbial Enzymes), Yeast, Paprika, Cultured Whole Milk (Whole Milk, Bacterial Culture), Skim Milk, Annatto Extract For Colour, Ground Celery Seed, Onion, Tocopherols To Protect Flavour.",
+   "lang": "en",
+   "product_name": "Baked Snack Crackers",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562002276",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Annie's homegrown",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "0013562002276",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic Whole Grain Wheat Flour (Organic Graham Flour), Organic Wheat Flour, Organic Cane Sugar, Expeller-Pressed Sunflower Oil, Organic Cane Syrup, Honey, Organic Corn Flour, Cocoa, Calcium Carbonate, Natural Flavors (Vanilla, Chocolate, And Graham Cracker), Baking Soda, Sea Salt, Annatto Extract (For Color), Natural Vitamin E (To Protect Flavor).",
+   "ingredients_text_en": "Organic Whole Grain Wheat Flour (Organic Graham Flour), Organic Wheat Flour, Organic Cane Sugar, Expeller-Pressed Sunflower Oil, Organic Cane Syrup, Honey, Organic Corn Flour, Cocoa, Calcium Carbonate, Natural Flavors (Vanilla, Chocolate, And Graham Cracker), Baking Soda, Sea Salt, Annatto Extract (For Color), Natural Vitamin E (To Protect Flavor).",
+   "lang": "en",
+   "product_name": "Graham Snacks, Honey & Chocolate",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562033737",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annie's homegrown",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:biscuits-and-crackers",
+    "en:crackers-appetizers"
+   ],
+   "code": "0013562033737",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic Wheat Flour, Organic Expeller-Pressed Vegetable Oil (Organic Sunflower, Organic Canola And/Or Organic Soy), Salt, Organic Valley Organic Cheddar Cheese (Organic Pasteurized Milk, Cheese Culture, Salt, Enzymes), Organic Whey, Organic Cane Sugar, Organic Barley Malt, Organic Butter, Yeast, Natural Cheese Flavor, Organic Onion, Color (Organic Annatto, Paprika Extract), Organic Cultured Whole Milk, Organic Nonfat Milk, Organic Garlic, Organic Paprika, Baking Soda, Citric Acid, Lactic Acid, Sodium Phosphate, Organic Celery Seed, Natural Vitamin E (To Protect Flavor).",
+   "ingredients_text_en": "Organic Wheat Flour, Organic Expeller-Pressed Vegetable Oil (Organic Sunflower, Organic Canola And/Or Organic Soy), Salt, Organic Valley Organic Cheddar Cheese (Organic Pasteurized Milk, Cheese Culture, Salt, Enzymes), Organic Whey, Organic Cane Sugar, Organic Barley Malt, Organic Butter, Yeast, Natural Cheese Flavor, Organic Onion, Color (Organic Annatto, Paprika Extract), Organic Cultured Whole Milk, Organic Nonfat Milk, Organic Garlic, Organic Paprika, Baking Soda, Citric Acid, Lactic Acid, Sodium Phosphate, Organic Celery Seed, Natural Vitamin E (To Protect Flavor).",
+   "lang": "en",
+   "product_name": "Organic Snack Mix, Cheddar",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562042333",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten",
+    "en:soybeans"
+   ],
+   "brands": "Annie's homegrown",
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits"
+   ],
+   "code": "0013562042333",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic Whole Grain Wheat Flour (Organic Graham Flour), Organic Wheat Flour, Organic Cane Sugar, Expeller-Pressed Sunflower Oil, Organic Cane Syrup, Organic Corn Flour, Honey, Calcium Carbonate, Cocoa, Chocolate Flavoured Cookie Bits (Organic Wheat Flour, Organic Cane Sugar, Sunflower Oil, Organic Roasted Barley Flour, Cocoa, Baking Soda), Natural Flavours (Vanilla, Chocolate, Graham Cracker), Baking Soda, Sea Salt, Chocolate Chips (Sugar, Unsweetened Chocolate, Cocoa Butter, Soy Lecithin, Vanilla Extract), Tocopherols To Protect Flavour.",
+   "ingredients_text_en": "Organic Whole Grain Wheat Flour (Organic Graham Flour), Organic Wheat Flour, Organic Cane Sugar, Expeller-Pressed Sunflower Oil, Organic Cane Syrup, Organic Corn Flour, Honey, Calcium Carbonate, Cocoa, Chocolate Flavoured Cookie Bits (Organic Wheat Flour, Organic Cane Sugar, Sunflower Oil, Organic Roasted Barley Flour, Cocoa, Baking Soda), Natural Flavours (Vanilla, Chocolate, Graham Cracker), Baking Soda, Sea Salt, Chocolate Chips (Sugar, Unsweetened Chocolate, Cocoa Butter, Soy Lecithin, Vanilla Extract), Tocopherols To Protect Flavour.",
+   "lang": "en",
+   "product_name": "Graham Snacks",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562302161",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [
+    "en:celery",
+    "en:gluten",
+    "en:milk"
+   ],
+   "brands": "Annie's homegrown",
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:biscuits-and-crackers",
+    "en:crackers-appetizers"
+   ],
+   "code": "0013562302161",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic Wheat Flour, Expeller-Pressed Sunflower Oil, Salt, Cheddar Cheese (Pasteurized Milk, Cheese Cultures, Salt, Enzymes), Yeast, Paprika, Cultured Whole Milk, Nonfat Milk, Onion Powder, Celery Seed Powder, Annatto Extract (For Color), Enzymes.",
+   "ingredients_text_en": "Organic Wheat Flour, Expeller-Pressed Sunflower Oil, Salt, Cheddar Cheese (Pasteurized Milk, Cheese Cultures, Salt, Enzymes), Yeast, Paprika, Cultured Whole Milk, Nonfat Milk, Onion Powder, Celery Seed Powder, Annatto Extract (For Color), Enzymes.",
+   "lang": "en",
+   "product_name": "Baked Snack Crackers, Cheddar",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013562302352",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 13:15:21.858000",
+  "raw": {
+   "allergens_tags": [],
+   "brands": "Annie's",
+   "code": "0013562302352",
+   "countries_tags": [
+    "en:world"
+   ],
+   "ecoscore_tags": [
+    "unknown"
+   ],
+   "lang": "en",
+   "product_name": "Organic Bunny Grahams Honey",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013764027039",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Dave's Killer Bread",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads"
+   ],
+   "code": "0013764027039",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "Organic whole wheat (organic whole wheat flour, organic cracked whole wheat), water, organic wheat flour, organic Good Seed\u00ae grain and seed mix (organic whole flax seeds, organic sunflower seeds, organic steel cut oats, organic tri-color quinoa [organic black quinoa, organic red quinoa, organic white quinoa]), organic cane sugar, organic wheat gluten, yeast, contains 2% or less of each of the following: organic molasses, organic oat fiber, sea salt, organic vinegar, organic cultured wheat flour, organic acerola cherry powder, enzymes.",
+   "ingredients_text_en": "Organic whole wheat (organic whole wheat flour, organic cracked whole wheat), water, organic wheat flour, organic Good Seed\u00ae grain and seed mix (organic whole flax seeds, organic sunflower seeds, organic steel cut oats, organic tri-color quinoa [organic black quinoa, organic red quinoa, organic white quinoa]), organic cane sugar, organic wheat gluten, yeast, contains 2% or less of each of the following: organic molasses, organic oat fiber, sea salt, organic vinegar, organic cultured wheat flour, organic acerola cherry powder, enzymes.",
+   "lang": "en",
+   "product_name": "Dave's Killer Bread\tGood Seed Bread",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013764027053",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Dave's Killer Bread",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:multigrain-breads",
+    "en:multigrain-sliced-breads"
+   ],
+   "code": "0013764027053",
+   "countries_tags": [
+    "en:united-states"
+   ],
+   "ingredients_text": "organic whole wheat, water, organic cane sugar, the signature 21-grain and seed blend, organic wheat gluten, oat fiber, and minor additions like yeast, molasses, sea salt, cultured wheat flour, vinegar, acerola cherry powder, and enzymes.",
+   "ingredients_text_en": "organic whole wheat, water, organic cane sugar, the signature 21-grain and seed blend, organic wheat gluten, oat fiber, and minor additions like yeast, molasses, sea salt, cultured wheat flour, vinegar, acerola cherry powder, and enzymes.",
+   "lang": "en",
+   "product_name": "Dave's Killer Bread\t21 Whole Grains and Seeds",
+   "traces_tags": []
+  }
+ },
+ {
+  "_id": "0013764027121",
+  "source": "open_food_facts",
+  "region": "us",
+  "acquired_at": "2026-12-17 10:54:17.982000",
+  "raw": {
+   "allergens_tags": [
+    "en:gluten"
+   ],
+   "brands": "Dave's Killer Bread",
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:sliced-breads",
+    "en:multigrain-breads",
+    "en:multigrain-sliced-breads"
+   ],
+   "code": "0013764027121",
+   "countries_tags": [
+    "en:spain",
+    "en:united-states",
+    "en:world"
+   ],
+   "ingredients_text": "organic whole wheat (organic whole wheat flour, organic cracked whole wheat), water, organic good seed grain and seed mix (organic whole flax seeds, organic sunflower seeds, organic tri-color quinoa [organic black quinoa, organic red quinoa, organic white quinoa] organic steel cut oats, organic ground whole flax seeds), organic cane sugar, organic wheat gluten, organic oat fiber, contains 2% or less of each of the following: organic molasses, sea salt, yeast, organic vinegar, organic cultured wheat flour, enzymes, organic acerola cherry powder.",
+   "ingredients_text_en": "organic whole wheat (organic whole wheat flour, organic cracked whole wheat), water, organic good seed grain and seed mix (organic whole flax seeds, organic sunflower seeds, organic tri-color quinoa [organic black quinoa, organic red quinoa, organic white quinoa] organic steel cut oats, organic ground whole flax seeds), organic cane sugar, organic wheat gluten, organic oat fiber, contains 2% or less of each of the following: organic molasses, sea salt, yeast, organic vinegar, organic cultured wheat flour, enzymes, organic acerola cherry powder.",
+   "lang": "en",
+   "product_name": "ORGANIC BREAD GOOD SEED THIN-SLICED",
+   "traces_tags": [
+    "en:gluten",
+    "en:milk",
+    "en:nuts",
+    "en:soybeans"
+   ]
+  }
+ }
+]
