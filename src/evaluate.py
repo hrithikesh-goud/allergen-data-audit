@@ -97,6 +97,13 @@ def method_predictions(pred: dict, threshold: float | None = None) -> dict:
     return {"tags": set(pred["tags"]), "keyword": set(pred["keyword"]["allergens"]), "gliner": gliner}
 
 
+def label_sources(labels: list) -> dict:
+    """How many products have a human label and how many rely on the AI only (reported honestly)."""
+    human = {x["prediction_id"] for x in labels if not x["labeller"].lower().endswith("(auto)")}
+    ai_only = {x["prediction_id"] for x in labels} - human
+    return {"human_labelled_products": len(human), "ai_only_products": len(ai_only)}
+
+
 def gold_labels(labels: list) -> dict:
     """One answer per product. An 'adjudicated' label (agreed after discussing a disagreement) wins;
     otherwise the first label saved for that product is used. Unreadable photos are left out."""
@@ -106,7 +113,9 @@ def gold_labels(labels: list) -> dict:
     gold = {}
     for pid, labs in by_product.items():
         adjudicated = [x for x in labs if x["labeller"].lower() == "adjudicated"]
-        chosen = adjudicated[0] if adjudicated else min(labs, key=lambda x: x["labelled_at"])
+        human = [x for x in labs if not x["labeller"].lower().endswith("(auto)")]   # a person beats the AI
+        pool = adjudicated or human or labs
+        chosen = min(pool, key=lambda x: x["labelled_at"])
         if not chosen["unreadable"]:
             gold[pid] = set(chosen["allergens"])
     return gold
@@ -275,6 +284,14 @@ def write_markdown(results: dict) -> str:
     else:
         L += ["## C. Labeller agreement", "", "Not available: kappa needs at least two people to label the same "
               "products.", ""]
+    src = results.get("label_sources", {})
+    if src.get("ai_only_products"):
+        L += ["## Where the reference labels came from", "",
+              f"- Products labelled by a person: {src['human_labelled_products']}",
+              f"- Products labelled by the AI only (Gemini reading the photo, not checked by a person): "
+              f"{src['ai_only_products']}",
+              "- Agreement between the person and the AI on the products both labelled is in Part C "
+              "(the 'Gemini (auto)' pair).", ""]
     ai = results.get("ai_assisted", {})
     if ai.get("labels"):
         L += ["## Labelling method", "", f"{ai['labels']} labels were AI-assisted (a vision model read the "
@@ -304,6 +321,7 @@ def evaluate(db) -> dict:
         "agreement": part_c_agreement(labels) if labels else {},
         "usda": part_d_usda(preds),
         "label_count": len(labels),
+        "label_sources": label_sources(labels),
         "ai_assisted": {
             "labels": sum(1 for x in labels if x.get("ai_assisted")),
             "changed_by_human": sum(1 for x in labels if x.get("ai_changed")),

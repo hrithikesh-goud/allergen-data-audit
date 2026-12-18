@@ -134,7 +134,7 @@ elif page == "Overview":
 else:
     st.title("Labelling: build the ground truth")
     st.markdown("Look at the **photo** of the ingredient list and tick every allergen that is really there. "
-                "The typed text and the AI's answer are hidden on purpose, so they cannot bias you.")
+                "The typed Open Food Facts text and GLiNER's answer are hidden on purpose, so they cannot bias you.")
     if db["label_sample"].count_documents({}) == 0:
         st.warning("No sample yet. Run: python -m src.labelling --sample --per-region 150 --overlap 25 "
                    "--labellers Hrithikesh Durga Shain")
@@ -142,7 +142,8 @@ else:
     labeller = st.sidebar.text_input("Your name (as used in the sample)", value="Hrithikesh")
     region = st.sidebar.selectbox("Region", ["us", "uk_ie"], format_func=REGION_NAMES.get)
     everything = st.sidebar.checkbox("Show the whole sample (working alone)")
-    queue = queue_for(db, labeller, region, everything)
+    spot = st.sidebar.checkbox("Spot-check only (30 random products, to measure AI accuracy)")
+    queue = queue_for(db, labeller, region, everything, spot_check=spot)
     done = db["labels"].count_documents({"labeller": labeller, "region": region})
     st.progress(done / (done + len(queue)) if done + len(queue) else 1.0,
                 text=f"{done} labelled, {len(queue)} to go ({labeller}, {region})")

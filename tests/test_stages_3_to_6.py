@@ -375,3 +375,17 @@ def test_label_records_whether_ai_suggestion_was_changed(db):
     kept = labelling.save_label(db, "A", "us:1", ["milk"], [], ai_suggestion=ai)
     fixed = labelling.save_label(db, "A", "us:2", ["milk", "egg"], [], ai_suggestion=ai)
     assert kept["ai_changed"] is False and fixed["ai_changed"] is True
+
+
+def test_auto_accept_ai_and_human_beats_ai_in_gold(db):
+    seed_predictions(db, 4)
+    labelling.create_sample(db, 3, 0, ["A"])
+    db["label_sample"].update_many({}, {"$set": {"ai_suggestion": {"readable": True, "allergens": ["milk"]}}})
+    assert labelling.auto_accept_ai(db)["saved"] == 3
+    one = db["label_sample"].find_one({})["_id"]
+    labelling.save_label(db, "Hrithikesh", one, ["milk", "egg"], [])      # person checks one, later in time
+    gold = evaluate.gold_labels(list(db["labels"].find({})))
+    assert gold[one] == {"milk", "egg"}                                  # the person's answer wins
+    src = evaluate.label_sources(list(db["labels"].find({})))
+    assert src == {"human_labelled_products": 1, "ai_only_products": 2}
+    assert len(labelling.spot_check_ids(db, n=2)) == 2

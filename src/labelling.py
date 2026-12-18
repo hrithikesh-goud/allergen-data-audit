@@ -160,9 +160,36 @@ def save_label(db, labeller: str, prediction_id: str, allergens: list, may_conta
     return doc
 
 
-def queue_for(db, labeller: str, region: str, everything: bool = False) -> list:
+AI_LABELLER = "Gemini (auto)"
+
+
+def auto_accept_ai(db, labeller: str = AI_LABELLER) -> dict:
+    """Save every AI suggestion as a label under the name 'Gemini (auto)', WITHOUT a person checking it.
+    These are AI reference labels, not human labels: the evaluation reports how many labels came from
+    the AI only, and products a person also labelled always use the person's answer."""
+    counts = {"saved": 0, "no_suggestion": 0}
+    for item in db["label_sample"].find({}):
+        ai = item.get("ai_suggestion")
+        if not ai:
+            counts["no_suggestion"] += 1
+            continue
+        save_label(db, labeller, item["_id"], ai.get("allergens", []), ai.get("may_contain", []),
+                   unreadable=not ai.get("readable", False), note=f"auto from {ai.get('model', 'AI')}")
+        counts["saved"] += 1
+    return counts
+
+
+def spot_check_ids(db, n: int = 30, seed: int = SEED) -> list:
+    """A random, reproducible set of products for a person to check by hand, to measure the AI's accuracy."""
+    ids = sorted(d["_id"] for d in db["label_sample"].find({}, {"_id": 1}))
+    return random.Random(f"{seed}-spot").sample(ids, min(n, len(ids)))
+
+
+def queue_for(db, labeller: str, region: str, everything: bool = False, spot_check: bool = False) -> list:
     """The products this person still has to label, in sample order."""
     query = {"region": region} if everything else {"region": region, "assigned_to": labeller}
+    if spot_check:
+        query = {"region": region, "_id": {"$in": spot_check_ids(db)}}
     done = {d["prediction_id"] for d in db["labels"].find({"labeller": labeller}, {"prediction_id": 1})}
     return [d for d in db["label_sample"].find(query).sort("order", 1) if d["_id"] not in done]
 
@@ -200,6 +227,8 @@ def main():
                    help="only sample products that have an ingredients photo on Open Food Facts")
     p.add_argument("--assign-by-dataset", action="store_true",
                    help="share the sample out by dataset owner (US / USDA-matched / UK)")
+    p.add_argument("--auto-accept-ai", action="store_true",
+                   help="save every AI suggestion as a label under 'Gemini (auto)' (no human check)")
     p.add_argument("--export", metavar="CSV")
     p.add_argument("--import", dest="import_", metavar="CSV")
     a = p.parse_args()
@@ -208,6 +237,8 @@ def main():
     if a.sample:
         print("Sample created:", create_sample(db, a.per_region, a.overlap, a.labellers,
                                                   require_photo=a.require_photo))
+    if a.auto_accept_ai:
+        print("AI labels saved:", auto_accept_ai(db))
     if a.assign_by_dataset:
         print("Products to label per person:", assign_by_dataset(db))
     if a.export:
