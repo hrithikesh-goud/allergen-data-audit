@@ -275,6 +275,12 @@ def write_markdown(results: dict) -> str:
     else:
         L += ["## C. Labeller agreement", "", "Not available: kappa needs at least two people to label the same "
               "products.", ""]
+    ai = results.get("ai_assisted", {})
+    if ai.get("labels"):
+        L += ["## Labelling method", "", f"{ai['labels']} labels were AI-assisted (a vision model read the "
+              f"ingredient photo and pre-filled the answer; a person checked it against the photo). The person "
+              f"corrected the AI on {ai['changed_by_human']} of them "
+              f"({ai['changed_by_human'] / ai['labels']:.0%}).", ""]
     if results.get("usda"):
         u = results["usda"]
         L += ["## D. Cross-check with USDA manufacturer text (US)", "",
@@ -298,6 +304,10 @@ def evaluate(db) -> dict:
         "agreement": part_c_agreement(labels) if labels else {},
         "usda": part_d_usda(preds),
         "label_count": len(labels),
+        "ai_assisted": {
+            "labels": sum(1 for x in labels if x.get("ai_assisted")),
+            "changed_by_human": sum(1 for x in labels if x.get("ai_changed")),
+        },
         "model": preds[0].get("model"),
     }
     return results

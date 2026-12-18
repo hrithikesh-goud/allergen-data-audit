@@ -348,3 +348,30 @@ def test_photo_check_404_means_no_photo(db, monkeypatch):
             return _Resp(404)
 
     assert labelling.has_ingredient_photo(db, "us:100", session=S()) is False
+
+
+def test_ai_reply_parsing_keeps_only_valid_allergens():
+    from src.ai_prelabel import parse_reply
+    r = parse_reply('```json\n{"readable": true, "allergens": ["milk", "celery", "soy"], '
+                    '"may_contain": ["peanuts"], "ingredients_seen": "sugar, milk"}\n```', "us")
+    assert r["allergens"] == ["milk", "soy"] and r["may_contain"] == ["peanuts"]   # celery is not a US allergen
+
+
+def test_ai_prelabel_stores_suggestions(db, monkeypatch):
+    from src import ai_prelabel
+    seed_predictions(db, 3)
+    labelling.create_sample(db, 2, 0, ["A"])
+    monkeypatch.setattr(ai_prelabel.time, "sleep", lambda s: None)
+    monkeypatch.setattr(ai_prelabel, "ingredient_photo", lambda code, session: b"jpg")
+    monkeypatch.setattr(ai_prelabel, "ask_gemini", lambda img, region, key, session, model: {
+        "readable": True, "allergens": ["milk"], "may_contain": [], "ingredients_seen": "milk"})
+    counts = ai_prelabel.prelabel(db, "key", session=object())
+    assert counts["done"] == 2
+    assert all(d["ai_suggestion"]["allergens"] == ["milk"] for d in db["label_sample"].find())
+
+
+def test_label_records_whether_ai_suggestion_was_changed(db):
+    ai = {"readable": True, "allergens": ["milk"]}
+    kept = labelling.save_label(db, "A", "us:1", ["milk"], [], ai_suggestion=ai)
+    fixed = labelling.save_label(db, "A", "us:2", ["milk", "egg"], [], ai_suggestion=ai)
+    assert kept["ai_changed"] is False and fixed["ai_changed"] is True

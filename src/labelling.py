@@ -138,7 +138,7 @@ def assign_by_dataset(db, us_owner: str = "Hrithikesh", usda_owner: str = "Durga
 
 
 def save_label(db, labeller: str, prediction_id: str, allergens: list, may_contain: list,
-               unreadable: bool = False, note: str = "") -> dict:
+               unreadable: bool = False, note: str = "", ai_suggestion: dict | None = None) -> dict:
     """Save one person's answer for one product. Saving again overwrites (fixing a mistake is allowed)."""
     labeller = (labeller or "").strip()
     if not labeller:
@@ -151,6 +151,11 @@ def save_label(db, labeller: str, prediction_id: str, allergens: list, may_conta
     doc = {"_id": f"{labeller}|{prediction_id}", "labeller": labeller, "prediction_id": prediction_id,
            "region": region, "allergens": sorted(allergens), "may_contain": sorted(may_contain),
            "unreadable": bool(unreadable), "note": note, "labelled_at": datetime.now(timezone.utc)}
+    if ai_suggestion is not None:  # AI-assisted: record what the AI said and whether the person changed it
+        doc["ai_assisted"] = True
+        doc["ai_allergens"] = sorted(ai_suggestion.get("allergens", []))
+        doc["ai_changed"] = (sorted(allergens) != doc["ai_allergens"]
+                             or bool(unreadable) != (not ai_suggestion.get("readable", True)))
     db["labels"].replace_one({"_id": doc["_id"]}, doc, upsert=True)
     return doc
 

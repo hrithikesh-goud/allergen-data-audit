@@ -167,17 +167,26 @@ else:
         if imgs.get("image_front_url"):
             st.image(imgs["image_front_url"], caption="Front of pack", width=220)
 
+    ai = item.get("ai_suggestion")
+    if ai:
+        st.info("🤖 **AI suggestion (pre-ticked below): check it against the photo before saving.** "
+                f"AI read: \"{ai.get('ingredients_seen', '')}…\"" if ai.get("readable")
+                else "🤖 The AI could not read an ingredient list in this photo. Check the photo yourself.")
     with st.form(key=f"label-{item['_id']}", clear_on_submit=True):
         names = sorted(RULE_SETS[region])
         st.write("**Allergens in the ingredient list** (not 'may contain')")
         grid = st.columns(3)
-        ticked = [n for i, n in enumerate(names) if grid[i % 3].checkbox(n, key=f"a-{item['_id']}-{n}")]
-        traces = st.multiselect("'May contain' / 'made in a factory that handles' (scored separately)", names)
-        unreadable = st.checkbox("Photo missing or unreadable (left out of scoring)")
+        pre = set(ai.get("allergens", [])) if ai else set()
+        ticked = [n for i, n in enumerate(names)
+                  if grid[i % 3].checkbox(n, value=n in pre, key=f"a-{item['_id']}-{n}")]
+        traces = st.multiselect("'May contain' / 'made in a factory that handles' (scored separately)", names,
+                                default=ai.get("may_contain", []) if ai else [])
+        unreadable = st.checkbox("Photo missing or unreadable (left out of scoring)",
+                                 value=bool(ai) and not ai.get("readable", True))
         note = st.text_input("Note (optional)")
         if st.form_submit_button("Save and next", type="primary"):
             try:
-                save_label(db, labeller, item["_id"], ticked, traces, unreadable, note)
+                save_label(db, labeller, item["_id"], ticked, traces, unreadable, note, ai_suggestion=ai)
             except ValueError as err:
                 st.error(str(err))
             else:
