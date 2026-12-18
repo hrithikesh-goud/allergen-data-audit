@@ -225,7 +225,7 @@ def make_figures(results: dict):
         df = pd.DataFrame(rows)
         plt.figure(figsize=(9, 4.5))
         sns.barplot(data=df, x="allergen", y="recall", hue="method", palette="colorblind")
-        plt.title(f"Recall per allergen, {region.upper()} (hand-labelled products)")
+        plt.title(f"Recall per allergen, {region.upper()} (AI reference-labelled products)")
         plt.ylim(0, 1.05)
         plt.xticks(rotation=30, ha="right")
         plt.tight_layout()
