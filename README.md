@@ -6,7 +6,7 @@ NCI Programming for Artificial Intelligence (H9PAI) group project
 |---|---|---|---|
 | Hrithikesh Manthuri | 26162270 | 1. Open Food Facts, United States | `raw_off_us` |
 | Durga BhanuPrasad Chowdary Vemulapalli | x26150255 | 2. USDA FoodData Central, Branded Foods | `raw_usda` |
-| Shain [surname TBC] | [TBC] | 3. Open Food Facts, UK and Ireland | `raw_off_uk` |
+| Shain  | 3. Open Food Facts, UK and Ireland | `raw_off_uk` |
 
 The project checks how often allergen tags in Open Food Facts miss allergens written in the ingredient text,
 under two sets of rules: the **9 US major allergens** and the **14 UK/EU allergens**. It compares a zero-shot
